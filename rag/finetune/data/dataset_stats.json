@@ -1,0 +1,28 @@
+{
+  "total_pairs": 1800,
+  "train_pairs": 1620,
+  "val_pairs": 180,
+  "split_ratio": 0.9,
+  "type_distribution": {
+    "1": 400,
+    "2": 400,
+    "3": 400,
+    "4": 300,
+    "5": 300
+  },
+  "companies_covered": [
+    "Asian_Paints",
+    "Bajaj_Finance",
+    "Berger_Paints",
+    "Dixon_Technologies",
+    "HDFC_Bank",
+    "Kalyan_Jewellers",
+    "Marico",
+    "Pidilite",
+    "Polycab",
+    "Titan_Company",
+    "Zomato"
+  ],
+  "overall_reject_rate": 2.28,
+  "total_rejected": 82
+}

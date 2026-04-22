@@ -1,0 +1,37 @@
+{
+  "company": "Bajaj_Finance",
+  "validation_timestamp": "2026-02-08T15:03:04.741255",
+  "overall_status": "PASSED",
+  "checks": [
+    {
+      "check_name": "file_presence",
+      "status": "PASSED",
+      "message": "All 3 year files present (fy23, fy24, fy25)"
+    },
+    {
+      "check_name": "text_section_quality",
+      "status": "PASSED",
+      "message": "All text sections meet quality thresholds"
+    }
+  ],
+  "files_validated": [
+    {
+      "file": "fy23.json",
+      "status": "PASSED",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "fy24.json",
+      "status": "PASSED",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "fy25.json",
+      "status": "PASSED",
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

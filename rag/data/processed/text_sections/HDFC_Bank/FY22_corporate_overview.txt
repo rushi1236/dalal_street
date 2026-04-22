@@ -1,0 +1,369 @@
+HDFC Bank - FY22
+Chairman's Message
+================================================================================
+
+
+--- PAGE 28 ---
+Message from the MD & CEO
+Reimagining the future with
+technology and a service first culture
+headwinds in the form of rising inflation and the Ukraine
+crisis, among several others, India is expected to grow 7.3%
+and is likely to be the fastest-growing major economy in the
+world in FY23 with the strength to absorb external shocks.
+Our Performance
+Our Balance Sheet has been resilient during the pandemic
+and has grown further. Our asset quality continues to remain
+healthy and amongst the best in the industry. Our Balance
+Sheet increased by 18.4% to `20,68,535 Cr and Net Profit
+increased by 18.8% to `36,961.3 Cr. GNPA decreased
+to 1.17% from 1.32%. ROA (average) was at a healthy
+2.03% and ROE at a healthy 16.9%. Our commitment to
+shareholders remained high with a proposed dividend pay-
+out of `15.50 (Fifteen Rupees Fifty Paise only) per equity
+share of `1 (Rupee 1 only), which translates to a dividend
+pay-out ratio of 23.28% for the financial year ended
+March 31, 2022.
+I would like to say a heartfelt ‘Thank You’ to all my
+colleagues for this performance. Each one of the one lakh
+Sashidhar Jagdishan forty-one thousand plus members of the HDFC Bank family
+Managing Director & Chief Executive Officer, gave their best in truly challenging times, so we could serve
+HDFC Bank Limited you as we have for decades. Words cannot adequately
+convey my gratitude to them.
+In my letter to you all last year, I had highlighted my key
+Dear Stakeholders,
+focus areas. Improving technology resilience, a clear focus
+on three Cs — Culture, Conscience and Customer and
+Let me start by wishing all of you a happy and healthy future.
+building for the future.
+The pandemic has clearly reinforced the message that
+Health is Wealth. Let me now focus on these.
+If FY21 saw the darkest period of the pandemic, then Technology Resilience
+the last financial year was the year of hope. Though the
+Last year I had said that technology continues to remain
+pandemic did not disappear, the nationwide roll out of the
+both a strength as well as an area of improvement. Strength,
+vaccine programme meant that lives were more secure, and
+as without this, we could not have grown to be a bank of this
+coupled with precautions, people could get back to some
+scale and increased our market share consistently. However,
+degree of normalcy.
+our customers faced some technology-related issues in
+With the period of uncertainty mostly behind us, I believe accessing the Bank’s products and services during the
+a more positive macroeconomic outlook dominates the previous year, which had led to some regulatory action,
+executive agenda, across industries. While there are last fiscal.
+10
+
+--- PAGE 29 ---
+Introduction to Our How We Our Responsible Statutory Reports and
+Overview HDFC Bank Performance Create Value Strategy Business Financial Statements
+I am happy to inform you that thanks to the progress we ii) Creating new age solutions through Digital
+have made on our technology investments, processes and Factory
+governance, the regulatory actions have been fully lifted. We
+A. Rebuilding of our acquisition journeys in partnership
+converted the challenge into an opportunity and have made
+with a global technology leader in user experience. We
+substantial strides in the way we evaluate, manage and
+have already built 10 new journeys and will be rapidly
+operationalise our technology. To enable the infusion of a
+rolling out new journeys every 3 weeks. This includes
+modern technology platform one needs to lay a very strong
+journeys across account opening, loans and cards,
+foundation and we have done that over the last one year,
+covering both individual/MSME customers and both
+through a series of technology-led initiatives that include
+existing and new-to-bank customers.
+i) changes at the foundational level ii) creating new digital
+solutions iii) modernising the core. B. We have launched ‘Xpress Car Loans’ – an end-to-end
+digital car loan journey for existing customers as well as
+i) At the foundational level, we have non-customers, that allows them to avail disbursement
+in 30 mins, with credit decisions based on speedy
+A. Shifted our primary data centres to state-of-the-
+data analysis. This is a first in the Indian industry and
+art brand-new facilities in Mumbai and Bengaluru,
+the Bank has integrated its lending application with
+to support higher uptimes and create a robust IT
+automobile dealers across the country.
+backbone for our operations.
+C. In the next few quarters, we will launch more of our
+B. A clearly defined capacity monitoring programme to
+products and services under Digital 2.0 including
+proactively manage capacity upgrades across all key
+a new payments platform for our customers,
+applications.
+payments platform for our merchants and a
+C. A technology obsolescence programme management wealth platform — all in partnerships with new age
+office to plan and replace obsolescent components. tech companies.
+D. Started putting in place next-gen disaster recovery (DR)
+iii) Modernising the core
+set up for key applications.
+The digital partnership strategy will help us to modernise
+E. Implemented landing zone architecture to leverage the
+existing experiences quickly without changing the legacy
+cloud resilience, with elastic scalability, and at the same
+core. It is imperative that the Bank has a long-term vision on
+time have control over ecosystem on cloud.
+revamping its core banking and mobile channel experiences.
+F. Implemented a new Application Programming Interface Toward this we have created our ‘Enterprise Factory’
+(API) gateway and a new API development framework. wherein the Bank’s tech and digital teams work in a new
+age start-up like environment and co-create deep tech IP
+G. Kick-started modernisation of our data warehouse
+capabilities. This is a departure from the past where our
+with a cloud-enabled data lake platform, that would
+technology IP was largely partner-owned and enabled. We
+enable us to leverage AI/ML models and new age deep
+believe that as banks become more digital, they also need
+learning capabilities on the rich data set that we have.
+11
+HDFC Bank Limited Integrated Annual Report 2021-22
+
+--- PAGE 30 ---
+Message from the MD & CEO
+to have in-house foundational technology capabilities to all our colleagues to be at the forefront of solving customer
+compete with neo-techs. Toward this, the Bank has started issues. Second, a strong measurement metric to be in place
+two very strategic initiatives: to continuously know that we are progressing in the right
+direction.
+A. 'Hollow the Core' Strategy — The Bank, in partnership
+with a new age start-up (with deep experience in We have invested in tools and technology to ensure that
+core banking technology), is co-creating new core some of the issues that customers face do not arise at all.
+banking modules. This project will enable the moving For example, our MobileBanking app has been upgraded
+out of payments module from existing core banking with wrapper technology that prevents fraudsters from
+platform and help in creating a fully resilient active- reading OTPs, thereby preventing frauds and related
+active payments architecture that will ensure minimal complaints.
+payments downtime, even if core banking is not
+A strong bottom-up Net Promoter System (NPS) programme
+available. This 15-month project will be followed by
+(‘Infinite Smiles’) covers customer interactions across all
+hollowing the customer master modules from its
+products/services and delivery channels. We actively poll
+existing core systems and will ensure a single system of
+our customers after their interactions with the Bank (>63
+record for customers across various products.
+Million customers polled during the financial year), listen
+B. Rewrite Mobile and NetBanking Applications — The to their feedback, and engage with them if we have not
+Bank has set up a new centre in Bengaluru and the been up to the mark. I am happy to state that we lead the
+team here is re-writing the Mobile and NetBanking overall NPS ranking among 20+ competitors in the banking
+platforms. The entire project will be completed in a category, based on a competitive benchmarking study
+2-year time frame and will allow the Bank to own a of NPS, which was done by an industry-leading
+modern cloud enabled Mobile/NetBanking platform. consultancy firm.
+Enabling a new age experience for customers, we will
+Our performance on complaints resolution has also
+roll out new features every 3 to 4 weeks, in line with
+improved markedly during the year with significantly reduced
+digital fintech companies.
+customer complaints in the Credit Cards, Debit Cards,
+To summarise, our entire technology and digital strategy Operations and Collections front (complaints reduced by
+adopts a 360-degree approach that ensures resilience and 21%). We are not complacent about the progress and are
+modernisation of existing legacy systems and enables new being conscious and mindful of much more that needs
+age consumer experiences by partnering with modern neo- to improve. We are working on several strategic initiatives
+techs. We have made rapid strides in creating the foundation (like the wrapper technology I mentioned earlier) to tackle
+and enabling new digital assets over the last one year. complaints pertaining to ‘Disputed Transactions’ (where the
+Needless to say, the pace will only pick up from here. Firmly customer succumbs to phishing attacks by fraudsters).
+committed to this transformation, the Bank will continue to
+As part of our technology transformation agenda, we are
+invest in modern technology and talent.
+also investing in an omni-channel customer experience
+platform. This will enable our customers to reach out to us
+Customer Centricity
+through their preferred channel for service i.e., social, email,
+Customer focus has been a core value for years and texts, voice, etc. It would also provide us a single source of
+maintaining the highest possible standards in customer customer truth across channels and would enable our front-
+service has been the key to our success. line staff to solve customer queries and act on customer
+instructions in a straight through manner. This capability
+We are institutionalising a Service First culture at the Bank.
+will improve our customer responsiveness and NPS. We
+Service First for us means respecting every customer and
+are already live with our social media and email interactions
+addressing their enquiries or complaints on time/every
+on this platform and will add other channels of customer
+time, and working on the issues raised for a permanent fix.
+interactions during the course of this year.
+Service First for us is a commitment right from me and my
+colleagues to put a smile on our customers’ faces. Customer delight is a non-negotiable goal towards which we
+will continue to work.
+We have a two-pronged approach to achieve this. First, a
+culture of evangelisation right from the top and sensitising
+12
+
+--- PAGE 31 ---
+Introduction to Our How We Our Responsible Statutory Reports and
+Overview HDFC Bank Performance Create Value Strategy Business Financial Statements
+Culture Building for the Future
+For me, creating a good culture is as much a priority as Last year I had spoken about Project Future Ready, to
+driving growth. I am committed, along with my senior catalyse, create and capture the next wave of growth. We
+management colleagues, to walk the talk on culture. had clearly spelt out the following as growth engines —
+Retail Assets, Commercial (MSME) and Rural Banking,
+An organisation is made of people, and it is the people that
+Corporate Banking, Government and Institutional Banking,
+deliver the organisation to all the stakeholders. We have a
+Wealth Management, and Payments. to be driven by our
+talent pool of 1,41,000+ colleagues who are the Bank to our
+delivery channels of Branch Banking, Tele-Sales/Service/
+customers. We are ensuring that the supervisory pool of
+Relationship and Digital Marketing. These growth engines
+12,000 odd colleagues including the senior management, is
+can be broadly classified as Business Verticals and Delivery
+responsible for nurturing the vastly talented front line, hand
+Channels. They will be powered by our robust technology
+hold them in their personal and professional growth and
+and digital platforms and will account for the bulk of our
+create a great working environment.
+future investments.
+You could well accuse us of being on an overdrive on our
+We have seen progress across our growth engines.
+culture agenda. We continue to work towards creating an
+Our focus on the MSME sector is paying off, with our
+organisation where diversity and inclusion becomes a part
+Commercial and Rural Banking Group emerging as a strong
+of the DNA, where differences are valued and respected,
+growth driver (up 30.4%). We leveraged the opportunity
+where conversations are friendly and warm and where
+available in the Corporate Banking sector (up 17.4%) without
+the emotional needs of our colleagues and customers are
+any compromise on our ROA. We are expanding our wealth
+fulfilled.
+management services to more cities and towns (now 700+
+To enhance our employee capabilities, we are fostering towns). Our Retail Loans continue to grow in the same
+a culture of Nurture, Care and Collaborate (NCC) in the pristine way (up 15.2%). Our Payments business is starting
+organisation. Customers experience the organisation to recover well, post the lifting of the embargo and with the
+through the employees and employees experience the slew of new launches completed.
+organisation through their managers.
+Branch Banking is the fulcrum of our customer relationships.
+At HDFC Bank, we continuously measure our employee We believe both physical proximity to and emotional connect
+performance engagement scores. While our engagement with our customers are equally important. Our addition of
+scores are healthy at 83%, we still believe we have a long 734 branches even during the tough pandemic year has
+road to travel. Through our NCC intervention, 12,000+ served us well and we are closely tracking the success
+people managers are certified on the elements of our metrics of per branch profitability and productivity. Our
+culture pillars and the role they play as culture custodians. relationship management has been further strengthened by
+Our people managers are also continuously provided the tele sales-service-relationship vertical with enhanced
+with various trainings and tools to improve themselves investments in both people and technology capabilities (29%
+professionally. We will keep listening to our colleagues’ increase in customers managed with 40% plus increase in
+feedback and keep evolving our people management business). Digital Marketing continues to make strides as
+practices – it’s a continuing investment that we will a new delivery channel, creating and harnessing the traffic
+keep making. (up 15%) on our digital properties and contributing to direct
+business generation.
+Our core enabling functions of Internal Audit, Credit
+and Underwriting, Risk Management and Compliance/
+Governance are being strengthened even further to support
+our growth.
+13
+HDFC Bank Limited Integrated Annual Report 2021-22
+
+--- PAGE 32 ---
+Message from the MD & CEO
+Merger - The Power of One Why now?
+Now, let me come to the proposed merger with HDFC Ltd. There have been other favourable factors too. In the last few
+We look forward to the phenomenal set of talent, deep years, the regulatory arbitrage between banks and NBFCs
+product knowledge and expertise, the processes, and has come down substantially. Today reserve requirements
+systems that HDFC Ltd will add to the Bank’s existing ones. have come down to about 22% from 26%. Both institutions
+are well capitalised and have surplus liquidity and a strong
+On April 4, 2022, the two institutions had announced a
+portfolio of investments in Government securities. The
+transformational merger that is subject to various regulatory
+increase in priority sector lending that we need to do, due
+approvals and will take effect in about 15 to 18 months. The
+to the merger, is possible now with our own increased focus
+questions that have been asked are —
+on MSMEs, the affordable housing loans that we can do and
+why? and why now?
+the well-developed PSL certificate market. All this means
+that on the day of the merger there may not be any need
+Why the Merger? to raise further funds to meet reserve requirements. The
+addition of the home mortgages portfolio on our Balance
+Quite simply, this is an opportunity we cannot afford to
+Sheet makes it more diversified and robust.
+miss. Home loans are an emotional product and bring with
+them a host of accelerated benefits for the Bank. Today The enhanced capital position of the Bank post the merger
+the environment for buying a home has changed. RERA also means that we can take bigger exposures in leading
+has ensured greater transparency in the process. Price corporates and power the country’s infrastructure build out.
+corrections in the property market have seen inventories
+The key focus area for the Bank to absorb this growth
+come down. Also, rising incomes mean that home loan EMIs
+opportunity is to secure enhanced liabilities to fund future
+have come down as a percentage of a person’s income.
+growth. The branch network has been a key deposit
+Thanks to the penetration of telecom, internet and television
+mobilisation engine during its 27 years of growth, leading
+services, the desire to own better homes has increased
+in customer acquisition, customer retention and advertising
+across the country. All this means that housing is going to
+the solidity of the Bank and hence garnering liabilities by
+be a huge growth opportunity and one of the key drivers of
+becoming the primary banking partner for our customers.
+India’s GDP over the next decade.
+India continues to be under-penetrated and underserved
+Further, only 2% of our customers source their home loans from a banking perspective. The density of branches for
+through us, while 5% do it from other institutions. The the population of this country is way below that of OECD
+latter is equivalent to the size of our retail book. Home loan countries. This is where our branch banking strategy comes
+customers typically keep deposits that are 5 to 7 times that in. Today we have 6,000+ branches across India, and we
+of other retail customers. And about 70% of HDFC Ltd.’s plan to nearly double our network in the next three to five
+customers do not bank with us. All these give us an idea years by opening 1,500 to 2,000 branches every year.
+about the size of the opportunity. The long tenor nature of The branch will be digital from a customer on-boarding
+home loans provides resiliency to the balance sheet. The and transaction/servicing perspective. It will provide the
+Bank is one of the largest consumer durable financiers in emotional connect and relationship management necessary
+the country. We can easily bundle this with a home loan, as for offering financial solutions to our customers. These
+with every home loan, there is a propensity of a customer to branches will be small in size and will be phygital relationship
+take new consumer durables. It is this kind of bundling that centres. This will enable us to go after the catchment more
+will increase margins. With the advantage of a lower cost of aggressively and build the required liability franchise that
+funds and the phenomenal distribution muscle that we have we are known for, and we are confident that we would
+built, it is imperative that we seize this opportunity. execute well.
+14
+
+--- PAGE 33 ---
+Introduction to Our How We Our Responsible Statutory Reports and
+Overview HDFC Bank Performance Create Value Strategy Business Financial Statements
+Environment, Social and Governance Strategy Customers are the very reason for our existence and are at
+the heart of everything we do. To reiterate what I said last
+The last two years has reminded all of us that our destinies
+year, all individuals must ask themselves — am I doing the
+are interconnected. Our ESG strategy is based on this
+right thing for the customer? Am I doing the right thing for
+interconnectedness, especially in the Environment and
+the organisation? Does my conscience permit this? As a
+Social spheres. Climate change can disrupt both lives and
+Bank we have always taken pride in our integrity. I had also
+livelihoods. Also, none of us should forget that the world
+said last year that at an organisational level there is a greater
+belongs to the coming generations as much as to us.
+focus on the role of Credit, Risk, Compliance, Audit and
+We have already committed to becoming carbon neutral other enabling functions, and that focus continues.
+by FY32. ESG is being made an integral part of our credit
+assessment process. While assessment of environment and Compassion
+social factors has been a part of credit diligence, particularly
+I would end by thanking my colleagues, who have given
+in project financing above a certain threshold, we have
+their utmost to the Bank in two of the most trying years
+recently introduced a comprehensive ESG assessment
+in human history, and all our stakeholders who have kept
+framework in corporate lending and with a wider target
+their faith in us. Yes, business and professional goals are
+coverage. The objective at this stage is to create more
+essential. However, it is even more essential to not lose the
+awareness among our corporate borrowers, assess their
+human touch at the workplace and in our personal lives.
+position and understand their initiatives on ESG. Over the
+Compassion, care and understanding enrich both the giver
+next 2 to 3 years, we would be looking to make it one of the
+and the receiver. Thank you all once again.
+key criteria in credit decisioning.
+Our commitment to social good remains unwavering. Conclusion
+Through our CSR initiatives under Parivartan we have
+HDFC Bank already had a huge opportunity with the
+already potentially impacted 9.6 Crore+ lives. That is an
+under-penetration of banking services in the country. The
+addition of about 1 Crore lives since last year. We are driving
+proposed merger adds an entirely different dimension to
+inclusivity and diversity within our organisation, with a
+the future. We believe that the runway is huge, and we
+special focus on further enhancing gender diversity.
+can potentially add an HDFC Bank every five years. We
+We believe that good corporate governance is a product of are excited about the future and are confident that we will
+culture and conscience and for us, profitability and growth continue to have all our stakeholders’ support and trust, as
+cannot come at the cost of these. Our focus on compliance we embark on this exciting new journey.
+and assurance functions is unwavering and every aspect of
+compliance is adhered to with all sincerity, completeness Sashidhar Jagdishan
+and within requisite timelines. We ensure that every Managing Director & Chief Executive Officer,
+commitment given to our regulators is done on time, in its HDFC Bank Limited
+full form and substance.
+15
+HDFC Bank Limited Integrated Annual Report 2021-22

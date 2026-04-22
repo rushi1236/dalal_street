@@ -1,0 +1,98 @@
+================================================================================
+PHASE 1 - STEP 1: DATA LOADING & SPLITTING
+================================================================================
+
+Loading raw data...
+  Loading NSEI... ✓ (2,463 rows)
+  Loading RELIANCE.NS... ✓ (2,469 rows)
+  Loading TCS.NS... ✓ (2,469 rows)
+  Loading INFY.NS... ✓ (2,469 rows)
+  Loading HDFCBANK.NS... ✓ (2,469 rows)
+  Loading ICICIBANK.NS... ✓ (2,469 rows)                                                                                                                                                                                                   
+  Loading HINDUNILVR.NS... ✓ (2,469 rows)                                                                                                                                                                                                  
+  Loading AXISBANK.NS... ✓ (2,469 rows)                                                                                                                                                                                                    
+  Loading KOTAKBANK.NS... ✓ (2,469 rows)                                                                                                                                                                                                   
+  Loading SBIN.NS... ✓ (2,469 rows)                                                                                                                                                                                                        
+  Loading BHARTIARTL.NS... ✓ (2,469 rows)                                                                                                                                                                                                  
+  Loading ASIANPAINT.NS... ✓ (2,469 rows)                                                                                                                                                                                                  
+  Loading MARUTI.NS... ✓ (2,469 rows)                                                                                                                                                                                                      
+  Loading TITAN.NS... ✓ (2,469 rows)                                                                                                                                                                                                       
+  Loading LT.NS... ✓ (2,469 rows)                                                                                                                                                                                                          
+  Loading WIPRO.NS... ✓ (2,469 rows)                                                                                                                                                                                                       
+                                                                                                                                                                                                                                           
+✓ Loaded 39,498 total rows                                                                                                                                                                                                                 
+                                                                                                                                                                                                                                           
+Splitting data chronologically...                                                                                                                                                                                                          
+                                                                                                                                                                                                                                           
+================================================================================                                                                                                                                                           
+=== INDIAN EQUITY MARKETS ===                                                                                                                                                                                                              
+================================================================================                                                                                                                                                           
+                                                                                                                                                                                                                                           
+Data Range: 2015-10-19 to 2025-10-17                                                                                                                                                                                                       
+                                                                                                                                                                                                                                           
+Assets (16 total):
+  - NSEI
+  - RELIANCE.NS
+  - TCS.NS
+  - INFY.NS
+  - HDFCBANK.NS
+  - ICICIBANK.NS
+  - HINDUNILVR.NS
+  - AXISBANK.NS
+  - KOTAKBANK.NS
+  - SBIN.NS
+  - BHARTIARTL.NS
+  - ASIANPAINT.NS
+  - MARUTI.NS
+  - TITAN.NS
+  - LT.NS
+  - WIPRO.NS
+
+Split:
+  Train:      2015-01-01 to 2022-12-31  (N=1773 trading days)
+  Validation: 2023-01-01 to 2023-12-31  (N=245 trading days)
+  Test:       2024-01-01 to 2024-12-31  (N=246 trading days)
+  Holdout:    2025-01-01 to 2025-10-17  (N=199 trading days)
+
+Total Rows:
+  Train:   28,368 rows (1773 days × 16 assets)
+  Val:     3,920 rows (245 days × 16 assets)
+  Test:    3,936 rows (246 days × 16 assets)
+  Holdout: 3,184 rows (199 days × 16 assets)
+
+Per-Asset Row Counts:
+Ticker                    Train        Val       Test    Holdout
+-----------------------------------------------------------------
+ASIANPAINT.NS             1,773        245        246        199
+AXISBANK.NS               1,773        245        246        199
+BHARTIARTL.NS             1,773        245        246        199
+HDFCBANK.NS               1,773        245        246        199
+HINDUNILVR.NS             1,773        245        246        199
+ICICIBANK.NS              1,773        245        246        199
+INFY.NS                   1,773        245        246        199
+KOTAKBANK.NS              1,773        245        246        199
+LT.NS                     1,773        245        246        199
+MARUTI.NS                 1,773        245        246        199
+NSEI                      1,773        245        246        199
+RELIANCE.NS               1,773        245        246        199
+SBIN.NS                   1,773        245        246        199
+TCS.NS                    1,773        245        246        199
+TITAN.NS                  1,773        245        246        199
+WIPRO.NS                  1,773        245        246        199
+
+================================================================================
+✓ Data split complete. NO FEATURES CREATED YET.
+================================================================================
+
+
+Saving split data...
+✓ Data saved to: /home/rushi/Documents/ML/street/phase1_outputs
+  - train_raw.parquet (28,368 rows)
+  - val_raw.parquet (3,920 rows)
+  - test_raw.parquet (3,936 rows)
+  - holdout_raw.parquet (3,184 rows)
+  - split_metadata.json
+
+================================================================================
+NEXT STEP: Feature engineering on TRAIN set only
+================================================================================

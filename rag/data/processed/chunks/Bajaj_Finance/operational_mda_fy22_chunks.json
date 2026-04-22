@@ -1,0 +1,761 @@
+{
+  "metadata": {
+    "company": "Bajaj_Finance",
+    "year": "FY22",
+    "section": "operational_mda",
+    "total_chunks": 16,
+    "chunk_date": "2026-03-09T18:34:46.860932"
+  },
+  "chunks": [
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_001",
+      "text": "Bajaj Finance - FY22\nManagement Discussion & Analysis\n================================================================================",
+      "pages": [],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_002",
+      "text": "--- PAGE 29 ---\nBAJAJ FINSERV LIMITED 15th Annual Report 2021-22\nMANAGEMENT DISCUSSION AND ANALYSIS\nBajaj Finserv Ltd. (‘Bajaj Finserv’, ‘BFS’ or ‘the Company’) is an unregistered core investment company (CIC)\nunder RBI regulations 2020 and the holding company for the various financial services businesses under the\nBajaj group. Its vision is to provide financial solutions for retail and SME customers through their life cycle.\nThese involve: (i) asset acquisition and lifestyle enhancement through financing, (ii) asset protection through\ngeneral insurance,(iii) family protection through life and health insurance, (iv) providing healthcare needs\nfor the family, (v) offering savings products, (vi) wealth management, and (vii) retirement planning and\nannuities. Through these businesses that offer various attractive solutions, BFS serves crores of customers.\nAs an unregistered CIC, the Company is required to invest at least 90% of its net assets in group companies,",
+      "pages": [
+        29
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_003",
+      "text": "As an unregistered CIC, the Company is required to invest at least 90% of its net assets in group companies,\nof which at least 60% should be in the form of equity investments. Investments outside the group can only be\nmade in specified short-term securities like money market instruments.\nBFS participates in various businesses through controlling stakes. These are:\n• T he financing business through its 52.49% holding in Bajaj Finance Ltd. (BFL), a large, well\nrecognised and highly profitable listed enterprise.\no I n turn, BFL has a 100% unlisted subsidiary called Bajaj Housing Finance Ltd. (BHFL), which\nis a profitable and fast growing enterprise engaged in various aspects of housing finance\nand development.\no B FL also has another 100% unlisted subsidiary called Bajaj Financial Securities Ltd. (BFinsec),\nwhich is registered with the Securities and Exchange Board of India (SEBI) as a stockbroker and",
+      "pages": [
+        29
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_004",
+      "text": "o B FL also has another 100% unlisted subsidiary called Bajaj Financial Securities Ltd. (BFinsec),\nwhich is registered with the Securities and Exchange Board of India (SEBI) as a stockbroker and\ndepository participant. BFinsec is a stockbroker that provides its clients a full suite of investment\nproducts and services in an all-in-one digital platform.\n• L ife, general and health insurance businesses through its 74% holding in two unlisted\nsubsidiaries, namely:\no Bajaj Allianz Life Insurance Company Ltd. (BALIC); and\no Bajaj Allianz General Insurance Company Ltd. (BAGIC).\n• T he mutual fund and asset management businesses through Bajaj Finserv Asset Management Ltd.,\na 100% subsidiary of BFS. Having obtained an in-principle approval to set up the asset management\ncompany, it is in the process of completing the requirements for the final licence.\n• Bajaj Finserv Direct Ltd. (Bajaj Markets): Another subsidiary of BFS, this is a digital marketplace",
+      "pages": [
+        29
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_005",
+      "text": "company, it is in the process of completing the requirements for the final licence.\n• Bajaj Finserv Direct Ltd. (Bajaj Markets): Another subsidiary of BFS, this is a digital marketplace\nfor financial services products from loans to cards to insurance, mutual funds, investments, lifestyle\nproducts, payments and e-commerce. The idea is to attract new-to-Finserv customers by creating\nawareness and discovery of the Finserv brand in a seamless digital medium.\n• Bajaj Finserv Health Ltd.: Also a 100% subsidiary of BFS, this is a health tech venture which aims\nto transform healthcare in India by integrating a fragmented healthcare delivery ecosystem with\ntechnology and financial services on a digital platform to bring quality healthcare closer to consumers'\nreach through products, networks and technology. As an example, it introduced ‘Aarogya Care’, an\nindustry-first product, offering a wide range of personalised, preventive and prepaid healthcare",
+      "pages": [
+        29
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_006",
+      "text": "reach through products, networks and technology. As an example, it introduced ‘Aarogya Care’, an\nindustry-first product, offering a wide range of personalised, preventive and prepaid healthcare\npackages such as OPD care, telemedicine, and other services.\n• Bajaj Finserv Ventures Ltd.: A 100% subsidiary of BFS, this is an investment platform for\nalternate assets.\n• B ajaj Finserv also has investments in renewable energy in the form of 138 windmills situated in\nMaharashtra with an aggregate installed capacity of 65.2 MW.\n12",
+      "pages": [
+        29
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_007",
+      "text": "--- PAGE 30 ---\nBAJAJ FINSERV LIMITED 15th Annual Report 2021-22 Management Discussion and Analysis Corporate Overview Statutory Reports Financial Statements\nAs required by regulation, the standalone and consolidated financial results of BFS are compliant with Indian\nAccounting Standards (Ind AS). The insurance companies are not covered under Ind AS. They prepare\nInd AS financials only for the purpose of consolidation. Accordingly, the financials in the sections on BAGIC\nand BALIC in this chapter are as per Indian Generally Accepted Accounting Principles (Indian GAAP) and the\nregulations laid down by the Insurance Regulatory and Development Authority of India (IRDAI).\nThe Covid-19 pandemic\nFinancial year 2021-22 (FY2022) was once again dominated by Covid as new waves of infection swept\nacross countries. In India, the second wave (‘Delta’) proved far more deadly than the first. After a shaky start",
+      "pages": [
+        30
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_008",
+      "text": "across countries. In India, the second wave (‘Delta’) proved far more deadly than the first. After a shaky start\nin some places, the roll-out of vaccines in India began in dead earnest. The eventual success of nation-wide\nvaccination across this far flung sub-continent played a large role in curbing hospitalisation.\nThe advent of the highly transmissible variant ‘Omicron’ arrived in early January 2022. In this third wave,\nIndia’s daily number of reported cases peaked to nearly 350,000 in January 2022 and the active case load\nwas over 22 million. Fortunately, while highly transmissible, Omicron was nowhere as clinically deadly as\nDelta. So, while many got infected, almost all got well again within a week or so, without hospitalisation\nand morbidity. India did not see a re-run of lockdowns and a massive drop in GDP as witnessed in FY2021.\nThanks to a huge vaccination drive, the earlier strong link between Covid waves and fall in GDP growth was\nconsiderably reduced.",
+      "pages": [
+        30
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_009",
+      "text": "Thanks to a huge vaccination drive, the earlier strong link between Covid waves and fall in GDP growth was\nconsiderably reduced.\nIt is too early to opine on the matter, but it would seem that India has got used to Covid. So long as the new\nvariants are like Omicron, we should have less to worry about mass hospitalisations, huge excess morbidity,\nmultiple lockdowns and lower growth.\nThere can be no doubt that Covid has inflicted enormous pain and suffering to individuals and corporates\nalike across the globe. Equally, it gave the world an opportunity to reinvent itself to adapt to new ways of life\nand business. This pandemic was a real test of resilience and agility of businesses across all sectors, be it\nmanufacturing, service, real estate, entertainment sector and others. Corporates that successfully adapted\nand survived the challenges thrown by Covid have generally become resilient and agile organisations who are\nnow future ready to weather such a massive disruption.",
+      "pages": [
+        30
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_010",
+      "text": "and survived the challenges thrown by Covid have generally become resilient and agile organisations who are\nnow future ready to weather such a massive disruption.\nMacroeconomic Overview\nThe Indian economy had been staging a recovery since the second half of FY2021. Thus, FY2022 began with\nan expectation that we would soon see GDP surpass the pre-pandemic level of the 2019-20 (FY2020).\nThat has just about been the case, as Chart A shows. Nevertheless, the fact is that we as a nation have\neffectively lost two years of GDP growth.\n13",
+      "pages": [
+        30
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_011",
+      "text": "--- PAGE 31 ---\nBAJAJ FINSERV LIMITED 15th Annual Report 2021-22\n4,500,000\n4,000,000\n3,500,000\n3,000,000\n2,500,000\n2,000,000\n1,500,000\n1,000,000\n500,000\n-\n14\nApr-Jun,\n2018\nJul-Sep,\n2018\nOct-Dec,\n2018\nJan-Mar,\n2019\nApr-Jun,\n2019\nJul-Sep,\n2019\nOct-Dec,\n2019\nJan-Mar,\n2020\nApr-Jun,\n2020\nJul-Sep,\n2020\nOct-Dec,\n2020\nJan-Mar,\n2021\nApr-Jun,\n2021\nJul-Sep,\n2021\nOct-Dec,\n2021\nJan-Mar,\n2022\nChart A: Real GDP ( ₹ In Crore)\nFY21:Average\nFY20:Average FY22:Average\n₹3,390,428 / qtr\n₹3,628,989 / qtr ₹3,737,881 / qtr\nChart B depicts India’s real GDP growth over the same period.\n25%\n20.3%\n20%\n15%\n8.2% 7.9% 8.4%\n10%\n5.3% 5.4% 6.6% 4.9% 4.2% 3.1% 2.7% 2.5% 5.4% 4.8%\n5%\n0.7%\n0%\n-5%\n-6.5%\n-10%\n-15%\n-20%\n-25%\n-23.8%\nJan-Mar,\n2018\nApr-Jun,\n2018\nJul-Sep,\n2018\nOct-Dec,\n2018\nJan-Mar,\n2019\nApr-Jun,\n2019\nJul-Sep,\n2019\nOct-Dec,\n2019\nJan-Mar,\n2020\nApr-Jun,\n2020\nJul-Sep,\n2020\nOct-Dec,\n2020\nJan-Mar,\n2021\nApr-Jun,\n2021\nJul-Sep,\n2021\nOct-Dec,\n2021\nJan-Mar,\n2022\nChart B: Real GDP, rate of growth",
+      "pages": [
+        31
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_012",
+      "text": "2019\nJul-Sep,\n2019\nOct-Dec,\n2019\nJan-Mar,\n2020\nApr-Jun,\n2020\nJul-Sep,\n2020\nOct-Dec,\n2020\nJan-Mar,\n2021\nApr-Jun,\n2021\nJul-Sep,\n2021\nOct-Dec,\n2021\nJan-Mar,\n2022\nChart B: Real GDP, rate of growth\nThe second advance estimates of national income for FY2022 released by the Central Statistics office (CSO)\non 28 February 2022 pegs GDP growth in FY2022 to be 8.9%. Table 1 gives the data on real GDP and real\nGross Value Added (GVA) growth for the last four financial years.",
+      "pages": [
+        31
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_013",
+      "text": "--- PAGE 32 ---\nBAJAJ FINSERV LIMITED 15th Annual Report 2021-22 Management Discussion and Analysis Corporate Overview Statutory Reports Financial Statements\nTable 1: Growth in real GDP and GVA, India\nFY2019 (2nd RE) FY2020 (1st RE) FY2021 (2nd RE) FY2022 (2nd AE)\nReal GDP growth 6.5% 4.0% (6.6%) 8.9%\nReal GVA growth 5.9% 4.1% (6.2%) 8.6%\nSource: Government of India, CSO. AE denotes Advance Estimate and RE denotes Revised Estimate.\nThe Government of India announced a growth oriented and expansionary budget for the financial year\n2022-23 (FY2023) with a big bet on investment push to lift economic growth. The compound annual\ngrowth rate for capital expenditure of FY2023 over FY2020 is projected at 28% while revenue expenditure is\ncontained at 12%. The budget’s expectation was that such capex-led growth would take India on a growth\npath even at the cost of higher fiscal deficit.\nUnfortunately, the conflict in Ukraine and the sanctions unleashed by the western countries on Russia",
+      "pages": [
+        32
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_014",
+      "text": "path even at the cost of higher fiscal deficit.\nUnfortunately, the conflict in Ukraine and the sanctions unleashed by the western countries on Russia\nhave led to chaos in global commodity markets. While the crude prices have settled at below US$ 100 after\nreaching a high of US$ 139, India will have to deal with a larger oil import bill. This has already impacted the\nexchange rate, with the Indian ₹ crossing ₹ 77 to the US dollar on 7 March 2022 before settling at below ₹ 76\nat the end of March 2022. How these increased commodity prices will unfold is yet to be seen. What is sure,\nhowever, is that there will be a considerable impact on inflation which was already becoming a cause of\nconcern.\nInflation has emerged as a global challenge both in advanced economies and emerging economies. Surge in\nenergy prices, non-food commodities, input price disruptions of global supply chains and rising freight cost",
+      "pages": [
+        32
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_015",
+      "text": "energy prices, non-food commodities, input price disruptions of global supply chains and rising freight cost\nhave stoked global inflation. In India, retail inflation measured by the Consumer Price Index (CPI) edged up\nto 6.01% y-o-y in January 2022 from 5.66% in December 2021 due to large adverse base effects. Chart C\ndepicts the India’s Inflation rates based on the CPI and the wholesale price index (WPI).\nChart C: India's inflation, CPI and WPI\nOn balance, we believe that India can now counter the threats it may face on account of further mutations of\nthe Covid virus. The inflation challenge needs to be tackled, but without resorting to sharp interest rate hikes,\nwhich will choke off the recovery and effectively throw the baby out with the bath water. The other serious\nrisk relates to major disruptions in the global supply chains. These are mostly emanating from China; and,",
+      "pages": [
+        32
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "bajaj_finance_fy22_operational_mda_016",
+      "text": "risk relates to major disruptions in the global supply chains. These are mostly emanating from China; and,\nmore recently, with the Ukraine conflict, from Russia. It is difficult to predict how these will play out; but it is\nlikely that global supply chain disruptions will have a longer life than the other challenges.\n15\n02-raM 02-rpA 02-yaM 02-nuJ 02-luJ 02-guA 02-peS 02-tcO 02-voN 02-ceD 12-naJ 12-beF 12-raM 12-rpA 12-yaM 12-nuJ 12-luJ 12-guA 12-peS 12-tcO 12-voN 12-ceD 22-naJ 22-beF 22-raM\n14.87\n13.83 13.56\n12.96\n12.07\n13.11 11.16 11.64\n10.74 10.66\n7.89 5.52 6.3 6.26 5.59 5.3 4.91 5.66 6.01\n4.354.48\n4.23\nCPI WPI",
+      "pages": [
+        32
+      ],
+      "metadata": {
+        "company": "Bajaj_Finance",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 205284.04,
+        "pat": 4556.77,
+        "operating_profit": 20768.84,
+        "total_assets": 333718.96,
+        "total_equity": 66319.92,
+        "total_debt": 54363.56,
+        "cfo": -33669.99,
+        "capex": 651.18,
+        "fcf": -34321.17,
+        "roe": 6.87,
+        "operating_margin": 10.12,
+        "pat_margin": 2.22,
+        "ebitda_margin": 10.39,
+        "debt_to_equity": 0.82,
+        "revenue_cagr": 0.62,
+        "pat_cagr": 53.99,
+        "trends": {
+          "roce": "→",
+          "roe": "↓",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-33670 Cr)",
+          "CFO negative in FY23 (Rs.-39480 Cr)",
+          "CFO negative in FY24 (Rs.-65502 Cr)",
+          "CFO negative in FY25 (Rs.-62113 Cr)"
+        ],
+        "market_cap": 325394.69,
+        "current_price": 2036.5,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    }
+  ]
+}

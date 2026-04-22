@@ -1,0 +1,13 @@
+chromadb
+datasets
+google-colab
+huggingface-hub
+langchain-text-splitters
+openpyxl
+pdfplumber
+peft
+requests
+torch
+transformers
+trl
+unsloth

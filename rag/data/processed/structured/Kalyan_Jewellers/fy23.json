@@ -1,0 +1,968 @@
+{
+  "company_name": "Kalyan_Jewellers",
+  "fiscal_year_end": "2023-03-31",
+  "processed_date": "2026-03-07T12:33:38.914573",
+  "source_workbook": "Kalyan_Jewellers_FY23.xlsx",
+  "source_workbook_fy": 23,
+  "BALANCE_SHEET": [
+    {
+      "label": "Kalyan Jewellers India Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "(Amounts in ₹ million)",
+      "value": null,
+      "is_section": true,
+      "row": 3
+    },
+    {
+      "label": "Assets",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Non-current assets",
+      "value": null,
+      "is_section": true,
+      "row": 7
+    },
+    {
+      "label": "Property, plant and equipment",
+      "value": 8738.18,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Capital work-in-progress",
+      "value": 200.49,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Right-of-use assets",
+      "value": 9579.84,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Investment property",
+      "value": 611.36,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "Goodwill on consolidation",
+      "value": 50.56,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Intangible assets",
+      "value": 48.96,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Intangible assets under development",
+      "value": 4.37,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Financial assets",
+      "value": null,
+      "is_section": true,
+      "row": 15
+    },
+    {
+      "label": "Investments",
+      "value": 43.5,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Other financial assets",
+      "value": 1592.49,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Deferred tax assets (net)",
+      "value": 561.93,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Non-current tax assets (net)",
+      "value": null,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Other non-current assets",
+      "value": 539.32,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Total non-current assets",
+      "value": 21971.0,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Current assets",
+      "value": null,
+      "is_section": true,
+      "row": 23
+    },
+    {
+      "label": "Inventories",
+      "value": 70138.75,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Financial assets",
+      "value": null,
+      "is_section": true,
+      "row": 25
+    },
+    {
+      "label": "Trade receivables",
+      "value": 2442.31,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Cash and cash equivalents",
+      "value": 1409.07,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Bank balances other than cash and cash equivalents",
+      "value": 8409.68,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Other financial assets",
+      "value": 629.26,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Other current assets",
+      "value": 790.2,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Total current assets",
+      "value": 83819.27,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "Assets held-for-sale",
+      "value": 1339.1,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "Total assets",
+      "value": 107129.37,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "Equity and liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 37
+    },
+    {
+      "label": "Equity",
+      "value": null,
+      "is_section": true,
+      "row": 38
+    },
+    {
+      "label": "Equity share capital",
+      "value": 10300.53,
+      "is_section": false,
+      "row": 39
+    },
+    {
+      "label": "Other equity",
+      "value": 26046.58,
+      "is_section": false,
+      "row": 40
+    },
+    {
+      "label": "Non-controlling interests",
+      "value": -2.29,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "Total equity",
+      "value": 36344.82,
+      "is_section": false,
+      "row": 42
+    },
+    {
+      "label": "Liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 44
+    },
+    {
+      "label": "Non-current liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 45
+    },
+    {
+      "label": "Financial liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 46
+    },
+    {
+      "label": "Borrowings",
+      "value": 77.73,
+      "is_section": false,
+      "row": 47
+    },
+    {
+      "label": "Lease liabilities",
+      "value": 6643.13,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Provisions",
+      "value": 376.54,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Total non-current liabilities",
+      "value": 7097.4,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "Current liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 52
+    },
+    {
+      "label": "Financial liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 53
+    },
+    {
+      "label": "Borrowings",
+      "value": 16472.12,
+      "is_section": false,
+      "row": 54
+    },
+    {
+      "label": "Metal gold loan",
+      "value": 18535.61,
+      "is_section": false,
+      "row": 55
+    },
+    {
+      "label": "Lease liabilities",
+      "value": 1226.3,
+      "is_section": false,
+      "row": 56
+    },
+    {
+      "label": "Trade payables",
+      "value": null,
+      "is_section": true,
+      "row": 57
+    },
+    {
+      "label": "Total outstanding dues of micro enterprises and small enterprises",
+      "value": 10.01,
+      "is_section": false,
+      "row": 58
+    },
+    {
+      "label": "Total outstanding dues of creditors other than micro enterprises and small enterprises",
+      "value": 11916.88,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "Other financial liabilities",
+      "value": 222.22,
+      "is_section": false,
+      "row": 60
+    },
+    {
+      "label": "Provisions",
+      "value": 130.58,
+      "is_section": false,
+      "row": 61
+    },
+    {
+      "label": "Other current liabilities",
+      "value": 14966.17,
+      "is_section": false,
+      "row": 62
+    },
+    {
+      "label": "Current tax liabilities (net)",
+      "value": 207.26,
+      "is_section": false,
+      "row": 63
+    },
+    {
+      "label": "Total current liabilities",
+      "value": 63687.15,
+      "is_section": false,
+      "row": 64
+    },
+    {
+      "label": "Total equity and liabilities",
+      "value": 107129.37,
+      "is_section": false,
+      "row": 66
+    }
+  ],
+  "PROFIT_AND_LOSS": [
+    {
+      "label": "Kalyan Jewellers India Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "(Amounts in ₹ million)",
+      "value": null,
+      "is_section": true,
+      "row": 3
+    },
+    {
+      "label": "Income",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Revenue from operations",
+      "value": 140714.47,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Other income",
+      "value": 378.91,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Total income",
+      "value": 141093.38,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Expense",
+      "value": null,
+      "is_section": true,
+      "row": 11
+    },
+    {
+      "label": "Cost of materials consumed",
+      "value": 131041.88,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Changes in inventories of finished goods and work-in-progress",
+      "value": -12319.64,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Employee benefits expense",
+      "value": 4405.66,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Finance costs",
+      "value": 3025.65,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Depreciation and amortisation expense",
+      "value": 2445.84,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Other expenses",
+      "value": 6446.26,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Total expenses",
+      "value": 135045.65,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Profit before exceptional items and tax",
+      "value": 6047.73,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Exceptional Items",
+      "value": 332.51,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Profit before tax",
+      "value": 5715.22,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Tax expense",
+      "value": null,
+      "is_section": true,
+      "row": 26
+    },
+    {
+      "label": "Current tax",
+      "value": 1550.07,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Deferred tax",
+      "value": -154.17,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Total tax expense",
+      "value": 1395.9,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Profit for the year",
+      "value": 4319.32,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "Attributable to owners of the Company",
+      "value": 4331.05,
+      "is_section": false,
+      "row": 32
+    },
+    {
+      "label": "Attributable to non-controlling interests",
+      "value": -11.73,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "Other comprehensive income",
+      "value": null,
+      "is_section": true,
+      "row": 35
+    },
+    {
+      "label": "Items that will not be reclassified to profit or loss",
+      "value": null,
+      "is_section": true,
+      "row": 36
+    },
+    {
+      "label": "Remeasurement of employee defined benefit plans",
+      "value": 52.44,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Income tax on above",
+      "value": -13.2,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "Foreign operation translation reserve movement",
+      "value": 537.3,
+      "is_section": false,
+      "row": 39
+    },
+    {
+      "label": "Income tax on above",
+      "value": null,
+      "is_section": true,
+      "row": 40
+    },
+    {
+      "label": "Items that will be reclassified to profit or loss",
+      "value": null,
+      "is_section": true,
+      "row": 41
+    },
+    {
+      "label": "Effective portion of gain and loss on designated portion of hedging instruments in a cash flow hedge",
+      "value": 100.06,
+      "is_section": false,
+      "row": 42
+    },
+    {
+      "label": "Income tax on above",
+      "value": -31.38,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "Total other comprehensive income for the year",
+      "value": 645.22,
+      "is_section": false,
+      "row": 44
+    },
+    {
+      "label": "Attributable to owners of the Company",
+      "value": 645.22,
+      "is_section": false,
+      "row": 45
+    },
+    {
+      "label": "Attributable to non controlling interests",
+      "value": null,
+      "is_section": true,
+      "row": 46
+    },
+    {
+      "label": "Total comprehensive income for the year",
+      "value": 4964.54,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Attributable to owners of the Company",
+      "value": 4976.27,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Attributable to non controlling interests",
+      "value": -11.73,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "Earnings per equity share of face value of ₹10/-",
+      "value": null,
+      "is_section": true,
+      "row": 52
+    },
+    {
+      "label": "Basic",
+      "value": 4.2,
+      "is_section": false,
+      "row": 53
+    },
+    {
+      "label": "Diluted",
+      "value": 4.2,
+      "is_section": false,
+      "row": 54
+    }
+  ],
+  "CASH_FLOW": [
+    {
+      "label": "Kalyan Jewellers India Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "(Amounts in ₹ million)",
+      "value": null,
+      "is_section": true,
+      "row": 3
+    },
+    {
+      "label": "A. Cash flow from operating activities",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Profit after tax",
+      "value": 4319.32,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Adjustments for",
+      "value": null,
+      "is_section": true,
+      "row": 8
+    },
+    {
+      "label": "Depreciation of PPE and amortisation of intangible assets",
+      "value": 1098.63,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Amortisation on right-of-use assets",
+      "value": 1347.21,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "Provision for income tax",
+      "value": 1550.07,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Deferred tax expense/ (credit)",
+      "value": -154.17,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Net loss/ (gain) on disposal of PPE",
+      "value": -5.26,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Property, plant and equipment written off",
+      "value": 39.39,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Impairment of Right of Use Asset on sub lease recognition",
+      "value": 12.85,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Reversal of provision for amortisation Right of Use Assets",
+      "value": -308.13,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Credit impaired trade and other advances written off",
+      "value": 36.37,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Provision for expected credit loss on financial assets",
+      "value": null,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Provision for doubtful insurance claims",
+      "value": 56.15,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Interest income",
+      "value": -272.62,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Unrealised loss/ (gain) on derivative financial instruments",
+      "value": -221.3,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Gain on lease termination",
+      "value": -2.11,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Gain on lease modification",
+      "value": -4.62,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Gain on mutual funds",
+      "value": -0.56,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Exceptional item",
+      "value": 332.51,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Liabilities no longer required written back",
+      "value": -72.6,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Provision for customer loyalty programs",
+      "value": 1.39,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Finance costs",
+      "value": 3025.65,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Operating profit before working capital changes",
+      "value": 10999.53,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Adjustments for",
+      "value": null,
+      "is_section": true,
+      "row": 31
+    },
+    {
+      "label": "(Increase)/decrease in inventories",
+      "value": -12196.16,
+      "is_section": false,
+      "row": 32
+    },
+    {
+      "label": "(Increase)/decrease in trade receivables",
+      "value": -1248.99,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "(Increase)/decrease in other current financial assets",
+      "value": -6.78,
+      "is_section": false,
+      "row": 34
+    },
+    {
+      "label": "(Increase)/decrease in other current assets",
+      "value": 352.83,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "(Increase)/decrease in other non-current financial assets",
+      "value": -162.53,
+      "is_section": false,
+      "row": 36
+    },
+    {
+      "label": "(Increase)/decrease in other non-current assets",
+      "value": 26.86,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Increase/(decrease) in metal gold loan (net)",
+      "value": 3567.48,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "Increase/(decrease) in trade payables",
+      "value": 5375.03,
+      "is_section": false,
+      "row": 39
+    },
+    {
+      "label": "Increase/(decrease) in non-current and current provisions",
+      "value": 65.42,
+      "is_section": false,
+      "row": 40
+    },
+    {
+      "label": "Increase/(decrease) in other financial liabilities",
+      "value": 21.19,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "Increase/(decrease) in other current liabilities",
+      "value": 4629.86,
+      "is_section": false,
+      "row": 42
+    },
+    {
+      "label": "Cash generated from operations",
+      "value": 11423.74,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "Net income tax paid",
+      "value": -1290.03,
+      "is_section": false,
+      "row": 44
+    },
+    {
+      "label": "Net cash flow from operating activities [A]",
+      "value": 10133.71,
+      "is_section": false,
+      "row": 45
+    },
+    {
+      "label": "B. Cash flow from investing activities",
+      "value": null,
+      "is_section": true,
+      "row": 47
+    },
+    {
+      "label": "Payments for PPE, intangibles (including CWIP and capital advances)",
+      "value": -1871.18,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Proceeds from sale of PPE and intangibles",
+      "value": 8.62,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Bank balances not considered as cash and cash equivalents",
+      "value": -2107.75,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "Investments in mutual funds",
+      "value": -75.0,
+      "is_section": false,
+      "row": 51
+    },
+    {
+      "label": "Proceeds from sale of mutual funds",
+      "value": 38.06,
+      "is_section": false,
+      "row": 52
+    },
+    {
+      "label": "Receipts from finance lease",
+      "value": 36.66,
+      "is_section": false,
+      "row": 53
+    },
+    {
+      "label": "Interest received",
+      "value": 131.62,
+      "is_section": false,
+      "row": 54
+    },
+    {
+      "label": "Net cash flow from / (used in) investing activities [B]",
+      "value": -3838.97,
+      "is_section": false,
+      "row": 55
+    },
+    {
+      "label": "C. Cash flow from financing activities",
+      "value": null,
+      "is_section": true,
+      "row": 57
+    },
+    {
+      "label": "Proceeds from long-term borrowings",
+      "value": null,
+      "is_section": false,
+      "row": 58
+    },
+    {
+      "label": "Repayment of long-term borrowings",
+      "value": -365.67,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "Proceeds from/ repayment of short-term borrowings (net)",
+      "value": -1780.28,
+      "is_section": false,
+      "row": 60
+    },
+    {
+      "label": "Infusion of capital by non-controlling interests",
+      "value": null,
+      "is_section": false,
+      "row": 61
+    },
+    {
+      "label": "Payment towards lease liabilities",
+      "value": -1938.99,
+      "is_section": false,
+      "row": 62
+    },
+    {
+      "label": "Finance costs",
+      "value": -2290.95,
+      "is_section": false,
+      "row": 63
+    },
+    {
+      "label": "Net cash used in financing activities [C]",
+      "value": -6375.89,
+      "is_section": false,
+      "row": 64
+    },
+    {
+      "label": "Net decrease in Cash and cash equivalents [A+B+C]",
+      "value": -81.15,
+      "is_section": false,
+      "row": 66
+    },
+    {
+      "label": "Cash and cash equivalents at the beginning of the year",
+      "value": 1490.22,
+      "is_section": false,
+      "row": 67
+    },
+    {
+      "label": "Cash and cash equivalents at the end of the year",
+      "value": 1409.07,
+      "is_section": false,
+      "row": 68
+    }
+  ],
+  "CHANGES_IN_EQUITY": []
+}

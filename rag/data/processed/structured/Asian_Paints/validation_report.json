@@ -1,0 +1,43 @@
+{
+  "company": "Asian_Paints",
+  "validation_timestamp": "2026-02-08T15:03:04.737516",
+  "overall_status": "PASSED_WITH_WARNINGS",
+  "checks": [
+    {
+      "check_name": "file_presence",
+      "status": "PASSED",
+      "message": "All 3 year files present (fy23, fy24, fy25)"
+    },
+    {
+      "check_name": "text_section_quality",
+      "status": "PASSED",
+      "message": "All text sections meet quality thresholds"
+    }
+  ],
+  "files_validated": [
+    {
+      "file": "fy23.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "Accounting equation: Assets (9262.84) < Equity (15992.23) - impossible"
+      ]
+    },
+    {
+      "file": "fy24.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "Accounting equation: Assets (12387.03) < Equity (18728.30) - impossible"
+      ]
+    },
+    {
+      "file": "fy25.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "Accounting equation: Assets (13379.69) < Equity (19399.81) - impossible"
+      ]
+    }
+  ]
+}

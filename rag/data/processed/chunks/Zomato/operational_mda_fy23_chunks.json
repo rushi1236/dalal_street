@@ -1,0 +1,883 @@
+{
+  "metadata": {
+    "company": "Zomato",
+    "year": "FY23",
+    "section": "operational_mda",
+    "total_chunks": 19,
+    "chunk_date": "2026-03-09T18:34:47.208457"
+  },
+  "chunks": [
+    {
+      "chunk_id": "zomato_fy23_operational_mda_001",
+      "text": "Zomato - FY23\nManagement Discussion & Analysis\n================================================================================",
+      "pages": [],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_002",
+      "text": "--- PAGE 34 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nManagement discussion and analysis\nConsolidated audited profit and loss account\n(INR million)\nParticulars FY23 FY22\nIncome\nRevenue from operations 70,794 41,924\nOther income 6,815 4,949\nTotal income 77,609 46,873\nExpenses\nCost of goods sold 13,952 5,246\nEmployee benefits expense 14,650 16,331\nFinance costs 487 120\nDepreciation and amortisation expenses 4,369 1,503\nOther expenses 54,295 38,855\nTotal expenses 87,753 62,055\nLoss before share of profit / (loss) of an associate, exceptional items and tax -10,144 -15,182\nShare of profit / (loss) of an associate and joint venture -3 3\nExceptional items 1 2,974\nLoss before tax -10,146 -12,205\nTax expense -436 20\nLoss for the year -9,710 -12,225\nIncome\nConsolidated revenue from operations increased by INR 28.9 billion (69% YoY) to INR 70.8 billion in FY23 from INR",
+      "pages": [
+        34
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_003",
+      "text": "Tax expense -436 20\nLoss for the year -9,710 -12,225\nIncome\nConsolidated revenue from operations increased by INR 28.9 billion (69% YoY) to INR 70.8 billion in FY23 from INR\n41.9 billion in FY22. Growth in revenue from operations can be attributed to growth in food delivery and Hyperpure\nbusiness and due to the addition of quick commerce, a business which was not consolidated in our books, a year\nago.\n31",
+      "pages": [
+        34
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_004",
+      "text": "--- PAGE 35 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\na) Food delivery revenue from operations grew by INR 11.2 billion (33% YoY) to INR 45.3 billion in FY23 from INR\n34.1 billion in FY22. FY23 commission and other income growth was primarily driven by GOV growth and take-\nrate expansion. Ad income increased during FY23 as we witnessed restaurants increasing their marketing\nbudgets on our platform post COVID and also on account of ad inventory expansion driven by product upgrades.",
+      "pages": [
+        35
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_005",
+      "text": "(Note: Food delivery revenue as per the financial statements is different from the food delivery Adjusted Revenue\nthat we have presented on page 13 and page 20 as that also includes the customer delivery charges that we collect\non behalf of delivery partners from customers. Adjusted Revenue is a metric tracked by the management to\nanalyse the business performance. Refer page 35 for the reconciliation between consolidated Adjusted Revenue\nand revenue from operations)\nb) Hyperpure revenue grew by INR 9.7 billion (180% YoY) to INR 15.1 billion in FY23 from INR 5.4 billion in FY22\nprimarily driven by growth in number of unique restaurants served by Hyperpure from ~51k in FY22 to ~72k in\nFY23. Many of the new cities that were launched in FY22 have grown in scale in FY23, which contributed to the\ngrowth of the business. In addition, Hyperpure also tapped into the quick commerce opportunity and started\nsupplying goods to sellers on Blinkit platform in FY23.",
+      "pages": [
+        35
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_006",
+      "text": "c) Quick commerce business has been consolidated in the books of accounts of Zomato Limited post 10-\nAug-22 and contributed INR 8.1 billion of revenue in FY23.\n\n\nd) Others revenue contribution decreased marginally in FY23 to INR 2.3 billion from INR 2.4 billion in FY22\nprimarily on account of discontinuation of the food delivery services that we offered to Talabat in UAE which\nwas a pass-through revenue (EBITDA neutral) from Nov-22 onwards. The impact of this discontinuation was\nlargely offset by revenue generated through Zomato Live business which was re-launched in FY23 post the\npandemic. FY22 revenue also included revenue from the Nutraceutical segment and Lebanon business, which\nwere discontinued by the Company in FY22.",
+      "pages": [
+        35
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_007",
+      "text": "Other income increased by INR 1.9 billion (38% YoY) to INR 6.8 billion in FY23 from INR 4.9 billion in FY22 on a\nconsolidated basis. Increase in other income was primarily driven by increase in treasury income on account\nof increase in interest rates during the year. Also, the company had funds available for a longer duration in\nFY23 as compared to FY22 as IPO proceeds were available for 8 months in FY22 vs for the full year in FY23.\nPart of the increase in Other income was also due to increase in the interest income earned on loan given to\nBlink Commerce Pvt. Ltd. (BCPL) for the period prior to acquisition of BCPL.\nExpenses\nCost of goods sold (COGS) increased by INR 8.7 billion to INR 14.0 billion in FY23 from INR 5.2 billion in FY22.",
+      "pages": [
+        35
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_008",
+      "text": "COGS primarily relates to the Hyperpure business and has increased in line with the growth in the Hyperpure\nbusiness during the year. Gross margin improved in the Hyperpure business YoY on account of economies of scale\nand due to introduction of delivery charges on certain orders below a minimum order size threshold. FY22 COGS\nalso included inventory purchased for the Nutraceutical business which was discontinued in FY22.\n\n\nEmployee benefits expenses primarily include salaries, wages, bonuses and share-based compensation paid to\nour on-roll employees across our consolidated operations. These costs, on an aggregate basis, decreased to INR\n14.7 billion in FY23 from INR 16.3 billion in FY22 primarily on account of lower share-based payment expenses.\nShare based payment expense declined by INR 3.7 billion YoY to INR 5.1 billion FY23 from INR 8.8 billion in FY22\nNote:\nDetailed audited financial statements are provided in Financial Statements section from page 136 of this report.\n32",
+      "pages": [
+        35
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_009",
+      "text": "--- PAGE 36 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nlargely due to reduction in ESOP accounting charge broadly in line with the accounting treatment for ESOPs\nexplained on page 28 of our last year’s annual report. Reduction in share-based payment expense was\npartially offset by increase in salaries and wages. This increase was largely driven by inclusion of Blinkit’s\nemployees on the Company’s payroll post the closing of the Blinkit acquisition and new hiring done during the\nyear. Zomato, at a consolidated group level, had a total headcount of 6,173 as on March 31, 2023, as compared\nto 4,204 as on March 31, 2022.",
+      "pages": [
+        36
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_010",
+      "text": "Depreciation and amortization expense increased to INR 4.4 billion in FY23 from INR 1.5 billion in FY22. This\nincrease was primarily on account of amortization of the intangible assets which were created at the time of\nthe Blinkit acquisition (under business combination accounting as per Ind AS 103 Business Combination) and\ndue to depreciation on Right of use assets primarily pertaining to the Blinkit business. Please refer to note\n32(a) of consolidated financial statements on page 198 for more details.\nOther expenses\n(INR million)\nParticulars FY23 FY22\nDelivery and related charges\n 25,369\n 18,141\n\nAdvertisement and sales promotion\n 12,274\n 12,168\n\nIT support services, server and communication cost\n 3,867\n 2,888\n\nOutsourced support cost\n 2,969\n 1,724\n\nPayment gateway charges\n 1,551\n 1,187\n\nOthers\n 8,265\n 2,747",
+      "pages": [
+        36
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_011",
+      "text": "Total 54,295 38,855\nDelivery and related charges primarily include payouts1 to delivery partners for last mile deliveries across our\nfood delivery and quick commerce operations. It also includes the delivery partner support cost and cost of\nconsumables issued to delivery partners at the time of onboarding. These costs, on an aggregate basis,\nincreased by INR 7.2 billion to INR 25.4 billion in FY23 from INR 18.1 billion in FY22. Increase in delivery and\nrelated charges was primarily due to (i) increase in total availability fees paid to delivery partners in the food\ndelivery business which grew largely in line with order volume growth while availability fee per order\nremained broadly flat YoY and (ii) inclusion of delivery cost of the quick commerce business in the\nconsolidated books of Zomato Limited, post closing of the Blinkit acquisition. Apart from the above, delivery\npartner support cost and cost of consumables has also increased during the fiscal on account of higher order",
+      "pages": [
+        36
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_012",
+      "text": "partner support cost and cost of consumables has also increased during the fiscal on account of higher order\nvolumes and increase in number of delivery partners onboarded on the platform.",
+      "pages": [
+        36
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_013",
+      "text": "Advertisement and sales promotion expenses primarily include platform funded subsidies (to the extent not\nnetted off from revenue), marketing & branding costs, customer appeasement costs and refunds across our\nNote: \nComprises of (i) availability fees paid by Zomato to the delivery partner over and above the customer delivery charge collected on\nbehalf of delivery partners in the food delivery business and (ii) delivery partner payouts in the quick commerce business.\n33",
+      "pages": [
+        36
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_014",
+      "text": "--- PAGE 37 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nfood delivery and quick commerce operations. These costs, on an aggregate basis, remained broadly flat YoY\nat INR 12.3 billion in FY23 compared to INR 12.2 billion in FY22 as the increase in marketing and ad spends was\nlargely offset by decrease in customer subsidies and refunds. Marketing and advertisement expenses\nincreased YoY in FY23 primarily due to inclusion of the quick commerce marketing spends in the\nconsolidated books of Zomato Limited post the closing of the Blinkit acquisition, which was partially offset\nby a slight reduction in marketing spends in the food delivery business. Merchant and customer refunds also\ndecreased during the fiscal driven by improved customer experience leading to lower number of refund\nclaims.",
+      "pages": [
+        37
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_015",
+      "text": "IT support services, server and communication cost primarily include software subscription cost, server\nhire charges and communication costs incurred for our consolidated operations. These costs, on an\naggregate basis, increased to INR 3.9 billion in FY23 from INR 2.9 billion in FY22 on account of increased\ntraffic on the food delivery platform and consolidation of corresponding quick commerce costs in the\nconsolidated books of Zomato Limited post the closing of the Blinkit acquisition.",
+      "pages": [
+        37
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_016",
+      "text": "Outsourced support cost primarily includes cost related to (i) call center support across our food delivery\nand quick commerce operations and (ii) dark store related off-roll manpower costs in our quick commerce\noperations. This cost has increased to INR 3.0 billion in FY23 from INR 1.7 billion in FY22 on account of\nincrease in order volumes which required us to deploy more staff in our call centres and consolidation of\ncorresponding quick commerce costs in the consolidated books of Zomato Limited post the closing of the\nBlinkit acquisition.\n\n\nPayment gateway charges increased to INR 1.6 billion in FY23 from INR 1.2 billion in FY22 on a consolidated\nbasis primarily on account of increase in GOV in FY23 and inclusion of quick commerce payment gateway\ncharges in the consolidated books of Zomato Limited post the closing of the Blinkit acquisition.",
+      "pages": [
+        37
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_017",
+      "text": "Others includes legal & professional fee, rental expenses, general & admin expenses, insurance costs\namongst others. Post the acquisition of Blinkit, in the consolidated books of Zomato Limited, this cost also\nincludes quick commerce related costs such as warehouse management & associated logistics cost, dark\nstore related expenses, packaging charges, etc. These ‘Others’ costs, on an aggregate basis, increased by\nINR 5.5 billion to INR 8.3 billion in FY23 from INR 2.7 billion in FY22. This increase was primarily due to\ninclusion of costs related to the quick commerce business which were not there a year ago.\n\n\nFor details relating to our FY23 quarterly disclosures, please refer to our shareholders letters published\nduring the fiscal.\nQ1FY23 Q2FY23 Q3FY23 Q4FY23\n34",
+      "pages": [
+        37
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_018",
+      "text": "--- PAGE 38 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nAdditional notes: Adjusted Revenue and Adjusted EBITDA reconciliation\n(INR billion)\nAdjusted Revenue FY23 FY22\nRevenue from operations 70.8 41.9\nAdd: Customer delivery charges 16.1 13.5\nAdjusted Revenue 86.9 55.4\nAdjusted EBITDA FY23 FY22\nProfit/ (loss) for the year -9.7 -12.2\nLess: Other income 6.8 4.9\nAdd: Depreciation & amortisation expense 4.4 1.5\nAdd: Exceptional items 0.0 -3.0\nAdd: ESOP expense (Share-based payment expense) 5.1 8.8\nLess: Rental paid pertaining to ‘Ind AS 116 leases’ 1 0.8 -\nAdd: Tax expenses -0.4 0.0\nAdd: Finance cost 0.5 0.1\nAdjusted EBITDA -7.8 -9.7\nNotes: \nUp until Q1FY23, Adjusted EBITDA did not include the rental expenses on certain leases that are required to be capitalised as per Indian\nAccounting Standard 116 (Ind AS 116). From Q2FY23 onwards, we have included the actual rent paid for the period under such leases in the",
+      "pages": [
+        38
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy23_operational_mda_019",
+      "text": "Accounting Standard 116 (Ind AS 116). From Q2FY23 onwards, we have included the actual rent paid for the period under such leases in the\nAdjusted EBITDA computation to reflect our cash loss / profit more appropriately \nWe have converted millions into single decimal billions and hence there could be some totaling anomalies in the numbers displayed above.\n35",
+      "pages": [
+        38
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY23",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 70794.0,
+        "pat": -971.0,
+        "operating_profit": -9659.0,
+        "total_assets": 215987.0,
+        "total_equity": 194532.0,
+        "total_debt": 58.0,
+        "cfo": -10146.0,
+        "capex": 1030.0,
+        "fcf": -11176.0,
+        "roce": -4.96,
+        "roe": -0.5,
+        "operating_margin": -13.64,
+        "pat_margin": -1.37,
+        "ebitda_margin": -7.47,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    }
+  ]
+}

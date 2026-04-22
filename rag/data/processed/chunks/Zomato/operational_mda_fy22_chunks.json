@@ -1,0 +1,885 @@
+{
+  "metadata": {
+    "company": "Zomato",
+    "year": "FY22",
+    "section": "operational_mda",
+    "total_chunks": 19,
+    "chunk_date": "2026-03-09T18:34:47.205840"
+  },
+  "chunks": [
+    {
+      "chunk_id": "zomato_fy22_operational_mda_001",
+      "text": "Zomato - FY22\nManagement Discussion & Analysis\n================================================================================\n\n\n--- PAGE 26 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nMMaannaaggeemmeenntt ddiissccuussssiioonn aanndd aannaallyyssiiss\nThe opportunity\nAs per Redseer, food consumption, at US$600+ billion in 2020, constitutes about a quarter of India’s GDP.\nMost of this though, is driven by home-cooked food. Food services, defined as non-home cooked food or\nrestaurant food is still highly under penetrated in India and contributes only about 10% to the overall food\nconsumption market.\nThe food services industry in India is expected to grow at a CAGR of over 9% for the next few years. The key\nfactors driving growth in this sector include:\n\na) Growing urbanization\n\nb) Rising consumption driven by higher disposable incomes\n\nc) Change in population demographics more in favor of younger population",
+      "pages": [
+        26
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_002",
+      "text": "a) Growing urbanization\n\nb) Rising consumption driven by higher disposable incomes\n\nc) Change in population demographics more in favor of younger population\n\nd) Growing travel and tourism leading to more global cuisines becoming available in the country and solving\nfor choice\n\n\nThe Indian food services market is also highly fragmented and is dominated by standalone restaurants which\nform a majority of the market as compared to large, organized chains. This fragmented structure makes food\ndelivery players highly relevant in the Indian context as they provide a level playing field to these standalone\nrestaurants who lack resources to compete with large chains in terms of marketing and other capital\nexpenditure.",
+      "pages": [
+        26
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_003",
+      "text": "Given the significantly low penetration of restaurant food in India, we believe that we have a long runaway\nahead in terms of building the market and play a pivotal role in the growth of our key stakeholders and the\nentire ecosystem. Our offerings help improve Assortment, Affordability, Accessibility and Quality (“AAAQ”) of\nrestaurant food for our customers. We are committed to our vision of “better food for more people” by solving\nfor the following key levers for the growth of restaurant food industry in India:\nA wide assortment of restaurant food options ranging from different cuisines and\nA costs to suit customers’ palate and budget drive further demand for restaurant\nssortment food. Also, lucrative earning opportunities for restaurants provided by food\ndelivery players have resulted in a significant increase in number of restaurants\nin India, further improving the Assortment for the customer\nLower operating costs for restaurants who can now operate through cloud\nA",
+      "pages": [
+        26
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_004",
+      "text": "in India, further improving the Assortment for the customer\nLower operating costs for restaurants who can now operate through cloud\nA\nkitchens as well as an efficient last mile delivery fleet reduces the overall costs\nffordability\nfor the restaurants, the benefit of which is also passed on to the customers and\nhence improves the Affordability for customers\nSource: RedSeer, Statista\n23",
+      "pages": [
+        26
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_005",
+      "text": "--- PAGE 27 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nA\nFood ordering at the touch of a button enabled by a widespread delivery network\nccessibility\nhelps improve the Accessibility of restaurant food to customers\nCustomer generated ratings and reviews ensure restaurants that offer good\nQ\nquality food generate more business on the platform. Additionally, our Hyperpure\nuality\noffering provides high quality and fresh ingredients to restaurant partners,\nimproving the overall Quality of restaurant food\nOnline food delivery users as a % of people\nwith access to internet\n500-550 100-125 50-55\n53% Online food delivery users are\n38%\nstill a very small portion of total\n8% online users in India\nChina USA India\nOnline food delivery users / Online food delivery\nPeople with access to internet users (million)\nSource: RedSeer\nWe have seen our customer base and order frequency grow significantly over the last few years. We expect",
+      "pages": [
+        27
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_006",
+      "text": "People with access to internet users (million)\nSource: RedSeer\nWe have seen our customer base and order frequency grow significantly over the last few years. We expect\nthis trend to continue going forward given the large untapped opportunity.\nAnnual transacting customers Customers with annual order frequency > 50\nmillion million\n50+ 2.3\n40 1.7\n28 28\n0.9\n0.6\nFY19 FY20 FY21 FY22 FY19 FY20 FY21 FY22\nAnnual order frequency Annual order frequency\n> 50 but <=80 > 80 but <=100\nAnnual order frequency > 100\n24",
+      "pages": [
+        27
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_007",
+      "text": "--- PAGE 28 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nOur strategic priorities going forward\nA. Core food business: Key focus area, headed for profitability\nOver the past few years, we have been relentlessly executing in our food business to build a trusted platform\nand consumer brand with an extensive network of restaurants and delivery partners. While doing so, we have\nalso been consistently working towards achieving our shareholders expectations of growth alongside\nreduction in operating losses. From FY19 to FY22, our Adjusted Revenue grew at a CAGR of ~58% while our\nAdjusted EBITDA margin improved from -153% to -18%.\nAdjusted Revenue Adjusted EBITDA margin\nINR billion % of Adjusted Revenue\n58% CAGR 55.4\n-18%\n14.0\n-153%\nFY19 FY22 FY19 FY22\nB. Quick commerce: Natural extension of food delivery\nWe have recently announced our entry into quick\ncommerce through the proposed acquisition of Blinkit.\nWe think of quick commerce as a natural extension to Higher",
+      "pages": [
+        28
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_008",
+      "text": "We have recently announced our entry into quick\ncommerce through the proposed acquisition of Blinkit.\nWe think of quick commerce as a natural extension to Higher\nour core food delivery business, since it caters to our profitability\ncustomers’ need for quick delivery of essentials and\nother products. Quick commerce will help us increase\nthe customer wallet share spent on our platform and\nalso drive higher frequency and engagement from our\ncustomers.",
+      "pages": [
+        28
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_009",
+      "text": "TAM Better\nexpansion defensibility\nQuick commerce increases our addressable market, the\npotential profit pool and also makes our business more\ndefensible. This will also help increase our hyperlocal\ndelivery fleet utilisation and reduce the cost of delivery\nover time.\nNote: TAM = Total addressable market\nIn line with our strategic priorities outlined above, we have made certain minority equity investments during\nthis fiscal year.\n25\n\n--- PAGE 29 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nConsolidated audited profit and loss account\n(INR million)\nParticulars FY22 FY21\nIncome\n\nRevenue from operations\n 41,924\n 19,938\n\nOther income\n 4,949\n 1,246\n\nTotal income 46,873 21,184\nExpenses\n\nCost of goods sold\n 5,246\n 1,919\n\nEmployee benefits expense\n 16,331\n 7,408\n\nFinance costs\n 120\n 101\n\nDepreciation and amortisation expenses\n 1,503\n 1,377\n\nOther expenses\n 38,855\n 15,283\n\nShare of profit / (loss) of an associate and joint venture\n -3\n -",
+      "pages": [
+        29
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_010",
+      "text": "Finance costs\n 120\n 101\n\nDepreciation and amortisation expenses\n 1,503\n 1,377\n\nOther expenses\n 38,855\n 15,283\n\nShare of profit / (loss) of an associate and joint venture\n -3\n -\n\nExceptional items\n -2,974\n 3,247\n\nLoss before tax\n -12,205\n -8,151\n\nTax expense\n 20\n 13\n\nLoss for the year -12,225 -8,164\n26\n\n--- PAGE 30 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nIncome\n\n\nRevenue from operations increased by 110% to INR 41.9 billion from INR 19.9 billion in FY21.",
+      "pages": [
+        30
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_011",
+      "text": "Revenue from operations increased by 110% to INR 41.9 billion from INR 19.9 billion in FY21. \n\na) Food delivery revenue grew 126% YoY in FY22 , which was in line with the GOV growth of the business. \n(Note: Food delivery revenue as per the financial statements is different from the food delivery Adjusted\nRevenue that we have presented on pages 9 and 12 as that also includes the customer delivery charges that we\ncollect from the customer. Adjusted Revenue is a metric tracked by the management to analyse the business\nperformance. Refer page 30 for the reconciliation between Adjusted Revenue and revenue from operations)\nb) Hyperpure revenue grew 170% YoY in FY22 which was primarily driven by expanding operations from 6 cities\nas at March 31, 2021 to 10 cities by March 31, 2022 as well as growth in number of unqiue restaurant partners that\npurchased from Hyperpure from 25,091 in FY21 to 51,111 in FY22",
+      "pages": [
+        30
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_012",
+      "text": "c) Other segments revenue decreased 15% YoY in FY22, primarily on account of shut down of most of our\ninternational operations as we decided to focus only on the India business. The Company also discontinued\nother non-core businesses during the year \n\nOther income increased by 297% YoY in FY22 to INR 4.9 billion in from INR 1.2 billion in FY21. Increase in FY22\nhas been primarily on account of increase in interest income from deposits by INR 3.7 billion due to increase in\nbank deposits of the Company from the funds raised during the IPO.\nExpenses\n\n\nCost of goods sold pertains to the Hyperpure business and increased with an increase in Hyperpure revenue.\nThe gross margins in this business have declined slightly on account of investments in city expansion and\nnew customer acquisition.",
+      "pages": [
+        30
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_013",
+      "text": "Employee benefit expenses increased by INR 8.9 billion in FY22 primarily due to increase in the ESOP\nexpenses by INR 7.4 billion. In FY22 the Company had granted 368,500,000 ESOPs to the Managing Director\nand Chief Executive Officer having an aggregate fair value of INR 13.7 billion that will vest over a period of 6\nyears based on certain time and performance conditions. The cost recorded for these ESOP’s in FY22\namounted to INR 7.5 billion. Other than this the increase has been on account of the regular annual appraisal\nand increments cycle during the year and also on account of new hires during the year. Zomato, at a\nconsolidated group level, had a total headcount of 4,204 as on March 31, 2022 as compared to 3,773 as on\nMarch 31, 2021.\nNote:\nDetailed audited financial statements are provided in Financial Statements section on page 110 of this report.\n27",
+      "pages": [
+        30
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_014",
+      "text": "--- PAGE 31 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nNote: ESOP costs are accounted on an accrual basis and do not represent the fair value of ESOPs vested in a\nparticular period. For instance, if an employee is granted ESOPs with a fair value of INR 1,200 which shall vest\nequally in the next 4 years, it would mean that ESOPs with a fair value of INR 300 will vest at the end of each\nyear. In this case the accounting of these ESOPs will happen as follows:\nYear 1 vesting of INR 300 will be fully accounted in 1st year\nYear 2 vesting of INR 300 will be accounted over 2 years, i.e. INR 150 in each year\nYear 3 vesting of INR 300 will be accounted over 3 years, i.e. INR 100 in each year\nYear 4 vesting of INR 300 will be accounted over 4 years, i.e, INR 75 in each year",
+      "pages": [
+        31
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_015",
+      "text": "Hence in the 1st year, the total cost accounted will be 300+150+100+75 = INR 625 which is 52% of the fair\nvalue of the grant, however, only ESOPs with a fair value of INR 300 will vest at the end of year 1.\nOther expenses (INR million)\nParticulars FY22 FY21\nDelivery and related charges\n 18,141\n 5,283\n\nAdvertisement and sales promotion\n 12,168\n 5,271\n\nIT support services, server and communication cost\n 2,888\n 1,536\n\nOutsourced support cost\n 1,724\n 616\n\nPayment gateway charges\n 1,187\n 637\n\nLegal and professional fee\n 602\n 377\n\nOthers\n 2,145\n 1,563",
+      "pages": [
+        31
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_016",
+      "text": "IT support services, server and communication cost\n 2,888\n 1,536\n\nOutsourced support cost\n 1,724\n 616\n\nPayment gateway charges\n 1,187\n 637\n\nLegal and professional fee\n 602\n 377\n\nOthers\n 2,145\n 1,563\n\nTotal 38,855 15,283\nDelivery and related charges increased by INR 12.9 billion in FY22 primarily due to increase in the availability\nfees (additional fees paid by Zomato to the delivery partner over and above the customer delivery charge\ncollected on behalf of the delivery partner) by INR 11.5 billion. The total availability fees paid to the delivery\npartners have gone up on account of increase in the order volumes by 124% in FY22 over FY21 and partly on\naccount of increase in fuel prices during the year. Other than the availability fees, cost of delivery partners\ncall centre and cost of consumables have also gone up in the current year on account of increase in order\nvolumes and number of active delivery partners during the year.",
+      "pages": [
+        31
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_017",
+      "text": "Advertisement and sales promotion expenses increased by INR 6.9 billion in FY22. Overall spends on\nsubsidies have gone up by INR 4 billion which is primarily on account of increase in the order volumes. Also,\nthere has been an increase in digital marketing expenses by INR 1.3 billion on account of over 25 million new\ncustomers acquired in FY22 as compared to 10 million new customers in FY21. Merchant and customer\nrefunds also increased by INR 1.6 billion during the year on account of improving the restaurant and customer\nexperience as we expanded our operations in 500+ additional cities during the year and acquired new\ncustomers and restaurants.\n28\n\n--- PAGE 32 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nIT Support Services, server and communication cost increased by INR 1.4 billion on account of increased\ntraffic on the platform led by increase in the food delivery transactions.",
+      "pages": [
+        32
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_018",
+      "text": "Outsourced support costs have gone up during the year on account of increased order volumes in the\nbusiness and we have added more support staff in our call centres to enhance and improve the customer\nexperience. \n\nPayment gateway charges have increased by INR 550 million on account of increased GOV in FY22 as\ncompared to FY21. YoY increase in payment gateway charges is 86%, however the YoY increase in GOV is\n125%.\nLegal and professional fees have increased by INR 225 million primarily on account of increased cost of\ncontent and menu digitization during the year by INR 100 million. Other than this there has been an increase\nin Directors’ remuneration, legal counsels and other advisor's fees.\nExceptional items in FY22 primarily represents the realised gain in the current year on sale of Fitso to\nCurefit Healthcare Private Limited. Loss in FY21 under exceptional items primarily pertained to the fair value\nloss on account of fair valuation of the CCPS issued to Uber India.\n29",
+      "pages": [
+        32
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "zomato_fy22_operational_mda_019",
+      "text": "--- PAGE 33 ---\nCompany Overview | Statutory Reports: MD&A | Financial Statements\nAdditional notes: Adjusted Revenue and Adjusted EBITDA reconciliation\n(INR billion)\nFY22 FY21\nAdjusted Revenue\nRevenue from operations\n 41.9\n 19.9\n\nAdd: Customer delivery charges\n 13.5\n 6.6\n\nAdjusted Revenue 55.4 26.5\nAdjusted EBITDA FY22 FY21\nProfit/ (loss) for the year\n -12.2\n -8.2\n\nLess: Other income\n -4.9\n -1.2\n\nAdd: Depreciation & amortisation expense\n 1.5\n 1.4\n\nAdd: Exceptional items\n -3.0\n 3.2\n\nAdd: ESOP expense (Share-based payment expense)\n 8.8\n 1.4\n\nAdd: Other expenses\n 0.1\n 0.1\n\nAdjusted EBITDA -9.7 -3.3\nNote: We have converted millions into single decimal billions and hence there could be some totalling anomalies in the numbers\ndisplayed above.\n30",
+      "pages": [
+        33
+      ],
+      "metadata": {
+        "company": "Zomato",
+        "year": "FY22",
+        "suggested_tier": 3,
+        "expected_tier": 3,
+        "confidence": "MEDIUM",
+        "revenue": 4192.4,
+        "pat": -1208.7,
+        "operating_profit": -1208.5,
+        "total_assets": 17327.0,
+        "total_equity": 16498.9,
+        "total_debt": 0.0,
+        "cfo": -1220.5,
+        "capex": 59.0,
+        "fcf": -1279.5,
+        "roce": -7.32,
+        "roe": -7.33,
+        "operating_margin": -28.83,
+        "pat_margin": -28.83,
+        "ebitda_margin": -25.24,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 69.02,
+        "trends": {
+          "roce": "↑",
+          "roe": "↑",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "CFO negative in FY22 (Rs.-1220 Cr)",
+          "CFO negative in FY23 (Rs.-10146 Cr)",
+          "Revenue changed 1588.6% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 268328.0,
+        "current_price": 278.05,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    }
+  ]
+}

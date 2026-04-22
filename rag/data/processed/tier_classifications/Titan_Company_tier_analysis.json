@@ -1,0 +1,464 @@
+{
+  "company": "Titan_Company",
+  "canonical_name": "Titan Company Limited",
+  "sector": "Branded Consumer — Jewellery & Lifestyle",
+  "suggested_tier": 1,
+  "expected_tier": 1,
+  "confidence": "HIGH",
+  "is_nbfc": false,
+  "is_banking": false,
+  "analysis_date": "2026-03-09T15:54:17.321299",
+  "fy22": {
+    "revenue": 28799.0,
+    "pat": 2173.0,
+    "pbt": 2904.0,
+    "finance_costs": 218.0,
+    "depreciation": 399.0,
+    "operating_profit": 3122.0,
+    "_op_source": "computed_pbt_plus_fc",
+    "total_assets": 21194.0,
+    "total_equity": 9333.0,
+    "total_debt": 4.0,
+    "inventories": 13609.0,
+    "receivables": 565.0,
+    "payables": 47944.0,
+    "cfo": 2904.0,
+    "capex": 224.0,
+    "capital_employed": 9337.0,
+    "ebitda": 3521.0,
+    "fcf": 2680.0,
+    "roce": 33.44,
+    "roe": 23.28,
+    "roa": 10.25,
+    "pat_margin": 7.55,
+    "operating_margin": 10.84,
+    "ebitda_margin": 12.23,
+    "debt_to_equity": 0.0
+  },
+  "fy23": {
+    "revenue": 40575.0,
+    "pat": 3250.0,
+    "pbt": 4447.0,
+    "finance_costs": 300.0,
+    "depreciation": 441.0,
+    "operating_profit": 4747.0,
+    "_op_source": "computed_pbt_plus_fc",
+    "total_assets": 27023.0,
+    "total_equity": 11904.0,
+    "total_debt": 0.0,
+    "inventories": 16584.0,
+    "receivables": 674.0,
+    "payables": 45791.0,
+    "cfo": 1370.0,
+    "capex": 432.0,
+    "_cfo_source": "screener",
+    "capital_employed": 11904.0,
+    "ebitda": 5188.0,
+    "fcf": 938.0,
+    "roce": 39.88,
+    "roe": 27.3,
+    "roa": 12.03,
+    "pat_margin": 8.01,
+    "operating_margin": 11.7,
+    "ebitda_margin": 12.79,
+    "debt_to_equity": 0.0
+  },
+  "fy24": {
+    "revenue": 51084.0,
+    "pat": 3496.0,
+    "pbt": 4623.0,
+    "finance_costs": 619.0,
+    "depreciation": 584.0,
+    "operating_profit": 5242.0,
+    "_op_source": "computed_pbt_plus_fc",
+    "total_assets": 31550.0,
+    "total_equity": 9393.0,
+    "total_debt": 3302.0,
+    "inventories": 19051.0,
+    "receivables": 1018.0,
+    "payables": 54414.0,
+    "cfo": 1695.0,
+    "capex": 691.0,
+    "_cfo_source": "screener",
+    "capital_employed": 12695.0,
+    "ebitda": 5826.0,
+    "fcf": 1004.0,
+    "roce": 41.29,
+    "roe": 37.22,
+    "roa": 11.08,
+    "pat_margin": 6.84,
+    "operating_margin": 10.26,
+    "ebitda_margin": 11.4,
+    "debt_to_equity": 0.35
+  },
+  "fy25": {
+    "revenue": 60456.0,
+    "pat": 3337.0,
+    "pbt": 4535.0,
+    "finance_costs": 953.0,
+    "depreciation": 693.0,
+    "operating_profit": 5488.0,
+    "_op_source": "computed_pbt_plus_fc",
+    "total_assets": 40647.0,
+    "total_equity": 11624.0,
+    "total_debt": 595.0,
+    "inventories": 28184.0,
+    "receivables": 1068.0,
+    "payables": 74369.0,
+    "cfo": -541.0,
+    "capex": 494.0,
+    "_cfo_source": "screener",
+    "capital_employed": 12219.0,
+    "ebitda": 6181.0,
+    "fcf": -1035.0,
+    "roce": 44.91,
+    "roe": 28.71,
+    "roa": 8.21,
+    "pat_margin": 5.52,
+    "operating_margin": 9.08,
+    "ebitda_margin": 10.22,
+    "debt_to_equity": 0.05
+  },
+  "multi_year": {
+    "roce_by_year": {
+      "FY22": 33.44,
+      "FY23": 39.88,
+      "FY24": 41.29,
+      "FY25": 44.91
+    },
+    "roe_by_year": {
+      "FY22": 23.28,
+      "FY23": 27.3,
+      "FY24": 37.22,
+      "FY25": 28.71
+    },
+    "pat_by_year": {
+      "FY22": 2173.0,
+      "FY23": 3250.0,
+      "FY24": 3496.0,
+      "FY25": 3337.0
+    },
+    "cfo_by_year": {
+      "FY22": 2904.0,
+      "FY23": 1370.0,
+      "FY24": 1695.0,
+      "FY25": -541.0
+    },
+    "fcf_by_year": {
+      "FY22": 2680.0,
+      "FY23": 938.0,
+      "FY24": 1004.0,
+      "FY25": -1035.0
+    },
+    "revenue_by_year": {
+      "FY22": 28799.0,
+      "FY23": 40575.0,
+      "FY24": 51084.0,
+      "FY25": 60456.0
+    },
+    "roce_years_above_18": 3,
+    "roce_years_above_15": 3,
+    "roe_years_above_15": 3,
+    "fcf_positive_years": 2,
+    "fcf_data_years": 3,
+    "cfo_positive_years": 2,
+    "op_profit_positive_years": 3,
+    "pat_positive_years": 3,
+    "revenue_cagr_3y": 28.04,
+    "pat_cagr_3y": 15.37,
+    "pat_cagr_note": null,
+    "revenue_yoy_fy25": 18.35,
+    "pat_yoy_fy25": -4.55,
+    "pat_margin_compression_pp": -1.32,
+    "roce_trend": "↑",
+    "roe_trend": "→",
+    "cfo_trend": "→",
+    "pat_margin_trend": "↓",
+    "discontinuity": {
+      "discontinuous": false
+    },
+    "context_flags": [
+      "CFO negative in FY25 (Rs.-541 Cr)"
+    ]
+  },
+  "tier1_checklist": {
+    "roce_check": {
+      "label": "ROCE ≥18% for 2+ of 3 years",
+      "value": 3,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 33.43686408910785,
+        "FY23": 39.87735215053764,
+        "FY24": 41.29184718393068,
+        "FY25": 44.91365905556919
+      },
+      "latest": 44.91365905556919,
+      "note": null
+    },
+    "roe_check": {
+      "label": "ROE ≥15% for 2+ of 3 years",
+      "value": 3,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 23.282974391942567,
+        "FY23": 27.301747311827956,
+        "FY24": 37.2192057915469,
+        "FY25": 28.707845836200963
+      }
+    },
+    "pat_cagr_check": {
+      "label": "PAT CAGR 3Y ≥12%",
+      "value": 15.371576412667975,
+      "threshold": 12.0,
+      "unit": "%",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 2173.0,
+        "FY23": 3250.0,
+        "FY24": 3496.0,
+        "FY25": 3337.0
+      }
+    },
+    "fcf_check": {
+      "label": "FCF positive in 2 of 3 years",
+      "value": 2,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 2680.0,
+        "FY23": 938.0,
+        "FY24": 1004.0,
+        "FY25": -1035.0
+      },
+      "data_years": 3
+    },
+    "revenue_check": {
+      "label": "Revenue stable or growing (CAGR ≥ -5%)",
+      "value": 28.042457369858308,
+      "threshold": -5.0,
+      "unit": "% CAGR",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 28799.0,
+        "FY23": 40575.0,
+        "FY24": 51084.0,
+        "FY25": 60456.0
+      }
+    },
+    "overall": {
+      "pass": true,
+      "passes": [
+        "roce_check",
+        "roe_check",
+        "pat_cagr_check",
+        "fcf_check",
+        "revenue_check"
+      ],
+      "fails": [],
+      "skips": [],
+      "summary": "5 pass, 0 fail, 0 skip → PASS"
+    }
+  },
+  "tier2_checklist": {
+    "revenue_cagr_check": {
+      "label": "Revenue CAGR 3Y ≥25%",
+      "value": 28.042457369858308,
+      "threshold": 25.0,
+      "unit": "%",
+      "result": "PASS"
+    },
+    "op_profit_check": {
+      "label": "Operating profit positive in 2+ of 3 years",
+      "value": 3,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS"
+    },
+    "pat_positive_check": {
+      "label": "PAT positive in 2 of 3 years",
+      "value": 3,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 2173.0,
+        "FY23": 3250.0,
+        "FY24": 3496.0,
+        "FY25": 3337.0
+      }
+    },
+    "cfo_check": {
+      "label": "CFO positive or improving trend",
+      "positive_years": 2,
+      "trend": "→",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 2904.0,
+        "FY23": 1370.0,
+        "FY24": 1695.0,
+        "FY25": -541.0
+      }
+    },
+    "roce_check": {
+      "label": "ROCE ≥12% OR improving trend",
+      "value": 44.91365905556919,
+      "threshold": 12.0,
+      "trend": "↑",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 33.43686408910785,
+        "FY23": 39.87735215053764,
+        "FY24": 41.29184718393068,
+        "FY25": 44.91365905556919
+      }
+    },
+    "overall": {
+      "pass": true,
+      "passes": [
+        "revenue_cagr_check",
+        "op_profit_check",
+        "pat_positive_check",
+        "cfo_check",
+        "roce_check"
+      ],
+      "fails": [],
+      "skips": [],
+      "summary": "5 pass, 0 fail, 0 skip → PASS"
+    }
+  },
+  "tier3_checklist": {
+    "revenue_cagr_check": {
+      "label": "Revenue CAGR 3Y ≥40% (hyper-growth)",
+      "value": 28.042457369858308,
+      "threshold": 40.0,
+      "unit": "%",
+      "result": "FAIL"
+    },
+    "gross_margin_check": {
+      "label": "Operating margin stable or improving (≤2pp compression)",
+      "fy22": 10.840654189381576,
+      "fy25": 9.077676326584623,
+      "delta_pp": -1.76,
+      "result": "PASS"
+    },
+    "cash_burn_check": {
+      "label": "Cash burn slowing (CFO/FCF improving)",
+      "cfo_trend": "→",
+      "fcf_fy22": 2680.0,
+      "fcf_fy25": -1035.0,
+      "result": "FAIL"
+    },
+    "overall": {
+      "pass": false,
+      "passes": [
+        "gross_margin_check"
+      ],
+      "fails": [
+        "revenue_cagr_check",
+        "cash_burn_check"
+      ],
+      "skips": [],
+      "summary": "1 pass, 2 fail, 0 skip → FAIL"
+    }
+  },
+  "active_checklist": {
+    "roce_check": {
+      "label": "ROCE ≥18% for 2+ of 3 years",
+      "value": 3,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 33.43686408910785,
+        "FY23": 39.87735215053764,
+        "FY24": 41.29184718393068,
+        "FY25": 44.91365905556919
+      },
+      "latest": 44.91365905556919,
+      "note": null
+    },
+    "roe_check": {
+      "label": "ROE ≥15% for 2+ of 3 years",
+      "value": 3,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 23.282974391942567,
+        "FY23": 27.301747311827956,
+        "FY24": 37.2192057915469,
+        "FY25": 28.707845836200963
+      }
+    },
+    "pat_cagr_check": {
+      "label": "PAT CAGR 3Y ≥12%",
+      "value": 15.371576412667975,
+      "threshold": 12.0,
+      "unit": "%",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 2173.0,
+        "FY23": 3250.0,
+        "FY24": 3496.0,
+        "FY25": 3337.0
+      }
+    },
+    "fcf_check": {
+      "label": "FCF positive in 2 of 3 years",
+      "value": 2,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 2680.0,
+        "FY23": 938.0,
+        "FY24": 1004.0,
+        "FY25": -1035.0
+      },
+      "data_years": 3
+    },
+    "revenue_check": {
+      "label": "Revenue stable or growing (CAGR ≥ -5%)",
+      "value": 28.042457369858308,
+      "threshold": -5.0,
+      "unit": "% CAGR",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 28799.0,
+        "FY23": 40575.0,
+        "FY24": 51084.0,
+        "FY25": 60456.0
+      }
+    },
+    "overall": {
+      "pass": true,
+      "passes": [
+        "roce_check",
+        "roe_check",
+        "pat_cagr_check",
+        "fcf_check",
+        "revenue_check"
+      ],
+      "fails": [],
+      "skips": [],
+      "summary": "5 pass, 0 fail, 0 skip → PASS"
+    }
+  },
+  "demotion_triggers": [
+    {
+      "severity": "REVIEW",
+      "type": "cfo_negative",
+      "message": "CFO negative in FY25 (Rs.-541 Cr)",
+      "action": "REVIEW"
+    }
+  ],
+  "recommendation": {
+    "action": "WATCH",
+    "reasoning": "1 review trigger(s) — monitor closely"
+  }
+}

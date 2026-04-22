@@ -1,0 +1,434 @@
+Dixon Technologies - FY22
+Management Discussion & Analysis
+================================================================================
+
+
+--- PAGE 72 ---
+Management Discussion and Analysis
+Indian EMS Industry
+The EMS industry has grown in prominence over the last H 2,654 billion (USD 36 Billion) in FY21, and is expected to grow
+decade particularly in the last five years. The robust growth of to H 9,963 Billion (USD 135 Billion) in FY26 with a CAGR of 30%.
+India's electronics industry is primarily driven by huge domestic However, the contribution of Indian EMS companies is around
+demand for products that can be attributed to a multitude of 40%, which is valued at H 1,069 Billion (USD 14 Billion) in FY21,
+factors, including growing rising disposable incomes, favourable which is expected to grow at 41% CAGR to reach H 5,978 Billion
+duty structures and large scale public procurement needs (USD 81 Billion) by FY26.
+driven by Government projects such as broadband connectivity
+Total addressable market
+to villages, rural electrification and e-governance programs. A
+(USD 36 bn in FY 21)
+huge domestic market and increasing export opportunities have
+placed the Indian electronics industry in an enviable position on
+the global map. India is now being recognized for its R&D hubs,
+design & engineering services and Electronics System Design
+and Manufacturing (ESDM). India is gaining recognition as one
+of the best low cost destinations for manufacturing. In the recent
+years, with costs rising in other countries, India has been able to
+further expand the benefit on the cost front.
+For the Electronics industry, the government clearly aims to
+position India as a global hub for ESDM by encouraging & driving
+capabilities in the country for developing core components, &
+creating an enabling environment for the industry to compete
+globally. Towards this, the Govt. has promoted entire ecosystem
+Addressable market includes Mobile phone, television, Telecom
+of the Indian electronics industry through incentive schemes
+& Networking Computer hardware, Mechanics, Electric Vehicle,
+such as;
+Hearable & Others
+• Incentive support to companies that are engaged in
+Silicon Semiconductor Fabs, Display Fabs and Compound
+Segment Overview
+Semiconductors / Silicon Photonics / Sensors (including
+MEMS) Fabs Semiconductor Packaging (ATMP / OSAT) and
+I. Consumer electronics
+Semiconductor Design (Design Linked Incentive or DLI);
+Television is one of India's fastest growing consumer
+• Production Linked Incentive (PLI) for IT hardware, Large
+electronics products. TV penetration level in India is
+scale electronics manufacturing, White Goods, Telecom &
+approximately 65%, which is the highest among the
+Networking Products and others.
+consumer electronics. The market size of television was 16.3
+Million units in FY21 & is expected to reach 28.2 Million in
+• Phased Manufacturing Program to promote domestic
+FY 26, at 12% CAGR. Smart TV market size grew by 55-65%
+manufacturing of Mobile Phones and various sub-
+year-on-year between 2019 and 2021, mainly driven by the
+assemblies involved in manufacturing of Mobile Phones
+availability of HD content, internet connectivity & declining
+• Scheme for Promotion of Manufacturing of Electronics prices. Dixon is the one of the largest LED TV manufacturer
+Components and Semiconductors (SPECS) in India with annual capacity of 5.5 Million & have further
+expanded its annual capacity to 6 Million sets including
+• Electronic Manufacturing cluster (EMC) 2.0 backward integration in LCM and SMT lines which is the
+largest capacity in India catering to around 35% of India’s
+These incentive schemes will boost investment in the entire requirement
+value chain of the Indian electronics industry include designing
+and ensure local availability of components (Integrated Circuits We have a total area of more than 450,000 sq feet in our
+(ICs), Chipsets, System of Chips (SoCs), Systems or IP Core etc. integrated campus at Tirupati which is fully backward
+and enable Indian Electronics industry to be more self-reliant integrated. We are further investing in injection moulding
+and export oriented. Development of local manufacturing unit in the campus in line with our backward integration
+ecosystem will strengthen the local supply chain thereby strategy.
+improving time to market, reducing lead times, saving precious
+foreign exchange, reducing component and logistics costs, and The Consumer electronics segment is largest segment
+making electronics products more affordable in the coming of the company, which contributed 48% of total revenue.
+years. The total addressable EMS market in India was valued at The revenue was H 5,169 Crore in FY 21-22 as against
+1202
+YF
+41
+22
+6202
+YF
+18
+45
+Dixon Technologies (India) Limited
+100%
+50%
+0%
+72
+
+--- PAGE 73 ---
+H 3,856 Crore in the same period of last year, a strong growth The major customers in this segment are Signify, Panasonic,
+of 34%. Operating profit witnessed a growth of 20%, from H Wipro, Bajaj, Syska, Orient, Polycab, Luminous, Crompton
+103 Crore in FY 20-21 to H 125 Crore in FY 21-22 etc.
+Dixon has marquee customers including both domestic &
+Global brands. The major customers in this segment are
+Xiaomi, Samsung, Hisense, VU, Nokia, Panasonic, TCL, Lloyd,
+Flipkart, Philips, Toshiba etc
+LED Monitors: In FY 21-22, We have started manufacturing
+of LED monitors for Dell. & the order book is strong for
+current fiscal year & we expect the margins to be in similar
+range as LED TV.
+Revenue
+(Crore)
+III. Home Appliances:
+The Indian Washing Machine Market is valued around
+H 12,000 Crore in FY22 and expected to grow with 7.3% CAGR
+to reach around H 18,000 Crore by FY 28. With technological
+advancement in the products and rising number of product
+variants available from multiple market players in the
+country is driving this growth coupled with rising disposable
+income and growing household expenses. Rapid growth in
+II. Lighting Products the urbanization and evolving lifestyle of the population in
+the country also play a vital role in the growth of the Indian
+The Indian LED lighting market reached a value of US$ 2.8 Washing Machine Market. Increasing purchase power
+Billion in 2021 & expected to reach US$ 9.7 Billion by 2027, & product innovation, are expected to boost the Indian
+exhibiting a CAGR of 23% during FY21-FY27. The escalating Washing Machine Market during the forecast period
+demand for energy-efficient lighting solutions, along
+with the introduction of cost-effective smart LED lighting In Semi Automatic Category, company has the largest
+solutions with improved controls, is primarily driving the portfolio of 160 odd models ranging from 6 kg -14 kg. We
+Indian LED lighting market. are expanding our capacities to 2.4 Million annually in
+this category as our additional infrastructure footprint in
+Dixon is the largest ODM player in lighting & have the largest Dehradun will be ready in FY 22-FY23, to meet the increased
+capacity in various SKU’s. In LED bulb we have a capacity demand.. The demand scenario and the order book in this
+of 300 Million which is 50% of the Indian requirement. We vertical looks healthy
+have already expanded the capacity in battens to 60 Million
+& Downlighter to 18 Million, which is around 50% of total In Fully automatic category, we have a capacity of 0.6 Million
+Indian market requirement with 96 variants across 6.5-11 kg with Bosch as our Anchor
+customer. We have added new customers in this category &
+We will start investing under the PLI scheme for have entered into agreements with new customers whose
+manufacturing of LED Lighting components in FY 22-23 production is likely to commence by Q2, FY23
+through our wholly owned subsidiary “Dixon Technologies
+Solutions Pvt Ltd” in line with our backward integration We are now increasingly focussing and investing on making
+strategy which will make us even more competitive and cost our segment more R&D driven to serve the industry with the
+effective. We will make a total investment of H 100 Crore over latest and innovative technologies
+a period of 5 years starting next fiscal year.
+Home Appliance segment contributed 7% to the total
+Lighting Segment contributed 12% of total revenue in FY revenue of the company, while the revenues were H 709
+22, revenues was H 1,284 Crore in FY 22 as against H 1,104 Crore in FY 22 as against H 431 Crore in FY 21, a growth of
+Crore in same period last year and operating profit was H 88 64% & operating profit was H 54 Crore in FY 22 as against
+Crore in FY 22 as against H 97 Crore in FY 21. We have taken H 40 Crore in FY 21, a growth of 36% led by passing on the
+decisive actions on both the cost and pricing side to mitigate impact of commodity costs to customers, improved operating
+the inflationary pressures and delivered strong results. leverage & cost optimisation measures
+81-7102
+YF
+91-8102
+YF
+02-9102
+YF
+12-0202
+YF
+22-1202
+YF
+Revenue
+(Crore)
+1,073 1,194 2,095 3,856 5,169
+CAGR:
+48%
+81-7102
+YF
+91-8102
+YF
+02-9102
+YF
+12-0202
+YF
+22-1202
+YF
+774 919 1,140 1,104 1,284
+CAGR:
+13%
+Corporate
+Overview
+Statutory
+Reports
+Financial
+Statements
+Annual Report 2021-22
+73
+
+--- PAGE 74 ---
+The major customers in this segment are Samsung, Godrej, Overall Mobile phone & EMS Division segment contributed
+Voltas- Beko, Panasonic, Lloyd, Flipkart, Haier, Reliance etc. 29% to overall company revenue in FY 22, The Revenue for
+FY 22 was H 3,138 Crore as against H 840 Crore in the same
+period of last year, a robust growth of 274%. The operating
+profits of the segment was H 97 Crore against H 40 Crore
+same period of last year, up 145%.
+Revenue
+(Crore)
+IV. Mobile Phones & EMS Division :
+In FY21, the size of the Indian mobile phone market was
+estimated to be 263 Million units by sales volume & expected
+to grow at a CAGR of 11.5%, from FY21 to FY26 to reach 454 V. Set Top Box:
+Million units by sales volume.
+In this vertical, we have manufactured set top boxes for Jio
+Smartphone market share is expected to increase by 5-7% (Den & Hathway), Dish TV, Siti cable, Sun TV in FY 21-22 &
+year-on-year & expected to penetrate 76% of the total reported revenues of H 276 Crore & order book in this vertical
+market by FY26, up from 58% in FY21 by sales volume. One looks stable
+of the key factors driving the growth of smart phones is the
+VI. Security Surveillance (Camera & DVR) :
+shrinking price difference between feature phones and smart
+phones. Aside from aesthetics, the increasing popularity of
+The order book in this segment looks very healthy & we
+smartphones can be attributed to advancements in higher
+are going in for further capacity expansion from 10 Million
+RAM, high-quality cameras, processors for faster mobile
+p.a to 14 Million p.a. in FY 22-23. For this, we are relocating
+phone operation, as well as other functions such as longer
+from our existing set up in Tirupati to Kopparthy Electronic
+battery life, better applications and larger screens.
+Manufacturing Cluster where we have taken 2 Lac sq ft
+constructed facility.
+Our Motorola mobile business has now ramped up &
+stabilized with monthly volumes touching 400 k & we have a
+This segment contributed 4% in overall company revenue in
+strong order book for both domestic & export markets FY 22, the 50% share of Dixon revenues was H 396 Crore in
+FY 22 as against H 218 Crore in the same period of last year.
+We have also started manufacturing Nokia’s feature phones
+The operating profits of the segment was H 15 Crore against
+business in addition to smart phones, the expected monthly
+H 6.1 Crore same period of last year, a growth of 147%
+volumes once stabilised will be 0.5 Million units.
+In addition, our Samsung order book for 4G & 5G smart
+phones have increased from 1 Million/month to 1.5 Million/
+month & likely to grow to 1.7 Million/ month in FY 22-23
+We are the first domestic company to achieve the ceiling
+revenues for FY 21-22 & investment thresholds prescribed
+under the mobile PLI Scheme & the workings of the same
+have been audited & appraised & the final report has also
+been shared by the project management agency with the
+Ministry of Electronics & we expect to realize the incentive
+claim in the coming months
+81-7102
+YF
+91-8102
+YF
+02-9102
+YF
+12-0202
+YF
+22-1202
+YF
+Revenue
+(Crore)
+670 355 537 840 3,138
+CAGR:
+47% 81-7102
+YF
+91-8102
+YF
+02-9102
+YF
+12-0202
+YF
+22-1202
+YF
+250 374 396 431 709
+CAGR:
+30%
+Revenue
+(Crore)
+81-7102
+YF
+91-8102
+YF
+02-9102
+YF
+12-0202
+YF
+22-1202
+YF
+Dixon Technologies (India) Limited
+49 112 216 218 396
+CAGR:
+69%
+74
+
+--- PAGE 75 ---
+New opportunities which the company is perusing: X. Inverter controller boards for Air conditioners
+VII. Refrigerators A 40:60 JV has been formed with Rexxam to manufacture
+Inverter controller boards for Air conditioners. Rexxam is
+Dixon has planned to initially create a capacity of 1.2 Million a design & technology partner for Daikin & bring strength
+Direct cool category which will be further expanded to Frost in PCBA designing. Rexxam wants to make India as a
+Free category (Indian Market is 10 Million in Direct cool & 4 manufacturing hub for its customers for both domestic &
+Million in other segments) under various product categories export markets.
+of 170L- 235L with multiple features & different star rating
+The JV Company is a beneficiary under the PLI & will make a
+The product design have been made, technology partner total investment of H 51 Crore over a period of 5 years.
+have been finalized & construction will commence soon on
+the acquired 20 acres of land in Greater Noida & orders for We have finalized the manufacturing location in Noida and
+the machinery will be placed in FY 22-23. We have started production to commence under the JV in FY 22-23. Revenue
+engaging with various potential customers & the mass potential is quite immense with a healthy EBITDA margin &
+production is most likely to commence in FY 23-24 strong return ratios
+VIII. Laptops & Tablets/ IT Hardware Products XI. Wearables & Hearables :
+We started manufacturing laptops for “Acer” in Dec 21 with a Indian market is the 3rd largest market globally & one of the
+healthy order book & we are also in advance stages to close an fastest growing markets in Wearables
+agreement for manufacturing of Tablets with one of the largest
+We have entered into a 50:50 JV with Imagine Marketing
+brands & the production is likely to commence in FY 22-23
+Limited for its flagship brand “boAt” for manufacturing
+Dixon is one of the beneficiaries under the PLI for “IT “Wearables & Hearables”.
+Hardware products” & have achieved the thresholds for
+Currently, we are manufacturing True Wireless Stereo (TWS)
+investment and revenue for FY 21-22. We are keenly waiting
+of boAt and will be shifting the manufacturing to a new plant
+for the revised PLI to be announced with a bigger basket of
+in Noida & would also start production of “Neckbands” . As
+incentives.
+the partnership strengthens more product categories like “
+IX. Telecom & Networking Products Bluetooth speakers” & “ Smart watches” which has a high
+growth market will also get manufactured.
+We have a 51:49 JV with Beetel for manufacturing of
+Telecom & Networking products under the PLI scheme of
+the government. Currently, Our operations has started for
+manufacturing the ONT’s, Modem, routers for Airtel & have
+a very strong order book in this vertical.
+Segment Overview & Financial Overview
+Verticals Product/Services Revenue
+Consumer Electronics LED TVs, AC PCB 34% YoY growth from H 3,856crores in FY 20-21 to H 5,169 Crore in FY 21-22
+Home Appliance Washing Machines 64% YoY growth from H 431 Crore in FY 20-21 to H 709 Crore in FY 21-22
+Lighting Products LED Bulbs, Battens, 16% YoY degrowth from H 1,104 Crore in FY 20-21 to H 1,284 Crore in FY 21-22
+Downlighters etc
+Mobile Phones & EMS Feature & Smart Phones, 274% YoY growth from H 840 Crore in FY 20-21 to H 3,138 Crore in FY 21-22
+Medical Electronics, Set top
+boxes, IT products, Telecom
+Security Systems CCTV camera and Digital 82% YoY growth from H 218 Crore in FY 20-21 to H 396 Crore in FY 21-22
+Video Recorders (DVRs)
+Corporate
+Overview
+Statutory
+Reports
+Financial
+Statements
+Annual Report 2021-22
+75
+
+--- PAGE 76 ---
+Dixon Technologies (India) Limited
+Financial Overview
+(H in Lakhs)
+31-Mar-22 31-Mar-21
+Total Income (H Crore)* 10,701 6,450
+EBITDA (H Crore)* 383 288
+PAT (H Crore)* 190 160
+Net Debt equity ratio** 0.1 (0.01)
+Interest Coverage Ratio# 6.8 8.9
+Current Ratio## 1.2 1.1
+Debtor turnover days! 41 46
+Inventory turnover days!! 31 26
+Operating Profit Margin^ 3.5% 4.4%
+Net Profit Margin^^ 1.8% 2.5%
+Return on Net worth^! 21.9% 25.0%
+**(Long term borrowing + short term borrowing + current maturities less current investment, cash and bank balance)/ Total Equity
+#Finance cost/ EBIT
+##Current assets/ current liabilities
+!Average receivables/ income from operations x 365 days
+!!Average receivable / income from operations x 365 days
+^Operating profit/Income from operation
+^^PAT/Income from operation
+^!Net Profit / Average Shareholder fund
+ODM % share in Revenue
+Consumer Lighting Home
+Years
+electronics Products Appliances
+FY 2022 4% 91% 100%
+FY 2021 5% 90% 100%
+FY 2020 6% 87% 100%
+FY 2019 9% 71% 100%
+FY 2018 6% 40% 100%
+FY 2017 12% 45% 100%
+Risk Mitigation Client Concentration Risk
+Globalization Risk Depending on limited number of clients for a majority share of
+the revenue poses a risk to the company. This risk is in terms
+The electronics industry of India faces tough competition by the of the fact that company may lose any of its key customers or
+electronic goods imported from China. Cheap imports from China a problem in the customer’s business may affect the company
+will further pose a challenge in front of the electronics industry. as well.
+Experience Regulatory Risk
+Experience matters the most when it comes to identifying The business in which Dixon deals in, requires the company to
+the right opportunities for business of the company. It is also obtain or renew permits and licenses in a timely manner. The
+important to work in a direction that will help to capture the failure to do so may poses a risk to the company’s revenue.
+opportunity available.
+Technology Risk
+Industry Risk
+The business in which Dixon deals in is affected with rapid change
+Industry risk is when the industry has a whole may reach at a in technology. The company has to adopt dynamic changes in
+stagnant or declining position. This risk will not only affect a technology under electronics industry. The company has to be
+particular company but it will also affect the industry in which up to date with the rapidly changing technologies.
+company deals in.
+76
+
+--- PAGE 77 ---
+Dixon has installed measures which lead to a cost-effective way is planning to launch fully automatic washing machines to be in
+of production. Moreover, the company’s aim to emerge as a cost- line with the change in technology.
+efficient player and attain cost leadership will help it mitigate any
+global economic risks.
+Internal Control System
+The company is in the electronics business since 1993, thus
+The Company has an effective and reliable internal control having an experience of nearly 30 years. Company’s senior
+system commensurate with the size of its operations. At the
+management has an average experience of about 30 years
+same time, it adheres to local statutory requirements for orderly
+in the industry. This allows the company to capture the right
+and efficient conduct of business, safeguarding of assets, the
+opportunities at right time.
+detection and prevention of frauds and errors, adequacy and
+Dixon is in the industry of electronics. With rise in standard of completeness of accounting records and timely preparation of
+living of people, and a change in lifestyle electronics industry is reliable financial information. The efficacy of the internal checks
+expected to grow in the years to come. The industry may face a and control systems is validated by self-audits and internal as
+change in preference but it will never cease to exist. well as statutory auditors.
+Dixon has successfully maintained a strong relationship with
+Human Resource
+its key customers. Some of its customers are connected with
+the company since last 10-12 years. Also, Dixon is constantly
+People remain the most valuable asset of your Company. Your
+expanding its customer base which will help it to deal with this
+Company follows a policy of building strong teams of talented
+risk.
+professionals. Your Company continues to build on its capabilities
+The company has made it sure to obtain or renew its licenses, in getting the right talent to support different products and
+permits, consents, and approvals from the government. This is geographies and is taking effective steps to retain the talent. It
+being done in a manner so that Dixon’s approvals are not delayed has built an open, transparent and meritocratic culture to nurture
+and thus there is no effect on the operations of company. this asset. For more details refer initial section of the Annual
+Report.
+The company has always moved ahead with changing technology.
+Its R&D centers is equipped with the latest technology. Moreover,
+Outlook
+the company has expanded its product portfolio along with a
+change in technology in the market. For example, the company
+For outlook kindly refer the Director’s Report.
+Corporate
+Overview
+Statutory
+Reports
+Financial
+Statements
+Annual Report 2021-22
+77

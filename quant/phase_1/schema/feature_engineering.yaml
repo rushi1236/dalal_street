@@ -1,0 +1,418 @@
+# ============================================================================
+# INDIAN EQUITY MARKETS - FEATURE ENGINEERING
+# ============================================================================
+# Project: Quantitative Trading System for Indian Markets
+# Phase: Feature Creation & Target Definition
+# Purpose: YC-backed Quant Startup Interview Specification
+# ============================================================================
+
+metadata:
+  project: "Indian Equity Markets Quant Trading"
+  component: "Feature Engineering (Production Grade)"
+  version: "2.0"
+  status: "Production Ready"
+  total_features: 28
+  target: "next_day_realized_volatility"
+  
+  critical_fixes:
+    - "Features created on FULL dataset (train+val+test+holdout)"
+    - "Removed first-day Yahoo bug (2015-10-19)"
+    - "Safe volume_change (handles zeros)"
+    - "Winsorization at 99th percentile"
+    - "Weekend filtering (Mon-Fri only)"
+
+# ============================================================================
+# 1. SYSTEM OVERVIEW
+# ============================================================================
+system_overview:
+  objective: |
+    Create production-grade features for volatility prediction that:
+    1. Avoid look-ahead bias (target is AFTER features)
+    2. Avoid temporal leakage (rolling windows use proper history)
+    3. Handle edge cases (zero volume, outliers, missing data)
+    4. Enable model training without data snooping
+    
+  critical_innovation:
+    problem: "Rolling windows need historical data from BEFORE split"
+    bad_approach: "Create features on train, then val, then test separately"
+    consequence: "Val/test features have 11% missing (no history available)"
+    
+    solution: "Create features on concatenated train+val+test+holdout, THEN split"
+    benefit: "Val/test have proper rolling window history, <1% missing"
+    
+    implementation: |
+      # Load split data
+      train = pd.read_parquet('train_raw.parquet')
+      val = pd.read_parquet('val_raw.parquet')
+      test = pd.read_parquet('test_raw.parquet')
+      holdout = pd.read_parquet('holdout_raw.parquet')
+      
+      # Concatenate ALL data
+      full = pd.concat([train, val, test, holdout])
+      
+      # Create features on FULL dataset
+      full = create_all_features(full)
+      
+      # Split back using date ranges
+      train = full[(full['date'] >= TRAIN_START) & (full['date'] <= TRAIN_END)]
+      val = full[(full['date'] >= VAL_START) & (full['date'] <= VAL_END)]
+      test = full[(full['date'] >= TEST_START) & (full['date'] <= TEST_END)]
+      holdout = full[(full['date'] >= HOLDOUT_START) & (full['date'] <= HOLDOUT_END)]
+
+# ============================================================================
+# 2. TARGET VARIABLE
+# ============================================================================
+target_variable:
+  name: "target_vol"
+  definition: "Next-day realized volatility (absolute value of next 1-day log return)"
+  
+  formula: "target_vol[t] = |log_return[t+1]| = |log(close[t+1] / close[t])|"
+  
+  implementation: |
+    df['log_return'] = df.groupby('ticker')['close'].transform(
+        lambda x: np.log(x / x.shift(1))
+    )
+    df['target_vol'] = df.groupby('ticker')['log_return'].shift(-1).abs()
+  
+  properties:
+    always_positive: true
+    units: "dimensionless (log return)"
+    horizon: "1 trading day ahead"
+    
+  distribution:
+    train:
+      mean: 0.012386
+      median: 0.008761
+      std: 0.013231
+      min: 0.000000
+      max: 0.327266
+      skewness: "right-skewed (mean > median)"
+      
+    val:
+      mean: 0.008164
+      median: 0.006195
+      std: 0.007609
+      regime_change: "34.1% lower than train (lower volatility period)"
+      
+    test:
+      mean: 0.010240
+      median: 0.007477
+      std: 0.010642
+  
+  prediction_task: "Regression (predict continuous value of next-day volatility)"
+
+# ============================================================================
+# 3. FEATURE CATEGORIES
+# ============================================================================
+feature_categories:
+  total: 28
+  
+  price_based:
+    count: 6
+    features:
+      - "log_return: log(close[t]/close[t-1]) - winsorized at 1st-99th percentile"
+      - "squared_return: log_return^2 - realized variance"
+      - "abs_return: |log_return| - volatility proxy"
+      - "high_low_range: (high-low)/close - intraday volatility"
+      - "close_range: pct_change(close) - alternative return"
+      - "overnight_gap: (open[t]-close[t-1])/close[t-1] - gap risk"
+  
+  volatility:
+    count: 8
+    features:
+      - "realized_vol_5d: rolling_std(log_return, 5) - short-term (1 week)"
+      - "realized_vol_22d: rolling_std(log_return, 22) - medium-term (1 month)"
+      - "realized_vol_60d: rolling_std(log_return, 60) - long-term (3 months)"
+      - "rv_daily: squared_return - HAR-V daily component"
+      - "rv_weekly: rolling_mean(squared_return, 5) - HAR-V weekly"
+      - "rv_monthly: rolling_mean(squared_return, 22) - HAR-V monthly"
+      - "ewm_vol: ewm_std(log_return, span=22) - exponentially weighted"
+      - "parkinson_vol: sqrt((1/(4*ln(2))) * (ln(high/low))^2) - high-low estimator"
+  
+  volume:
+    count: 2
+    features:
+      - "volume_change: pct_change(volume) - safe (handles zeros with ffill/bfill)"
+      - "relative_volume: volume / rolling_mean(volume, 20) - abnormal activity (>1 = high)"
+  
+  market_wide:
+    count: 2
+    features:
+      - "nifty_return: log_return of NSEI index - systematic risk"
+      - "nifty_vol: rolling_std(nifty_return, 22) - market volatility regime"
+  
+  calendar:
+    count: 5
+    features:
+      - "day_of_week: 1-5 (Mon-Fri) - day-of-week effects"
+      - "month: 1-12 - seasonality (tax calendar, earnings)"
+      - "week_of_month: 1-5 - intra-month patterns"
+      - "is_monday: 0/1 - Monday volatility spike"
+      - "is_friday: 0/1 - Friday position squaring"
+  
+  lags:
+    count: 5
+    features:
+      - "vol_lag1: realized_vol_5d[-1] - autoregression"
+      - "vol_lag5: realized_vol_5d[-5] - weekly persistence"
+      - "vol_lag22: realized_vol_5d[-22] - monthly persistence"
+      - "squared_return_lag1: squared_return[-1] - GARCH-style"
+      - "squared_return_lag5: squared_return[-5] - weekly variance"
+
+# ============================================================================
+# 4. CRITICAL IMPLEMENTATION DETAILS
+# ============================================================================
+implementation_details:
+  winsorization:
+    purpose: "Remove extreme outliers that break models"
+    method: "Clip at 1st and 99th percentiles"
+    
+    code: |
+      def winsorize(series, lower=0.01, upper=0.99):
+          lower_bound = series.quantile(lower)
+          upper_bound = series.quantile(upper)
+          return series.clip(lower=lower_bound, upper=upper_bound)
+      
+      df['log_return'] = df.groupby('ticker')['log_return'].transform(
+          lambda x: winsorize(x, 0.01, 0.99)
+      )
+    
+    impact: "Max log_return reduced from 0.327 to 0.057 (5.7x reduction)"
+  
+  rolling_windows:
+    min_periods_strategy: "50% of window size"
+    rationale: "Balance between data quality and coverage"
+    
+    examples:
+      - "5-day window → min_periods=2 (40%)"
+      - "22-day window → min_periods=11 (50%)"
+      - "60-day window → min_periods=30 (50%)"
+    
+    result: "Train missing: 0.2%, Val missing: 0.0% (vs 11% with naive approach)"
+  
+  zero_volume_handling:
+    problem: "Some days have zero volume (data errors or illiquid periods)"
+    bad_approach: "pct_change() → division by zero → inf values"
+    
+    solution: |
+      # Replace zeros with NaN
+      df['volume_safe'] = df['volume'].replace(0, np.nan)
+      
+      # Forward-fill (use previous day's volume)
+      df['volume_safe'] = df['volume_safe'].fillna(method='ffill')
+      
+      # Backfill for first rows
+      df['volume_safe'] = df['volume_safe'].fillna(method='bfill')
+      
+      # Now safe to use pct_change
+      df['volume_change'] = df['volume_safe'].pct_change()
+    
+    result: "0 infinite values in volume_change (verified in sanity checks)"
+  
+  excluded_dates:
+    reason: "Yahoo Finance first-day bug (no open/high/low data)"
+    dates: "['2015-10-19']"
+    impact: "16 rows removed (1 date × 16 assets)"
+
+# ============================================================================
+# 5. SANITY CHECKS (MUST PASS)
+# ============================================================================
+sanity_checks:
+  check_1_no_lookahead_bias:
+    test: "Target date > Feature date"
+    method: "Sample random row, verify target_vol is from NEXT day"
+    
+    example:
+      row_index: 1000
+      feature_date: "2019-11-25"
+      target_date: "2019-11-26"
+      result: "✓ Target is AFTER features"
+    
+    critical: "Failure means model sees future during training"
+  
+  check_2_no_temporal_overlap:
+    test: "Train end < Val start, Val end < Test start"
+    
+    verification:
+      train_end: "2022-12-30"
+      val_start: "2023-01-02"
+      gap_1: "✓ No overlap (weekend gap)"
+      
+      val_end: "2023-12-29"
+      test_start: "2024-01-01"
+      gap_2: "✓ No overlap (weekend gap)"
+    
+    critical: "Overlap causes data leakage across splits"
+  
+  check_3_missing_data:
+    acceptable: "<1% missing per split"
+    
+    results:
+      train: "0.2% missing"
+      val: "0.0% missing"
+      test: "0.0% missing"
+      holdout: "0.0% missing"
+    
+    reason_for_missing: "First few rows lack rolling window history"
+  
+  check_4_no_weekends:
+    test: "All dates are Mon-Fri (day_of_week ∈ {1,2,3,4,5})"
+    
+    results:
+      train: "0 weekend rows"
+      val: "0 weekend rows"
+      test: "0 weekend rows"
+    
+    method: "df = df[df['date'].dt.dayofweek < 5]"
+  
+  check_5_no_infinity:
+    test: "No inf/-inf values in volume_change"
+    
+    results:
+      train: "0 infinite values"
+      val: "0 infinite values"
+      test: "0 infinite values"
+    
+    prevented_by: "Safe volume handling (zero replacement)"
+
+# ============================================================================
+# 6. OUTPUT FILES
+# ============================================================================
+output_files:
+  train: "phase1_outputs/train_features_v2.parquet (28,352 rows × 36 columns)"
+  val: "phase1_outputs/val_features_v2.parquet (3,920 rows × 36 columns)"
+  test: "phase1_outputs/test_features_v2.parquet (3,936 rows × 36 columns)"
+  holdout: "phase1_outputs/holdout_features_v2.parquet (3,168 rows × 36 columns)"
+  metadata: "phase1_outputs/feature_metadata_v2.json"
+  
+  columns:
+    original: "date, ticker, open, high, low, close, volume (7 cols)"
+    features: "28 engineered features"
+    target: "target_vol (1 col)"
+    total: "36 columns"
+
+# ============================================================================
+# 7. PRODUCTION CONSIDERATIONS
+# ============================================================================
+production_readiness:
+  reproducibility:
+    deterministic: "All operations deterministic (no random seeds)"
+    versioned: "Feature metadata saved with creation timestamp"
+    
+  computational_efficiency:
+    groupby_transform: "Efficient pandas operations (no Python loops)"
+    rolling_windows: "Vectorized (not row-by-row)"
+    parquet_storage: "Columnar format, 90% smaller than CSV"
+    
+  error_handling:
+    zero_division: "Safe volume handling"
+    missing_data: "Forward/backward fill for volumes"
+    outliers: "Winsorization at 99th percentile"
+    
+  metadata_tracking:
+    saved_info:
+      - "Feature list with categories"
+      - "Target variable definition"
+      - "Split date ranges"
+      - "Missing data percentages"
+      - "Creation timestamp"
+
+# ============================================================================
+# 8. INTERVIEW TALKING POINTS
+# ============================================================================
+interview_highlights:
+  technical_depth:
+    temporal_awareness:
+      - "Features created on full dataset to preserve rolling window history"
+      - "Target is shift(-1) to ensure no look-ahead bias"
+      - "Sanity check: target date always > feature date"
+      
+    domain_knowledge:
+      - "Parkinson volatility (high-low estimator, more efficient)"
+      - "HAR-V components (daily/weekly/monthly realized variance)"
+      - "Calendar effects (Monday effect, Friday position squaring)"
+      
+    production_engineering:
+      - "Winsorization to handle extreme outliers"
+      - "Safe volume handling (zero replacement + ffill/bfill)"
+      - "Weekend filtering (trading days only)"
+  
+  what_makes_impressive:
+    sophisticated_approach: |
+      Not just "create returns and volume". Includes:
+      - Parkinson volatility (efficient high-low estimator)
+      - HAR-V components (standard in volatility forecasting)
+      - Proper rolling windows (concatenate then split)
+      Shows understanding of academic volatility literature.
+    
+    production_mindset: |
+      Handles edge cases that break naive implementations:
+      - Zero volumes → inf values (prevented with safe handling)
+      - Extreme outliers → model instability (winsorized)
+      - Missing rolling history → 11% missing data (fixed with concat approach)
+      Shows experience with real-world messy data.
+    
+    quant_rigor: |
+      5 sanity checks that MUST pass before model training:
+      - No look-ahead bias
+      - No temporal overlap
+      - Acceptable missing data
+      - No weekends
+      - No infinities
+      Shows systematic validation, not "hope it works".
+  
+  key_achievements:
+    - "28 features across 6 categories (price, vol, volume, market, calendar, lags)"
+    - "Proper rolling windows (0.2% missing vs 11% with naive approach)"
+    - "Production-grade edge case handling (winsorization, zero volumes)"
+    - "5 sanity checks for data quality validation"
+    - "HAR-V components (standard in volatility forecasting literature)"
+
+# ============================================================================
+# 9. NEXT STEPS
+# ============================================================================
+pipeline_progression:
+  current_stage: "✓ Feature Engineering (Phase 2 complete)"
+  
+  next_stages:
+    phase_3: "Model Training (GARCH, HAR-V, LightGBM, LSTM)"
+    phase_4: "Backtesting (walk-forward validation, Sharpe ratio)"
+    
+  model_candidates:
+    garch: "GARCH(1,1) - baseline volatility model"
+    har_v: "HAR-V - heterogeneous autoregression"
+    lgbm: "LightGBM - gradient boosting (fast, accurate)"
+    lstm: "LSTM - recurrent neural network for sequences"
+
+# ============================================================================
+# CONCLUSION
+# ============================================================================
+conclusion:
+  summary: |
+    Production-grade feature engineering for volatility prediction:
+    - 28 features across 6 categories (price, vol, volume, market, calendar, lags)
+    - Proper temporal handling (concat → create features → split)
+    - Edge case handling (winsorization, zero volumes, weekends)
+    - 5 sanity checks ensure data quality
+    - Target: next-day realized volatility (regression task)
+    
+    Features include academic standards (Parkinson vol, HAR-V) and
+    production engineering (safe volume handling, outlier removal).
+  
+  metrics:
+    features: 28
+    target: "next_day_realized_volatility"
+    train_rows: "28,352 (0.2% missing)"
+    val_rows: "3,920 (0.0% missing)"
+    test_rows: "3,936 (0.0% missing)"
+    holdout_rows: "3,168 (0.0% missing)"
+  
+  ready_for:
+    - "Model training (GARCH, HAR-V, LightGBM, LSTM)"
+    - "Technical interviews (explain concat strategy)"
+    - "Production deployment (handles edge cases)"
+    - "Academic publication (HAR-V, Parkinson vol)"
+
+# ============================================================================
+# END OF SPECIFICATION
+# ============================================================================

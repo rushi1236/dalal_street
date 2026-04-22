@@ -1,0 +1,150 @@
+================================================================================
+MODEL TRAINING RESULTS - OPTION A (Simple Backtesting)
+================================================================================
+
+Loading feature data...
+
+Training: 2015-2022 (28,352 rows)
+Validation: 2023 (3,920 rows)
+Test: 2024-2025 (3,936 rows)
+
+================================================================================
+MODEL 1: GARCH(1,1)
+================================================================================
+  Training GARCH for ASIANPAINT.NS... ✓
+  Training GARCH for AXISBANK.NS... ✓
+  Training GARCH for BHARTIARTL.NS... ✓
+  Training GARCH for HDFCBANK.NS... ✓
+  Training GARCH for HINDUNILVR.NS... ✓
+  Training GARCH for ICICIBANK.NS... ✓
+  Training GARCH for INFY.NS... ✓
+  Training GARCH for KOTAKBANK.NS... ✓
+  Training GARCH for LT.NS... ✓
+  Training GARCH for MARUTI.NS... ✓
+  Training GARCH for NSEI... ✓
+  Training GARCH for RELIANCE.NS... ✓
+  Training GARCH for SBIN.NS... ✓
+  Training GARCH for TCS.NS... ✓
+  Training GARCH for TITAN.NS... ✓
+  Training GARCH for WIPRO.NS... ✓
+
+Train Performance:
+  RMSE:  0.012973
+  MAE:   0.009423
+  QLIKE: 0.452827
+
+Validation Performance:
+  RMSE:  0.009134
+  MAE:   0.007566
+  QLIKE: 0.483778
+
+Test Performance:
+  RMSE:  0.011021
+  MAE:   0.008189
+  QLIKE: 0.476098
+
+Training time: 0.3 seconds
+Notes: Per-ticker GARCH models. Val/test use last train volatility (simplified).
+
+================================================================================
+MODEL 2: HAR-V
+================================================================================
+  Training on 28,176 samples...
+
+Train Performance:
+  RMSE:  0.012555
+  MAE:   0.008401
+  QLIKE: 0.428984
+
+Validation Performance:
+  RMSE:  0.007739
+  MAE:   0.005882
+  QLIKE: 0.407573
+
+Test Performance:
+  RMSE:  0.010657
+  MAE:   0.007381
+  QLIKE: 0.455499
+
+Training time: 0.0 seconds
+
+HAR-V Coefficients:
+  rv_daily: 0.911554
+  rv_weekly: 6.968515
+  rv_monthly: 12.627381
+  Intercept: 0.007134
+
+Notes: Linear regression on daily/weekly/monthly realized volatility components.
+
+================================================================================
+MODEL 3: LightGBM
+================================================================================
+  Training on 28,352 samples with 28 features...
+
+Train Performance:
+  RMSE:  0.009720
+  MAE:   0.006948
+  QLIKE: 0.342391
+
+Validation Performance:
+  RMSE:  0.007647
+  MAE:   0.005661
+  QLIKE: 0.397332
+
+Test Performance:
+  RMSE:  0.010613
+  MAE:   0.007303
+  QLIKE: 0.451164
+
+Training time: 1.2 seconds
+
+Hyperparameters used:
+  n_estimators: 500
+  max_depth: 5
+  learning_rate: 0.05
+  num_leaves: 31
+
+Feature importance (top 10):
+  nifty_return              901.0000
+  nifty_vol                 833.0000
+  overnight_gap             656.0000
+  squared_return_lag5       637.0000
+  vol_lag22                 585.0000
+  relative_volume           582.0000
+  realized_vol_60d          579.0000
+  volume_change             549.0000
+  vol_lag5                  514.0000
+  squared_return_lag1       513.0000
+
+Notes: Gradient boosting with all 28 features.
+
+================================================================================
+COMPARISON TABLE
+================================================================================
+   Model  Train RMSE  Val RMSE  Test RMSE  Train QLIKE  Val QLIKE  Test QLIKE
+   GARCH    0.012973  0.009134   0.011021     0.452827   0.483778    0.476098
+   HAR-V    0.012555  0.007739   0.010657     0.428984   0.407573    0.455499
+LightGBM    0.009720  0.007647   0.010613     0.342391   0.397332    0.451164
+
+Best model: LightGBM (based on validation RMSE)
+
+================================================================================
+OBSERVATIONS
+================================================================================
+
+✓ Best model on validation: LightGBM
+
+✓ Overfitting analysis:
+  GARCH: Val/Train RMSE ratio = 0.70x (Good)
+  HAR-V: Val/Train RMSE ratio = 0.62x (Good)
+  LightGBM: Val/Train RMSE ratio = 0.79x (Good)
+
+✓ Regime consistency (Val vs Test):
+  GARCH: 20.7% difference (⚠ Different regime)
+  HAR-V: 37.7% difference (⚠ Different regime)
+  LightGBM: 38.8% difference (⚠ Different regime)
+
+================================================================================
+
+✓ Results saved to: /home/rushi/Documents/ML/street/phase1_outputs/models/model_comparison.csv
+(myenv311) rushi@kali-machine:~/Documents/ML/street/src$ 

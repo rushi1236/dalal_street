@@ -1,0 +1,1100 @@
+{
+  "company_name": "Zomato",
+  "fiscal_year_end": "2022-03-31",
+  "processed_date": "2026-03-07T12:33:39.319767",
+  "source_workbook": "Zomato_FY22.xlsx",
+  "source_workbook_fy": 22,
+  "BALANCE_SHEET": [
+    {
+      "label": "Zomato Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "ASSETS",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Non-current assets",
+      "value": null,
+      "is_section": true,
+      "row": 7
+    },
+    {
+      "label": "Property, plant and equipment",
+      "value": 50.9,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Right-of-use asset",
+      "value": 64.2,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Capital work-in-progress",
+      "value": 0.6,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Goodwill",
+      "value": 1209.3,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "Other intangible assets",
+      "value": 79.9,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Intangible assets under development",
+      "value": 0.0,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Financial Assets",
+      "value": null,
+      "is_section": true,
+      "row": 14
+    },
+    {
+      "label": "Investments",
+      "value": 3086.0,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Other financial assets",
+      "value": 5219.1,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Tax assets (net)",
+      "value": 67.0,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Other non-current assets",
+      "value": 5.0,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Total non-current assets",
+      "value": 9782.0,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Current assets",
+      "value": null,
+      "is_section": true,
+      "row": 21
+    },
+    {
+      "label": "Inventories",
+      "value": 39.7,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Financial Assets",
+      "value": null,
+      "is_section": true,
+      "row": 23
+    },
+    {
+      "label": "Investments",
+      "value": 1631.7,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Trade receivables",
+      "value": 159.9,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Cash and cash equivalents",
+      "value": 392.3,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Other bank balances",
+      "value": 1183.2,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Loans",
+      "value": 375.0,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Other financial assets",
+      "value": 3667.4,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Tax assets (net)",
+      "value": 0.0,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Other current assets",
+      "value": 95.8,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "Total current assets",
+      "value": 7545.0,
+      "is_section": false,
+      "row": 32
+    },
+    {
+      "label": "Total Assets",
+      "value": 17327.0,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "EQUITY AND LIABILITIES",
+      "value": null,
+      "is_section": true,
+      "row": 35
+    },
+    {
+      "label": "Equity",
+      "value": null,
+      "is_section": true,
+      "row": 36
+    },
+    {
+      "label": "Equity share capital",
+      "value": 764.3,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Instruments entirely equity in nature",
+      "value": 0.0,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "Other equity",
+      "value": 15741.2,
+      "is_section": false,
+      "row": 39
+    },
+    {
+      "label": "Equity attributable to equity shareholders of the parent",
+      "value": 16505.5,
+      "is_section": false,
+      "row": 40
+    },
+    {
+      "label": "Non-controlling interests",
+      "value": -6.6,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "Total Equity",
+      "value": 16498.9,
+      "is_section": false,
+      "row": 42
+    },
+    {
+      "label": "Liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 44
+    },
+    {
+      "label": "Non-current liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 45
+    },
+    {
+      "label": "Financial liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 46
+    },
+    {
+      "label": "Lease liabilities",
+      "value": 51.0,
+      "is_section": false,
+      "row": 47
+    },
+    {
+      "label": "Provisions",
+      "value": 65.3,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Other non-current liabilities",
+      "value": 0.3,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Total non-current liabilities",
+      "value": 116.6,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "Current liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 52
+    },
+    {
+      "label": "Financial liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 53
+    },
+    {
+      "label": "Borrowings",
+      "value": 0.0,
+      "is_section": false,
+      "row": 54
+    },
+    {
+      "label": "Lease liabilities",
+      "value": 19.3,
+      "is_section": false,
+      "row": 55
+    },
+    {
+      "label": "Trade payables",
+      "value": null,
+      "is_section": true,
+      "row": 56
+    },
+    {
+      "label": "- Micro enterprises and small enterprises",
+      "value": 6.7,
+      "is_section": false,
+      "row": 57
+    },
+    {
+      "label": "- Other than micro enterprises and small enterprises",
+      "value": 422.1,
+      "is_section": false,
+      "row": 58
+    },
+    {
+      "label": "Other financial liabilities",
+      "value": 28.7,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "Provisions",
+      "value": 18.5,
+      "is_section": false,
+      "row": 60
+    },
+    {
+      "label": "Other current liabilities",
+      "value": 216.2,
+      "is_section": false,
+      "row": 61
+    },
+    {
+      "label": "Total current liabilities",
+      "value": 711.5,
+      "is_section": false,
+      "row": 62
+    },
+    {
+      "label": "Total liabilities",
+      "value": 828.1,
+      "is_section": false,
+      "row": 63
+    },
+    {
+      "label": "Total Equity And Liabilities",
+      "value": 17327.0,
+      "is_section": false,
+      "row": 64
+    }
+  ],
+  "PROFIT_AND_LOSS": [
+    {
+      "label": "Zomato Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "Income",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Revenue from operations",
+      "value": 4192.4,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Other income",
+      "value": 494.9,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Total income (I)",
+      "value": 4687.3,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Expenses",
+      "value": null,
+      "is_section": true,
+      "row": 11
+    },
+    {
+      "label": "Purchase of stock-in-trade",
+      "value": 552.4,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Changes in inventories of stock-in-trade",
+      "value": -27.8,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Employee benefits expense",
+      "value": 1633.1,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Finance costs",
+      "value": 12.0,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Depreciation and amortisation expenses",
+      "value": 150.3,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Other expenses",
+      "value": 3885.5,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Total expenses (II)",
+      "value": 6205.5,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Loss before share of profit of an associate, exceptional items and tax (III= I-II)",
+      "value": -1518.2,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Share of profit of an associate and joint venture (IV)",
+      "value": 0.3,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Loss before exceptional items and tax (V=III+IV)",
+      "value": -1517.9,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Exceptional items (VI)",
+      "value": 297.4,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Loss before tax (VII= V+VI)",
+      "value": -1220.5,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Tax expense, comprising",
+      "value": null,
+      "is_section": true,
+      "row": 26
+    },
+    {
+      "label": "Current tax",
+      "value": 2.0,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Deferred tax",
+      "value": 0.0,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Total tax expense (VIII)",
+      "value": 2.0,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Loss for the year (IX= VII-VIII)",
+      "value": -1222.5,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "Other comprehensive income/ (loss)",
+      "value": null,
+      "is_section": true,
+      "row": 33
+    },
+    {
+      "label": "(a) Items that will not be reclassified to profit or loss in subsequent periods",
+      "value": null,
+      "is_section": true,
+      "row": 34
+    },
+    {
+      "label": "(i) Re-measurement losses on defined benefit plans",
+      "value": -9.6,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "(ii) Changes in fair value of equity & preference instruments carried at FVTOCI",
+      "value": 9.6,
+      "is_section": false,
+      "row": 36
+    },
+    {
+      "label": "(iii) Income tax relating to above",
+      "value": 0.0,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Subtotal (X)",
+      "value": 0.0,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "(b) Items that will be reclassified to profit or loss in subsequent periods",
+      "value": null,
+      "is_section": true,
+      "row": 40
+    },
+    {
+      "label": "(i) Exchange differences on translation of foreign operations",
+      "value": 2.2,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "(ii) Income tax relating to above",
+      "value": 0.0,
+      "is_section": false,
+      "row": 42
+    },
+    {
+      "label": "Subtotal (XI)",
+      "value": 2.2,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "Other comprehensive (loss) / income for the year (XII = X+XI)",
+      "value": 2.2,
+      "is_section": false,
+      "row": 45
+    },
+    {
+      "label": "Total comprehensive (loss) for the year (XIII = IX+ XII)",
+      "value": -1220.3,
+      "is_section": false,
+      "row": 46
+    },
+    {
+      "label": "Loss for the year attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 48
+    },
+    {
+      "label": "Equity shareholders of the parent",
+      "value": -1208.7,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Non-controlling interest",
+      "value": -13.8,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "Other comprehensive loss for the year attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 53
+    },
+    {
+      "label": "Equity shareholders of the parent",
+      "value": 2.0,
+      "is_section": false,
+      "row": 54
+    },
+    {
+      "label": "Non-controlling interest",
+      "value": 0.2,
+      "is_section": false,
+      "row": 55
+    },
+    {
+      "label": "Total comprehensive loss for the year attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 58
+    },
+    {
+      "label": "Equity shareholders of the parent",
+      "value": -1206.7,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "Non-controlling interest",
+      "value": -13.6,
+      "is_section": false,
+      "row": 60
+    },
+    {
+      "label": "Loss per equity share",
+      "value": null,
+      "is_section": true,
+      "row": 63
+    }
+  ],
+  "CASH_FLOW": [
+    {
+      "label": "Zomato Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "A) Cash Flow from Operating activities",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Loss before tax",
+      "value": -1220.5,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Adjustments to reconcile loss before tax to net cash flows",
+      "value": null,
+      "is_section": true,
+      "row": 8
+    },
+    {
+      "label": "Liabilities written back",
+      "value": -8.7,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Depreciation on property, plant and equipment and amortisation of right-of-use assets",
+      "value": 42.8,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Amortisation on intangible assets",
+      "value": 107.5,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "Provision for doubtful debts and advances",
+      "value": 20.8,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Loss on account of movements in foreign exchange rate and CPI",
+      "value": 25.3,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Property, plant and equipment written-off",
+      "value": 0.4,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Fair value gain/(loss) of contingent consideration",
+      "value": 0.0,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Gain on termination of lease contracts",
+      "value": -0.7,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Share-based payment expense",
+      "value": 877.9,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "(Profit)/Loss on sale of property, plant and equipment (net)",
+      "value": -0.5,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Property, plant and equipment written-off",
+      "value": 0.2,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Net gain on redemption of mutual fund units",
+      "value": -58.6,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Share in profit of associate",
+      "value": -0.3,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Amortisation of premium on Government securities",
+      "value": 0.2,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Provision for obsolete stock",
+      "value": 2.8,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Interest expense",
+      "value": 0.7,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Rent waiver on lease liabilities",
+      "value": -3.1,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Gain on disposal of Investment",
+      "value": -322.7,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Interest on lease liabilities",
+      "value": 9.5,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Interest income",
+      "value": -395.1,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Fair value loss / (gain) on financial instruments at FVTPL",
+      "value": 0.0,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Operating Loss before Working Capital Changes",
+      "value": -922.1,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Movements in working capital",
+      "value": null,
+      "is_section": true,
+      "row": 32
+    },
+    {
+      "label": "(Increase) in trade receivables",
+      "value": -34.1,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "(Increase) in other financial assets",
+      "value": -44.5,
+      "is_section": false,
+      "row": 34
+    },
+    {
+      "label": "Decrease in other assets",
+      "value": 121.5,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "(Increase) in inventory",
+      "value": -27.7,
+      "is_section": false,
+      "row": 36
+    },
+    {
+      "label": "Increase/ (Decrease) in financial liabilities and other liabilities",
+      "value": 48.2,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Increase in provisions",
+      "value": 44.8,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "Increase in trade payables",
+      "value": 140.1,
+      "is_section": false,
+      "row": 39
+    },
+    {
+      "label": "Cash (used in) operations",
+      "value": -673.8,
+      "is_section": false,
+      "row": 40
+    },
+    {
+      "label": "Income taxes refund / (paid) (net)",
+      "value": -19.2,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "Net cash (used in) operating activities (A)",
+      "value": -693.0,
+      "is_section": false,
+      "row": 42
+    },
+    {
+      "label": "B) Investing activities",
+      "value": null,
+      "is_section": true,
+      "row": 44
+    },
+    {
+      "label": "Purchase of property, plant and equipment",
+      "value": -59.0,
+      "is_section": false,
+      "row": 45
+    },
+    {
+      "label": "Proceeds from sale of property, plant and equipment",
+      "value": 1.8,
+      "is_section": false,
+      "row": 46
+    },
+    {
+      "label": "Consideration paid for acquisition of subsidiary",
+      "value": 0.0,
+      "is_section": false,
+      "row": 47
+    },
+    {
+      "label": "Purchase of intangible assets",
+      "value": 0.0,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Investments in bank deposits (maturity > 3 months)",
+      "value": -11714.2,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Proceeds from maturity of bank deposits (maturity > 3 months)",
+      "value": 6183.4,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "Proceeds from redemption of liquid mutual fund units",
+      "value": 4933.1,
+      "is_section": false,
+      "row": 51
+    },
+    {
+      "label": "Acquisition of a non-controlling interest, net of cash acquired",
+      "value": -20.9,
+      "is_section": false,
+      "row": 52
+    },
+    {
+      "label": "Payment to acquire liquid mutual fund units",
+      "value": -4301.0,
+      "is_section": false,
+      "row": 53
+    },
+    {
+      "label": "Purchase of non-current investments",
+      "value": -2606.9,
+      "is_section": false,
+      "row": 54
+    },
+    {
+      "label": "Sale of non current Investments",
+      "value": 375.0,
+      "is_section": false,
+      "row": 55
+    },
+    {
+      "label": "Investment in Government securities",
+      "value": -468.1,
+      "is_section": false,
+      "row": 56
+    },
+    {
+      "label": "Sale / disposal of subsidiary",
+      "value": 1.4,
+      "is_section": false,
+      "row": 57
+    },
+    {
+      "label": "Transaction cost on acquisition of business",
+      "value": 0.0,
+      "is_section": false,
+      "row": 58
+    },
+    {
+      "label": "Loan given",
+      "value": -375.0,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "Interest received",
+      "value": 112.6,
+      "is_section": false,
+      "row": 60
+    },
+    {
+      "label": "Net cash (used in) investing activities (B)",
+      "value": -7937.8,
+      "is_section": false,
+      "row": 61
+    },
+    {
+      "label": "C) Financing activities",
+      "value": null,
+      "is_section": true,
+      "row": 63
+    },
+    {
+      "label": "Proceeds from issue of equity shares / CCCPS",
+      "value": 9000.0,
+      "is_section": false,
+      "row": 64
+    },
+    {
+      "label": "Loan taken during the year",
+      "value": 0.0,
+      "is_section": false,
+      "row": 65
+    },
+    {
+      "label": "Loan repaid during the year",
+      "value": -1.3,
+      "is_section": false,
+      "row": 66
+    },
+    {
+      "label": "Transaction cost paid on issue of shares",
+      "value": -225.7,
+      "is_section": false,
+      "row": 67
+    },
+    {
+      "label": "Share-based payment on cancellation of option",
+      "value": -0.6,
+      "is_section": false,
+      "row": 68
+    },
+    {
+      "label": "Amount collected by ESOP Trust on exercise of options (net of tax)",
+      "value": 7.9,
+      "is_section": false,
+      "row": 69
+    },
+    {
+      "label": "Expenses for initial public offer",
+      "value": 0.0,
+      "is_section": false,
+      "row": 70
+    },
+    {
+      "label": "Payment of principal portion of lease liabilities",
+      "value": -20.3,
+      "is_section": false,
+      "row": 71
+    },
+    {
+      "label": "Payment of interest portion of lease liabilities",
+      "value": -9.5,
+      "is_section": false,
+      "row": 72
+    },
+    {
+      "label": "Interest expense",
+      "value": -0.7,
+      "is_section": false,
+      "row": 73
+    },
+    {
+      "label": "Net cash flow from financing activities (C)",
+      "value": 8749.8,
+      "is_section": false,
+      "row": 74
+    },
+    {
+      "label": "Net increase in cash and cash equivalents (A+B+C)",
+      "value": 119.0,
+      "is_section": false,
+      "row": 76
+    },
+    {
+      "label": "Cash and cash equivalents acquired through business combination",
+      "value": 0.0,
+      "is_section": false,
+      "row": 78
+    },
+    {
+      "label": "Cash and cash equivalent transferred due to sale of subsidiary",
+      "value": -5.5,
+      "is_section": false,
+      "row": 79
+    },
+    {
+      "label": "Net foreign exchange difference",
+      "value": 0.6,
+      "is_section": false,
+      "row": 80
+    },
+    {
+      "label": "Foreign exchange impact due to hyperinflation economy",
+      "value": -28.3,
+      "is_section": false,
+      "row": 81
+    },
+    {
+      "label": "Cash and cash equivalents at beginning of the year",
+      "value": 306.5,
+      "is_section": false,
+      "row": 82
+    },
+    {
+      "label": "Cash and cash equivalents at end of the year",
+      "value": 392.3,
+      "is_section": false,
+      "row": 83
+    },
+    {
+      "label": "Cash and cash equivalents comprise of",
+      "value": null,
+      "is_section": true,
+      "row": 85
+    },
+    {
+      "label": "Balances with banks",
+      "value": null,
+      "is_section": true,
+      "row": 86
+    },
+    {
+      "label": "– In current accounts",
+      "value": 367.6,
+      "is_section": false,
+      "row": 87
+    },
+    {
+      "label": "– Deposits with original maturity of less than three months",
+      "value": 24.5,
+      "is_section": false,
+      "row": 88
+    },
+    {
+      "label": "Cash on hand",
+      "value": 0.2,
+      "is_section": false,
+      "row": 89
+    },
+    {
+      "label": "Cheques in hand",
+      "value": 0.0,
+      "is_section": false,
+      "row": 90
+    }
+  ],
+  "CHANGES_IN_EQUITY": []
+}

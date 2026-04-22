@@ -1,0 +1,354 @@
+Zomato - FY22
+Management Discussion & Analysis
+================================================================================
+
+
+--- PAGE 26 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+MMaannaaggeemmeenntt ddiissccuussssiioonn aanndd aannaallyyssiiss
+The opportunity
+As per Redseer, food consumption, at US$600+ billion in 2020, constitutes about a quarter of India’s GDP.
+Most of this though, is driven by home-cooked food. Food services, defined as non-home cooked food or
+restaurant food is still highly under penetrated in India and contributes only about 10% to the overall food
+consumption market.
+The food services industry in India is expected to grow at a CAGR of over 9% for the next few years. The key
+factors driving growth in this sector include:
+
+a) Growing urbanization
+
+b) Rising consumption driven by higher disposable incomes
+
+c) Change in population demographics more in favor of younger population
+
+d) Growing travel and tourism leading to more global cuisines becoming available in the country and solving
+for choice
+
+
+The Indian food services market is also highly fragmented and is dominated by standalone restaurants which
+form a majority of the market as compared to large, organized chains. This fragmented structure makes food
+delivery players highly relevant in the Indian context as they provide a level playing field to these standalone
+restaurants who lack resources to compete with large chains in terms of marketing and other capital
+expenditure.
+
+
+Given the significantly low penetration of restaurant food in India, we believe that we have a long runaway
+ahead in terms of building the market and play a pivotal role in the growth of our key stakeholders and the
+entire ecosystem. Our offerings help improve Assortment, Affordability, Accessibility and Quality (“AAAQ”) of
+restaurant food for our customers. We are committed to our vision of “better food for more people” by solving
+for the following key levers for the growth of restaurant food industry in India:
+A wide assortment of restaurant food options ranging from different cuisines and
+A costs to suit customers’ palate and budget drive further demand for restaurant
+ssortment food. Also, lucrative earning opportunities for restaurants provided by food
+delivery players have resulted in a significant increase in number of restaurants
+in India, further improving the Assortment for the customer
+Lower operating costs for restaurants who can now operate through cloud
+A
+kitchens as well as an efficient last mile delivery fleet reduces the overall costs
+ffordability
+for the restaurants, the benefit of which is also passed on to the customers and
+hence improves the Affordability for customers
+Source: RedSeer, Statista
+23
+
+--- PAGE 27 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+A
+Food ordering at the touch of a button enabled by a widespread delivery network
+ccessibility
+helps improve the Accessibility of restaurant food to customers
+Customer generated ratings and reviews ensure restaurants that offer good
+Q
+quality food generate more business on the platform. Additionally, our Hyperpure
+uality
+offering provides high quality and fresh ingredients to restaurant partners,
+improving the overall Quality of restaurant food
+Online food delivery users as a % of people
+with access to internet
+500-550 100-125 50-55
+53% Online food delivery users are
+38%
+still a very small portion of total
+8% online users in India
+China USA India
+Online food delivery users / Online food delivery
+People with access to internet users (million)
+Source: RedSeer
+We have seen our customer base and order frequency grow significantly over the last few years. We expect
+this trend to continue going forward given the large untapped opportunity.
+Annual transacting customers Customers with annual order frequency > 50
+million million
+50+ 2.3
+40 1.7
+28 28
+0.9
+0.6
+FY19 FY20 FY21 FY22 FY19 FY20 FY21 FY22
+Annual order frequency Annual order frequency
+> 50 but <=80 > 80 but <=100
+Annual order frequency > 100
+24
+
+--- PAGE 28 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+Our strategic priorities going forward
+A. Core food business: Key focus area, headed for profitability
+Over the past few years, we have been relentlessly executing in our food business to build a trusted platform
+and consumer brand with an extensive network of restaurants and delivery partners. While doing so, we have
+also been consistently working towards achieving our shareholders expectations of growth alongside
+reduction in operating losses. From FY19 to FY22, our Adjusted Revenue grew at a CAGR of ~58% while our
+Adjusted EBITDA margin improved from -153% to -18%.
+Adjusted Revenue Adjusted EBITDA margin
+INR billion % of Adjusted Revenue
+58% CAGR 55.4
+-18%
+14.0
+-153%
+FY19 FY22 FY19 FY22
+B. Quick commerce: Natural extension of food delivery
+We have recently announced our entry into quick
+commerce through the proposed acquisition of Blinkit.
+We think of quick commerce as a natural extension to Higher
+our core food delivery business, since it caters to our profitability
+customers’ need for quick delivery of essentials and
+other products. Quick commerce will help us increase
+the customer wallet share spent on our platform and
+also drive higher frequency and engagement from our
+customers. 
+
+TAM Better
+expansion defensibility
+Quick commerce increases our addressable market, the
+potential profit pool and also makes our business more
+defensible. This will also help increase our hyperlocal
+delivery fleet utilisation and reduce the cost of delivery
+over time.
+Note: TAM = Total addressable market
+In line with our strategic priorities outlined above, we have made certain minority equity investments during
+this fiscal year.
+25
+
+--- PAGE 29 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+Consolidated audited profit and loss account
+(INR million)
+Particulars FY22 FY21
+Income
+
+Revenue from operations
+ 41,924
+ 19,938
+
+Other income
+ 4,949
+ 1,246
+
+Total income 46,873 21,184
+Expenses
+
+Cost of goods sold
+ 5,246
+ 1,919
+
+Employee benefits expense
+ 16,331
+ 7,408
+
+Finance costs
+ 120
+ 101
+
+Depreciation and amortisation expenses
+ 1,503
+ 1,377
+
+Other expenses
+ 38,855
+ 15,283
+
+Share of profit / (loss) of an associate and joint venture
+ -3
+ -
+
+Exceptional items
+ -2,974
+ 3,247
+
+Loss before tax
+ -12,205
+ -8,151
+
+Tax expense
+ 20
+ 13
+
+Loss for the year -12,225 -8,164
+26
+
+--- PAGE 30 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+Income
+
+
+Revenue from operations increased by 110% to INR 41.9 billion from INR 19.9 billion in FY21. 
+
+a) Food delivery revenue grew 126% YoY in FY22 , which was in line with the GOV growth of the business. 
+(Note: Food delivery revenue as per the financial statements is different from the food delivery Adjusted
+Revenue that we have presented on pages 9 and 12 as that also includes the customer delivery charges that we
+collect from the customer. Adjusted Revenue is a metric tracked by the management to analyse the business
+performance. Refer page 30 for the reconciliation between Adjusted Revenue and revenue from operations)
+b) Hyperpure revenue grew 170% YoY in FY22 which was primarily driven by expanding operations from 6 cities
+as at March 31, 2021 to 10 cities by March 31, 2022 as well as growth in number of unqiue restaurant partners that
+purchased from Hyperpure from 25,091 in FY21 to 51,111 in FY22 
+
+c) Other segments revenue decreased 15% YoY in FY22, primarily on account of shut down of most of our
+international operations as we decided to focus only on the India business. The Company also discontinued
+other non-core businesses during the year 
+
+Other income increased by 297% YoY in FY22 to INR 4.9 billion in from INR 1.2 billion in FY21. Increase in FY22
+has been primarily on account of increase in interest income from deposits by INR 3.7 billion due to increase in
+bank deposits of the Company from the funds raised during the IPO.
+Expenses
+
+
+Cost of goods sold pertains to the Hyperpure business and increased with an increase in Hyperpure revenue.
+The gross margins in this business have declined slightly on account of investments in city expansion and
+new customer acquisition.
+
+
+Employee benefit expenses increased by INR 8.9 billion in FY22 primarily due to increase in the ESOP
+expenses by INR 7.4 billion. In FY22 the Company had granted 368,500,000 ESOPs to the Managing Director
+and Chief Executive Officer having an aggregate fair value of INR 13.7 billion that will vest over a period of 6
+years based on certain time and performance conditions. The cost recorded for these ESOP’s in FY22
+amounted to INR 7.5 billion. Other than this the increase has been on account of the regular annual appraisal
+and increments cycle during the year and also on account of new hires during the year. Zomato, at a
+consolidated group level, had a total headcount of 4,204 as on March 31, 2022 as compared to 3,773 as on
+March 31, 2021.
+Note:
+Detailed audited financial statements are provided in Financial Statements section on page 110 of this report.
+27
+
+--- PAGE 31 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+Note: ESOP costs are accounted on an accrual basis and do not represent the fair value of ESOPs vested in a
+particular period. For instance, if an employee is granted ESOPs with a fair value of INR 1,200 which shall vest
+equally in the next 4 years, it would mean that ESOPs with a fair value of INR 300 will vest at the end of each
+year. In this case the accounting of these ESOPs will happen as follows:
+Year 1 vesting of INR 300 will be fully accounted in 1st year
+Year 2 vesting of INR 300 will be accounted over 2 years, i.e. INR 150 in each year
+Year 3 vesting of INR 300 will be accounted over 3 years, i.e. INR 100 in each year
+Year 4 vesting of INR 300 will be accounted over 4 years, i.e, INR 75 in each year 
+
+Hence in the 1st year, the total cost accounted will be 300+150+100+75 = INR 625 which is 52% of the fair
+value of the grant, however, only ESOPs with a fair value of INR 300 will vest at the end of year 1.
+Other expenses (INR million)
+Particulars FY22 FY21
+Delivery and related charges
+ 18,141
+ 5,283
+
+Advertisement and sales promotion
+ 12,168
+ 5,271
+
+IT support services, server and communication cost
+ 2,888
+ 1,536
+
+Outsourced support cost
+ 1,724
+ 616
+
+Payment gateway charges
+ 1,187
+ 637
+
+Legal and professional fee
+ 602
+ 377
+
+Others
+ 2,145
+ 1,563
+
+Total 38,855 15,283
+Delivery and related charges increased by INR 12.9 billion in FY22 primarily due to increase in the availability
+fees (additional fees paid by Zomato to the delivery partner over and above the customer delivery charge
+collected on behalf of the delivery partner) by INR 11.5 billion. The total availability fees paid to the delivery
+partners have gone up on account of increase in the order volumes by 124% in FY22 over FY21 and partly on
+account of increase in fuel prices during the year. Other than the availability fees, cost of delivery partners
+call centre and cost of consumables have also gone up in the current year on account of increase in order
+volumes and number of active delivery partners during the year. 
+
+Advertisement and sales promotion expenses increased by INR 6.9 billion in FY22. Overall spends on
+subsidies have gone up by INR 4 billion which is primarily on account of increase in the order volumes. Also,
+there has been an increase in digital marketing expenses by INR 1.3 billion on account of over 25 million new
+customers acquired in FY22 as compared to 10 million new customers in FY21. Merchant and customer
+refunds also increased by INR 1.6 billion during the year on account of improving the restaurant and customer
+experience as we expanded our operations in 500+ additional cities during the year and acquired new
+customers and restaurants.
+28
+
+--- PAGE 32 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+IT Support Services, server and communication cost increased by INR 1.4 billion on account of increased
+traffic on the platform led by increase in the food delivery transactions. 
+
+Outsourced support costs have gone up during the year on account of increased order volumes in the
+business and we have added more support staff in our call centres to enhance and improve the customer
+experience. 
+
+Payment gateway charges have increased by INR 550 million on account of increased GOV in FY22 as
+compared to FY21. YoY increase in payment gateway charges is 86%, however the YoY increase in GOV is
+125%.
+Legal and professional fees have increased by INR 225 million primarily on account of increased cost of
+content and menu digitization during the year by INR 100 million. Other than this there has been an increase
+in Directors’ remuneration, legal counsels and other advisor's fees.
+Exceptional items in FY22 primarily represents the realised gain in the current year on sale of Fitso to
+Curefit Healthcare Private Limited. Loss in FY21 under exceptional items primarily pertained to the fair value
+loss on account of fair valuation of the CCPS issued to Uber India.
+29
+
+--- PAGE 33 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+Additional notes: Adjusted Revenue and Adjusted EBITDA reconciliation
+(INR billion)
+FY22 FY21
+Adjusted Revenue
+Revenue from operations
+ 41.9
+ 19.9
+
+Add: Customer delivery charges
+ 13.5
+ 6.6
+
+Adjusted Revenue 55.4 26.5
+Adjusted EBITDA FY22 FY21
+Profit/ (loss) for the year
+ -12.2
+ -8.2
+
+Less: Other income
+ -4.9
+ -1.2
+
+Add: Depreciation & amortisation expense
+ 1.5
+ 1.4
+
+Add: Exceptional items
+ -3.0
+ 3.2
+
+Add: ESOP expense (Share-based payment expense)
+ 8.8
+ 1.4
+
+Add: Other expenses
+ 0.1
+ 0.1
+
+Adjusted EBITDA -9.7 -3.3
+Note: We have converted millions into single decimal billions and hence there could be some totalling anomalies in the numbers
+displayed above.
+30

@@ -1,0 +1,18 @@
+{
+  "requested": 25,
+  "downloaded": 24,
+  "failed": 1,
+  "skipped_existing": 0,
+  "start": "2015-10-18",
+  "end": "2025-10-18",
+  "workers": 6,
+  "rate": 1.5,
+  "timestamp": "2025-10-18 16:07:12.444451",
+  "failed_list": [
+    {
+      "ticker": "NIFTYJR",
+      "yf_ticker": "NIFTY_50_NEXT_50",
+      "error": "No data for NIFTYJR (yf:NIFTY_50_NEXT_50) between 2015-10-18 and 2025-10-18"
+    }
+  ]
+}

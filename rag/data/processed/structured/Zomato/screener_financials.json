@@ -1,0 +1,436 @@
+{
+  "source": "screener.in",
+  "company_name": "Zomato",
+  "source_workbook": "Eternal.xlsx",
+  "source_company_name": "ETERNAL LTD",
+  "processed_date": "2026-03-07T13:05:48.858113",
+  "META": {
+    "Number of shares": null,
+    "Face Value": 1.0,
+    "Current Price": 278.05,
+    "Market Capitalization": 268328.0
+  },
+  "PROFIT_AND_LOSS": {
+    "2018-03-31": {
+      "Sales": 466.02,
+      "Power and Fuel": 2.41,
+      "Other Mfr. Exp": 49.81,
+      "Employee Cost": 290.49,
+      "Selling and admin": 182.17,
+      "Other Expenses": 33.59,
+      "Other Income": 21.03,
+      "Depreciation": 29.15,
+      "Interest": 6.35,
+      "Profit before tax": -106.92,
+      "Net profit": -103.68
+    },
+    "2019-03-31": {
+      "Sales": 1312.59,
+      "Raw Material Cost": 18.72,
+      "Change in Inventory": 2.13,
+      "Power and Fuel": 3.17,
+      "Other Mfr. Exp": 1339.7,
+      "Employee Cost": 600.79,
+      "Selling and admin": 1514.3,
+      "Other Expenses": 81.52,
+      "Other Income": 1285.05,
+      "Depreciation": 43.12,
+      "Interest": 8.69,
+      "Profit before tax": -1010.24,
+      "Net profit": -964.95
+    },
+    "2020-03-31": {
+      "Sales": 2604.74,
+      "Raw Material Cost": 110.52,
+      "Change in Inventory": 1.6,
+      "Power and Fuel": 6.29,
+      "Other Mfr. Exp": 2108.91,
+      "Employee Cost": 798.88,
+      "Selling and admin": 1756.34,
+      "Other Expenses": 130.1,
+      "Other Income": 15.97,
+      "Depreciation": 84.24,
+      "Interest": 12.64,
+      "Profit before tax": -2385.61,
+      "Net profit": -2367.16
+    },
+    "2021-03-31": {
+      "Sales": 1993.8,
+      "Raw Material Cost": 202.9,
+      "Change in Inventory": 11.0,
+      "Power and Fuel": 1.9,
+      "Other Mfr. Exp": 74.5,
+      "Employee Cost": 740.8,
+      "Selling and admin": 1435.0,
+      "Other Expenses": 16.8,
+      "Other Income": -200.2,
+      "Depreciation": 137.7,
+      "Interest": 10.1,
+      "Profit before tax": -815.1,
+      "Tax": 1.3,
+      "Net profit": -812.8
+    },
+    "2022-03-31": {
+      "Sales": 4192.4,
+      "Raw Material Cost": 552.4,
+      "Change in Inventory": 27.8,
+      "Power and Fuel": 4.0,
+      "Other Mfr. Exp": 183.3,
+      "Employee Cost": 1633.1,
+      "Selling and admin": 3654.4,
+      "Other Expenses": 43.8,
+      "Other Income": 792.6,
+      "Depreciation": 150.3,
+      "Interest": 12.0,
+      "Profit before tax": -1220.5,
+      "Tax": 2.0,
+      "Net profit": -1208.7
+    },
+    "2023-03-31": {
+      "Sales": 7079.0,
+      "Raw Material Cost": 1438.0,
+      "Change in Inventory": 43.0,
+      "Power and Fuel": 23.0,
+      "Other Mfr. Exp": 384.0,
+      "Employee Cost": 1465.0,
+      "Selling and admin": 4961.0,
+      "Other Expenses": 62.0,
+      "Other Income": 682.0,
+      "Depreciation": 437.0,
+      "Interest": 49.0,
+      "Profit before tax": -1015.0,
+      "Tax": -44.0,
+      "Net profit": -971.0
+    },
+    "2024-03-31": {
+      "Sales": 12114.0,
+      "Raw Material Cost": 2887.0,
+      "Change in Inventory": 5.0,
+      "Power and Fuel": 51.0,
+      "Other Mfr. Exp": 521.0,
+      "Employee Cost": 1659.0,
+      "Selling and admin": 6882.0,
+      "Other Expenses": 76.0,
+      "Other Income": 846.0,
+      "Depreciation": 526.0,
+      "Interest": 72.0,
+      "Profit before tax": 291.0,
+      "Tax": -60.0,
+      "Net profit": 351.0
+    },
+    "2025-03-31": {
+      "Sales": 20243.0,
+      "Raw Material Cost": 5653.0,
+      "Change in Inventory": 88.0,
+      "Power and Fuel": 143.0,
+      "Other Mfr. Exp": 968.0,
+      "Employee Cost": 2558.0,
+      "Selling and admin": 10275.0,
+      "Other Expenses": 86.0,
+      "Other Income": 1066.0,
+      "Depreciation": 863.0,
+      "Interest": 154.0,
+      "Profit before tax": 697.0,
+      "Tax": 170.0,
+      "Net profit": 527.0
+    }
+  },
+  "QUARTERS": {
+    "2023-06-30": {
+      "Sales": 2416.0,
+      "Expenses": 2464.0,
+      "Other Income": 181.0,
+      "Depreciation": 130.0,
+      "Interest": 18.0,
+      "Profit before tax": -15.0,
+      "Tax": -17.0,
+      "Net profit": 2.0,
+      "Operating Profit": -48.0
+    },
+    "2023-09-30": {
+      "Sales": 2848.0,
+      "Expenses": 2895.0,
+      "Other Income": 212.0,
+      "Depreciation": 128.0,
+      "Interest": 16.0,
+      "Profit before tax": 21.0,
+      "Tax": -15.0,
+      "Net profit": 36.0,
+      "Operating Profit": -47.0
+    },
+    "2023-12-31": {
+      "Sales": 3288.0,
+      "Expenses": 3237.0,
+      "Other Income": 219.0,
+      "Depreciation": 128.0,
+      "Interest": 18.0,
+      "Profit before tax": 124.0,
+      "Tax": -14.0,
+      "Net profit": 138.0,
+      "Operating Profit": 51.0
+    },
+    "2024-03-31": {
+      "Sales": 3562.0,
+      "Expenses": 3476.0,
+      "Other Income": 235.0,
+      "Depreciation": 140.0,
+      "Interest": 20.0,
+      "Profit before tax": 161.0,
+      "Tax": -14.0,
+      "Net profit": 175.0,
+      "Operating Profit": 86.0
+    },
+    "2024-06-30": {
+      "Sales": 4206.0,
+      "Expenses": 4029.0,
+      "Other Income": 236.0,
+      "Depreciation": 149.0,
+      "Interest": 25.0,
+      "Profit before tax": 239.0,
+      "Tax": -14.0,
+      "Net profit": 253.0,
+      "Operating Profit": 177.0
+    },
+    "2024-09-30": {
+      "Sales": 4799.0,
+      "Expenses": 4573.0,
+      "Other Income": 221.0,
+      "Depreciation": 180.0,
+      "Interest": 30.0,
+      "Profit before tax": 237.0,
+      "Tax": 61.0,
+      "Net profit": 176.0,
+      "Operating Profit": 226.0
+    },
+    "2024-12-31": {
+      "Sales": 5405.0,
+      "Expenses": 5243.0,
+      "Other Income": 252.0,
+      "Depreciation": 247.0,
+      "Interest": 43.0,
+      "Profit before tax": 124.0,
+      "Tax": 65.0,
+      "Net profit": 59.0,
+      "Operating Profit": 162.0
+    },
+    "2025-03-31": {
+      "Sales": 5833.0,
+      "Expenses": 5761.0,
+      "Other Income": 368.0,
+      "Depreciation": 287.0,
+      "Interest": 56.0,
+      "Profit before tax": 97.0,
+      "Tax": 58.0,
+      "Net profit": 39.0,
+      "Operating Profit": 72.0
+    },
+    "2025-06-30": {
+      "Sales": 7167.0,
+      "Expenses": 7052.0,
+      "Other Income": 354.0,
+      "Depreciation": 314.0,
+      "Interest": 67.0,
+      "Profit before tax": 88.0,
+      "Tax": 63.0,
+      "Net profit": 25.0,
+      "Operating Profit": 115.0
+    },
+    "2025-09-30": {
+      "Sales": 13590.0,
+      "Expenses": 13351.0,
+      "Other Income": 352.0,
+      "Depreciation": 376.0,
+      "Interest": 86.0,
+      "Profit before tax": 129.0,
+      "Tax": 64.0,
+      "Net profit": 65.0,
+      "Operating Profit": 239.0
+    }
+  },
+  "BALANCE_SHEET": {
+    "2018-03-31": {
+      "Equity Share Capital": 0.03,
+      "Reserves": 1036.06,
+      "Borrowings": 186.23,
+      "Other Liabilities": 152.17,
+      "Total": 1374.49,
+      "Net Block": 189.8,
+      "Capital Work in Progress": 1.29,
+      "Investments": 829.23,
+      "Other Assets": 354.17,
+      "Receivables": 26.08,
+      "Cash & Bank": 208.07,
+      "No. of Equity Shares": 337694.0,
+      "Face value": 1.0
+    },
+    "2019-03-31": {
+      "Equity Share Capital": 0.03,
+      "Reserves": 2355.61,
+      "Borrowings": 347.94,
+      "Other Liabilities": 709.3,
+      "Total": 3412.88,
+      "Net Block": 389.08,
+      "Capital Work in Progress": 0.74,
+      "Investments": 2144.55,
+      "Other Assets": 878.51,
+      "Receivables": 70.34,
+      "Inventory": 2.13,
+      "Cash & Bank": 238.69,
+      "No. of Equity Shares": 337694.0,
+      "Face value": 1.0
+    },
+    "2020-03-31": {
+      "Equity Share Capital": 0.03,
+      "Reserves": 457.35,
+      "Borrowings": 325.58,
+      "Other Liabilities": 2117.43,
+      "Total": 2900.39,
+      "Net Block": 1590.55,
+      "Capital Work in Progress": 0.96,
+      "Investments": 323.92,
+      "Other Assets": 984.96,
+      "Receivables": 123.12,
+      "Inventory": 3.73,
+      "Cash & Bank": 359.88,
+      "No. of Equity Shares": 337694.0,
+      "Face value": 1.0
+    },
+    "2021-03-31": {
+      "Reserves": 7643.8,
+      "Borrowings": 527.4,
+      "Other Liabilities": 532.3,
+      "Total": 8703.5,
+      "Net Block": 1539.0,
+      "Capital Work in Progress": 0.1,
+      "Investments": 2205.2,
+      "Other Assets": 4959.2,
+      "Receivables": 129.9,
+      "Inventory": 14.8,
+      "Cash & Bank": 903.6,
+      "No. of Equity Shares": 309711.0
+    },
+    "2022-03-31": {
+      "Equity Share Capital": 764.3,
+      "Reserves": 15741.2,
+      "Borrowings": 70.3,
+      "Other Liabilities": 751.2,
+      "Total": 17327.0,
+      "Net Block": 1404.3,
+      "Capital Work in Progress": 0.6,
+      "Investments": 4717.7,
+      "Other Assets": 11204.4,
+      "Receivables": 159.9,
+      "Inventory": 39.7,
+      "Cash & Bank": 1575.5,
+      "No. of Equity Shares": 7642940578.0,
+      "Face value": 1.0
+    },
+    "2023-03-31": {
+      "Equity Share Capital": 836.0,
+      "Reserves": 18624.0,
+      "Borrowings": 507.0,
+      "Other Liabilities": 1632.0,
+      "Total": 21599.0,
+      "Net Block": 6344.0,
+      "Capital Work in Progress": 7.0,
+      "Investments": 6765.0,
+      "Other Assets": 8483.0,
+      "Receivables": 457.0,
+      "Inventory": 83.0,
+      "Cash & Bank": 1017.0,
+      "No. of Equity Shares": 8363975413.0,
+      "Face value": 1.0
+    },
+    "2024-03-31": {
+      "Equity Share Capital": 868.0,
+      "Reserves": 19545.0,
+      "Borrowings": 749.0,
+      "Other Liabilities": 2194.0,
+      "Total": 23356.0,
+      "Net Block": 6448.0,
+      "Capital Work in Progress": 18.0,
+      "Investments": 11645.0,
+      "Other Assets": 5245.0,
+      "Receivables": 794.0,
+      "Inventory": 88.0,
+      "Cash & Bank": 731.0,
+      "No. of Equity Shares": 8680255038.0,
+      "New Bonus Shares": 32503548.0,
+      "Face value": 1.0
+    },
+    "2025-03-31": {
+      "Equity Share Capital": 907.0,
+      "Reserves": 29410.0,
+      "Borrowings": 2045.0,
+      "Other Liabilities": 3261.0,
+      "Total": 35623.0,
+      "Net Block": 9532.0,
+      "Capital Work in Progress": 51.0,
+      "Investments": 13192.0,
+      "Other Assets": 12848.0,
+      "Receivables": 1946.0,
+      "Inventory": 176.0,
+      "Cash & Bank": 3614.0,
+      "No. of Equity Shares": 9070000000.0,
+      "Face value": 1.0
+    }
+  },
+  "CASH_FLOW": {
+    "2020-03-31": {
+      "Cash from Operating Activity": -2143.63,
+      "Cash from Investing Activity": 1739.51,
+      "Cash from Financing Activity": 358.91,
+      "Net Cash Flow": -45.22
+    },
+    "2021-03-31": {
+      "Cash from Operating Activity": -1017.9,
+      "Cash from Investing Activity": -5244.6,
+      "Cash from Financing Activity": 6401.9,
+      "Net Cash Flow": 139.4
+    },
+    "2022-03-31": {
+      "Cash from Operating Activity": -693.0,
+      "Cash from Investing Activity": -7971.0,
+      "Cash from Financing Activity": 8749.8,
+      "Net Cash Flow": 85.8
+    },
+    "2023-03-31": {
+      "Cash from Operating Activity": -844.0,
+      "Cash from Investing Activity": 797.0,
+      "Cash from Financing Activity": -127.0,
+      "Net Cash Flow": -174.0
+    },
+    "2024-03-31": {
+      "Cash from Operating Activity": 646.0,
+      "Cash from Investing Activity": -348.0,
+      "Cash from Financing Activity": -207.0,
+      "Net Cash Flow": 91.0
+    },
+    "2025-03-31": {
+      "Cash from Operating Activity": 308.0,
+      "Cash from Investing Activity": -7993.0,
+      "Cash from Financing Activity": 8042.0,
+      "Net Cash Flow": 357.0
+    }
+  },
+  "DERIVED": {
+    "2020-03-31": {
+      "Adjusted Equity Shares in Cr": 0.03
+    },
+    "2021-03-31": {
+      "Adjusted Equity Shares in Cr": 0.03
+    },
+    "2022-03-31": {
+      "Adjusted Equity Shares in Cr": 0.03
+    },
+    "2023-03-31": {
+      "Adjusted Equity Shares in Cr": 0.04
+    },
+    "2024-03-31": {
+      "Adjusted Equity Shares in Cr": 787.19
+    },
+    "2025-03-31": {
+      "Adjusted Equity Shares in Cr": 855.35
+    }
+  }
+}

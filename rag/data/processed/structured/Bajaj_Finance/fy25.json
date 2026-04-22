@@ -1,0 +1,1269 @@
+{
+  "company_name": "Bajaj_Finance",
+  "fiscal_year_end": "2025-03-31",
+  "processed_date": "2026-03-07T12:33:38.541340",
+  "source_workbook": "Bajaj_Finance_FY25.xlsx",
+  "source_workbook_fy": 25,
+  "BALANCE_SHEET": [
+    {
+      "label": "BAJAJ FINANCE LIMITED",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "ASSETS",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Financial Assets",
+      "value": null,
+      "is_section": true,
+      "row": 7
+    },
+    {
+      "label": "Cash and cash equivalents",
+      "value": 3642.46,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Bank balances other than cash and cash equivalents",
+      "value": 9901.08,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Derivative financial instruments",
+      "value": 250.56,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Trade receivables",
+      "value": 1913.11,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "Loans",
+      "value": 407844.14,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Investments",
+      "value": 34440.84,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Other financial assets",
+      "value": 2444.99,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Total Financial Assets",
+      "value": 460437.18,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Non-financial assets",
+      "value": null,
+      "is_section": true,
+      "row": 16
+    },
+    {
+      "label": "Current tax assets (net)",
+      "value": 480.77,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Deferred tax assets (net)",
+      "value": 1141.2,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Property, plant and equipment",
+      "value": 2688.89,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Capital work-in-progress",
+      "value": 26.74,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Intangible assets under development",
+      "value": 14.55,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Goodwill",
+      "value": 3.27,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Other intangible assets",
+      "value": 1088.01,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Other non-financial assets",
+      "value": 246.22,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Total Non-financial Assets",
+      "value": 5689.65,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "TOTAL ASSETS",
+      "value": 466126.83,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "LIABILITIES AND EQUITY",
+      "value": null,
+      "is_section": true,
+      "row": 28
+    },
+    {
+      "label": "Liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 29
+    },
+    {
+      "label": "Financial liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 30
+    },
+    {
+      "label": "Derivative financial instruments",
+      "value": 37.13,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "Payables",
+      "value": null,
+      "is_section": true,
+      "row": 32
+    },
+    {
+      "label": "Trade payables",
+      "value": null,
+      "is_section": true,
+      "row": 33
+    },
+    {
+      "label": "Total outstanding dues of micro enterprises and small enterprises",
+      "value": 1.8,
+      "is_section": false,
+      "row": 34
+    },
+    {
+      "label": "Total outstanding dues of creditors other than MSMEs",
+      "value": 1876.24,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "Other payables",
+      "value": null,
+      "is_section": true,
+      "row": 36
+    },
+    {
+      "label": "Total outstanding dues of micro enterprises and small enterprises",
+      "value": 0.42,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Total outstanding dues of creditors other than MSMEs",
+      "value": 930.49,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "Debt securities",
+      "value": 154639.73,
+      "is_section": false,
+      "row": 39
+    },
+    {
+      "label": "Borrowings (other than debt securities)",
+      "value": 132102.25,
+      "is_section": false,
+      "row": 40
+    },
+    {
+      "label": "Deposits",
+      "value": 71403.13,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "Subordinated liabilities",
+      "value": 3103.54,
+      "is_section": false,
+      "row": 42
+    },
+    {
+      "label": "Other financial liabilities",
+      "value": 1948.2,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "Total Financial Liabilities",
+      "value": 366042.93,
+      "is_section": false,
+      "row": 44
+    },
+    {
+      "label": "Non-financial liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 45
+    },
+    {
+      "label": "Current tax liabilities (net)",
+      "value": 100.63,
+      "is_section": false,
+      "row": 46
+    },
+    {
+      "label": "Provisions",
+      "value": 514.28,
+      "is_section": false,
+      "row": 47
+    },
+    {
+      "label": "Other non-financial liabilities",
+      "value": 532.1,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Total Non-financial Liabilities",
+      "value": 1147.01,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Equity",
+      "value": null,
+      "is_section": true,
+      "row": 50
+    },
+    {
+      "label": "Equity share capital",
+      "value": 124.17,
+      "is_section": false,
+      "row": 51
+    },
+    {
+      "label": "Other equity",
+      "value": 96568.7,
+      "is_section": false,
+      "row": 52
+    },
+    {
+      "label": "Equity attributable to owners of the Company",
+      "value": 96692.87,
+      "is_section": false,
+      "row": 53
+    },
+    {
+      "label": "Non-controlling interest",
+      "value": 2244.02,
+      "is_section": false,
+      "row": 54
+    },
+    {
+      "label": "Total Equity",
+      "value": 98936.89,
+      "is_section": false,
+      "row": 55
+    },
+    {
+      "label": "TOTAL LIABILITIES AND EQUITY",
+      "value": 466126.83,
+      "is_section": false,
+      "row": 56
+    }
+  ],
+  "PROFIT_AND_LOSS": [
+    {
+      "label": "BAJAJ FINANCE LIMITED",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "Revenue from operations",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Interest income",
+      "value": 61163.55,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Fees and commission income",
+      "value": 5982.84,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Net gain on fair value changes",
+      "value": 539.03,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Sale of services",
+      "value": 27.13,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Income on derecognised (assigned) loans",
+      "value": 552.04,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "Other operating income",
+      "value": 1418.92,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Total revenue from operations",
+      "value": 69683.51,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Other income",
+      "value": 41.27,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Total income",
+      "value": 69724.78,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Expenses",
+      "value": null,
+      "is_section": true,
+      "row": 17
+    },
+    {
+      "label": "Finance costs",
+      "value": 24770.79,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Fees and commission expense",
+      "value": 2597.66,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Impairment on financial instruments",
+      "value": 7966.03,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Employee benefits expense",
+      "value": 7508.34,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Depreciation and amortisation expenses",
+      "value": 880.99,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Other expenses",
+      "value": 3939.15,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Total expenses",
+      "value": 47662.96,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Share of profit/(loss) from associates",
+      "value": 17.81,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Profit before tax",
+      "value": 22079.63,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Tax expense",
+      "value": null,
+      "is_section": true,
+      "row": 29
+    },
+    {
+      "label": "Current Tax",
+      "value": null,
+      "is_section": true,
+      "row": 30
+    },
+    {
+      "label": "Current year",
+      "value": 5664.86,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "Earlier years",
+      "value": -275.12,
+      "is_section": false,
+      "row": 32
+    },
+    {
+      "label": "Deferred tax (credit)/charge",
+      "value": -89.59,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "Total tax expense",
+      "value": 5300.15,
+      "is_section": false,
+      "row": 34
+    },
+    {
+      "label": "Profit after tax",
+      "value": 16779.48,
+      "is_section": false,
+      "row": 36
+    },
+    {
+      "label": "Other comprehensive income (OCI)",
+      "value": null,
+      "is_section": true,
+      "row": 38
+    },
+    {
+      "label": "Items that will not be reclassified to profit or loss",
+      "value": null,
+      "is_section": true,
+      "row": 39
+    },
+    {
+      "label": "Remeasurement gains/(losses) on defined benefit plans",
+      "value": -24.85,
+      "is_section": false,
+      "row": 40
+    },
+    {
+      "label": "Tax impact on above",
+      "value": 6.25,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "Net remeasurement gains/(losses) on defined benefit plans - Share of associates",
+      "value": -0.32,
+      "is_section": false,
+      "row": 42
+    },
+    {
+      "label": "Net other adjustments - Share of associates",
+      "value": -0.1,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "Changes in fair value of FVOCI equity instruments",
+      "value": -95.49,
+      "is_section": false,
+      "row": 44
+    },
+    {
+      "label": "Tax impact on above",
+      "value": 25.22,
+      "is_section": false,
+      "row": 45
+    },
+    {
+      "label": "Items that will be reclassified to profit or loss",
+      "value": null,
+      "is_section": true,
+      "row": 46
+    },
+    {
+      "label": "Changes in fair value of FVOCI debt securities",
+      "value": 140.79,
+      "is_section": false,
+      "row": 47
+    },
+    {
+      "label": "Tax impact on above",
+      "value": -35.45,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Cash flow hedge reserve",
+      "value": -117.14,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Tax impact on above",
+      "value": 29.48,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "Cost of hedging reserve",
+      "value": 5.99,
+      "is_section": false,
+      "row": 51
+    },
+    {
+      "label": "Tax impact on above",
+      "value": -1.44,
+      "is_section": false,
+      "row": 52
+    },
+    {
+      "label": "Total other comprehensive income for the year (net of tax)",
+      "value": -67.06,
+      "is_section": false,
+      "row": 53
+    },
+    {
+      "label": "Total comprehensive income for the year",
+      "value": 16712.42,
+      "is_section": false,
+      "row": 55
+    },
+    {
+      "label": "Profit after tax for the period attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 57
+    },
+    {
+      "label": "Owners of the Company",
+      "value": 16637.82,
+      "is_section": false,
+      "row": 58
+    },
+    {
+      "label": "Non-controlling interest",
+      "value": 141.66,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "Other comprehensive income for the period attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 60
+    },
+    {
+      "label": "Owners of the Company",
+      "value": -67.8,
+      "is_section": false,
+      "row": 61
+    },
+    {
+      "label": "Non-controlling interest",
+      "value": 0.74,
+      "is_section": false,
+      "row": 62
+    },
+    {
+      "label": "Total comprehensive income for the period attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 63
+    },
+    {
+      "label": "Owners of the Company",
+      "value": 16570.02,
+      "is_section": false,
+      "row": 64
+    },
+    {
+      "label": "Non-controlling interest",
+      "value": 142.4,
+      "is_section": false,
+      "row": 65
+    },
+    {
+      "label": "Earnings per equity share",
+      "value": null,
+      "is_section": true,
+      "row": 67
+    },
+    {
+      "label": "(Nominal value per share ₹ 2)",
+      "value": null,
+      "is_section": true,
+      "row": 68
+    },
+    {
+      "label": "Basic (₹)",
+      "value": 268.94,
+      "is_section": false,
+      "row": 69
+    },
+    {
+      "label": "Diluted (₹)",
+      "value": 268.2,
+      "is_section": false,
+      "row": 70
+    }
+  ],
+  "CASH_FLOW": [
+    {
+      "label": "BAJAJ FINANCE LIMITED",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "(I) Operating activities",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Profit before tax",
+      "value": 22079.63,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Adjustments for",
+      "value": null,
+      "is_section": true,
+      "row": 8
+    },
+    {
+      "label": "Interest income",
+      "value": -61163.55,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Depreciation and amortisation expenses",
+      "value": 880.99,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Impairment on financial instruments",
+      "value": 7966.03,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "Net loss on disposal of property, plant and equipment and other intangible assets",
+      "value": 35.5,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Finance costs",
+      "value": 24770.79,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Share based payment expenses",
+      "value": 393.98,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Net gain on fair value changes",
+      "value": -539.03,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Service fees for management of assigned portfolio of loans",
+      "value": -27.13,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Income on derecognised (assigned) loans",
+      "value": -552.04,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Dividend income",
+      "value": -1.28,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Share of (profit)/loss from associate",
+      "value": -17.81,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Cash inflow from interest on loans",
+      "value": 58216.67,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Cash inflow from interest on investments",
+      "value": 2313.47,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Cash inflow from servicing and interest spread on assigned loans",
+      "value": 28.58,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Cash outflow towards finance cost",
+      "value": -22421.35,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Cash generated from operation before working capital changes",
+      "value": 31963.45,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Working capital changes",
+      "value": null,
+      "is_section": true,
+      "row": 26
+    },
+    {
+      "label": "(Increase)/decrease in bank balances other than cash and cash equivalents",
+      "value": -3095.95,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "(Increase)/decrease in trade receivables",
+      "value": -206.31,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "(Increase)/decrease in loans",
+      "value": -89988.25,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "(Increase)/decrease in investments classified as FVTPL",
+      "value": -1429.16,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "(Increase)/decrease in other financial assets",
+      "value": 531.57,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "(Increase)/decrease in other non-financial assets",
+      "value": -116.7,
+      "is_section": false,
+      "row": 32
+    },
+    {
+      "label": "(Increase)/decrease in derivative financial instruments (net)",
+      "value": 56.54,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "Increase/(decrease) in trade payables",
+      "value": -186.0,
+      "is_section": false,
+      "row": 34
+    },
+    {
+      "label": "Increase/(decrease) in other payables",
+      "value": 166.33,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "Increase/(decrease) in other financial liabilities",
+      "value": -7.48,
+      "is_section": false,
+      "row": 36
+    },
+    {
+      "label": "Increase/(decrease) in provisions",
+      "value": 67.31,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Increase/(decrease) in other non-financial liabilities",
+      "value": 38.08,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "Income tax paid (net of refunds)",
+      "value": -5947.9,
+      "is_section": false,
+      "row": 40
+    },
+    {
+      "label": "Net cash used in operating activities (I)",
+      "value": -68154.47,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "(II) Investing activities",
+      "value": null,
+      "is_section": true,
+      "row": 43
+    },
+    {
+      "label": "Purchase of property, plant and equipment and capital work-in-progress",
+      "value": -584.06,
+      "is_section": false,
+      "row": 44
+    },
+    {
+      "label": "Purchase of other intangible assets and intangible assets under development",
+      "value": -497.76,
+      "is_section": false,
+      "row": 45
+    },
+    {
+      "label": "Sale of property, plant and equipment and other intangible assets",
+      "value": 36.39,
+      "is_section": false,
+      "row": 46
+    },
+    {
+      "label": "Purchase of investments measured at amortised cost",
+      "value": -16270.26,
+      "is_section": false,
+      "row": 47
+    },
+    {
+      "label": "Proceeds from liquidation of investments measured at amortised cost",
+      "value": 16432.61,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Purchase of investments classified as FVOCI",
+      "value": -31594.18,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Proceeds from liquidation of investments classified as FVOCI",
+      "value": 29745.96,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "Purchase of equity investments designated under FVOCI",
+      "value": -35.0,
+      "is_section": false,
+      "row": 51
+    },
+    {
+      "label": "Dividend income",
+      "value": 1.28,
+      "is_section": false,
+      "row": 52
+    },
+    {
+      "label": "Investment in associates",
+      "value": 0.0,
+      "is_section": false,
+      "row": 53
+    },
+    {
+      "label": "Net cash used in investing activities (II)",
+      "value": -2765.02,
+      "is_section": false,
+      "row": 54
+    },
+    {
+      "label": "(III) Financing activities",
+      "value": null,
+      "is_section": true,
+      "row": 56
+    },
+    {
+      "label": "Issue of equity share capital (including securities premium)",
+      "value": 1251.44,
+      "is_section": false,
+      "row": 57
+    },
+    {
+      "label": "Proceeds from dilution of stake in subsidiary (net of IPO expenses)",
+      "value": 6460.5,
+      "is_section": false,
+      "row": 58
+    },
+    {
+      "label": "Issue of share warrants",
+      "value": 0.0,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "Share issue expenses",
+      "value": -0.12,
+      "is_section": false,
+      "row": 60
+    },
+    {
+      "label": "Dividends paid",
+      "value": -2225.24,
+      "is_section": false,
+      "row": 61
+    },
+    {
+      "label": "Payment of lease liability",
+      "value": -214.57,
+      "is_section": false,
+      "row": 62
+    },
+    {
+      "label": "Deposits received (net)",
+      "value": 10527.22,
+      "is_section": false,
+      "row": 63
+    },
+    {
+      "label": "Short term borrowing availed (net)",
+      "value": 8787.63,
+      "is_section": false,
+      "row": 64
+    },
+    {
+      "label": "Long term borrowing availed",
+      "value": 84967.14,
+      "is_section": false,
+      "row": 65
+    },
+    {
+      "label": "Long term borrowing repaid",
+      "value": -39026.56,
+      "is_section": false,
+      "row": 66
+    },
+    {
+      "label": "Net cash generated from financing activities (III)",
+      "value": 70527.44,
+      "is_section": false,
+      "row": 67
+    },
+    {
+      "label": "Net increase/(decrease) in cash and cash equivalents (I+II+III)",
+      "value": -392.05,
+      "is_section": false,
+      "row": 69
+    },
+    {
+      "label": "Cash and cash equivalents at the beginning of the year",
+      "value": 4034.51,
+      "is_section": false,
+      "row": 70
+    },
+    {
+      "label": "Cash and cash equivalents at the end of the year",
+      "value": 3642.46,
+      "is_section": false,
+      "row": 71
+    },
+    {
+      "label": "Components of cash and cash equivalents",
+      "value": null,
+      "is_section": true,
+      "row": 74
+    },
+    {
+      "label": "Cash on hand",
+      "value": 56.81,
+      "is_section": false,
+      "row": 75
+    },
+    {
+      "label": "Balance with banks",
+      "value": null,
+      "is_section": true,
+      "row": 76
+    },
+    {
+      "label": "In current accounts",
+      "value": 2635.07,
+      "is_section": false,
+      "row": 77
+    },
+    {
+      "label": "In fixed deposits (with original maturity of 3 months or less)",
+      "value": 950.58,
+      "is_section": false,
+      "row": 78
+    },
+    {
+      "label": "Cash and cash equivalents",
+      "value": 3642.46,
+      "is_section": false,
+      "row": 79
+    }
+  ],
+  "CHANGES_IN_EQUITY": [
+    {
+      "label": "BAJAJ FINANCE LIMITED",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "A. Equity Share Capital",
+      "value": null,
+      "is_section": true,
+      "row": 5
+    },
+    {
+      "label": "Balance at the beginning of the year",
+      "value": null,
+      "is_section": true,
+      "row": 7
+    },
+    {
+      "label": "Balance at the beginning of the year - Number",
+      "value": 123.6,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Balance at the beginning of the year - Amount",
+      "value": 120.89,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Changes in equity share capital during the year",
+      "value": 0.57,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Balance at the end of the year",
+      "value": null,
+      "is_section": true,
+      "row": 9
+    },
+    {
+      "label": "Balance at the end of the year - Number",
+      "value": 124.17,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Balance at the end of the year - Amount",
+      "value": 123.6,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Balance as at 31 March 2024",
+      "value": null,
+      "is_section": true,
+      "row": 14
+    },
+    {
+      "label": "Balance as at 31 March 2024 - Total",
+      "value": 76571.75,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Profit after tax",
+      "value": 16637.82,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Other comprehensive income for the year (net of tax)",
+      "value": -18.78,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Money received against share warrants",
+      "value": 891.33,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Issue of equity share capital",
+      "value": 1188.54,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Allotment of shares to ESOP Trust",
+      "value": 357.44,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Share issue expenses",
+      "value": -0.12,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Adjustment for change of ownership interest in subsidiary without loss of control",
+      "value": 4011.19,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Adjustment for movement in reserves for non-controlling interest",
+      "value": 47.28,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Transfer to reserve fund (RBI Act)",
+      "value": -3335.0,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Transfer to reserve fund (NHB Act)",
+      "value": -132.58,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Transfer to infrastructure reserve",
+      "value": -300.0,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Dividend paid",
+      "value": -2226.46,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Share based payment to employees",
+      "value": 393.97,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Transfer on exercise of stock options by employees",
+      "value": 151.37,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Transfer on cancellation/expiry of stock options",
+      "value": 2.27,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Add: Premium on equity shares held in Trust (31 March 2024)",
+      "value": null,
+      "is_section": true,
+      "row": 32
+    },
+    {
+      "label": "Add: Premium on equity shares held in Trust (31 March 2024) - Total",
+      "value": 307.06,
+      "is_section": false,
+      "row": 32
+    },
+    {
+      "label": "Less: Premium on equity shares held in Trust (31 March 2025)",
+      "value": null,
+      "is_section": true,
+      "row": 33
+    },
+    {
+      "label": "Less: Premium on equity shares held in Trust (31 March 2025) - Total",
+      "value": 304.96,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "Balance as at 31 March 2025",
+      "value": null,
+      "is_section": true,
+      "row": 34
+    },
+    {
+      "label": "Balance as at 31 March 2025 - Total",
+      "value": 98812.72,
+      "is_section": false,
+      "row": 34
+    }
+  ]
+}

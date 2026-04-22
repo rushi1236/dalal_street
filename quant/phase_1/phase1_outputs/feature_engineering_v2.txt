@@ -1,0 +1,338 @@
+================================================================================
+PHASE 1 - STEP 2: FEATURE ENGINEERING V2 (PRODUCTION GRADE)
+================================================================================
+
+Loading raw split data...
+✓ Loaded: Train (28,368), Val (3,920), Test (3,936), Holdout (3,184)
+
+🔗 Concatenating data for proper rolling window calculation...
+✓ Full dataset: 39,408 rows
+
+🧹 Removing bad dates: ['2015-10-19']
+✓ After cleaning: 39,392 rows
+🧹 Removing 16 weekend rows...
+
+================================================================================
+Creating features on FULL dataset (train+val+test+holdout)...
+================================================================================
+
+📊 Creating features...
+  1/7 Creating target variable...
+  2/7 Creating price features...
+  3/7 Creating volatility features...
+  4/7 Creating volume features...
+  5/7 Creating market features...
+  6/7 Creating calendar features...
+  7/7 Creating lag features...
+✓ All features created
+
+✂  Splitting back into train/val/test/holdout...
+✓ Split complete: Train (28,352), Val (3,920), Test (3,936), Holdout (3,168)
+
+================================================================================
+=== FEATURE SUMMARY ===
+================================================================================
+
+Total features created: 28
+
+Feature Categories:
+  - Price-based: 6 features
+  - Volatility: 8 features
+  - Volume: 2 features
+  - Market-wide: 2 features
+  - Calendar: 5 features
+  - Lags: 5 features
+
+Feature List:
+   1. log_return                (Price-based)
+   2. squared_return            (Price-based)
+   3. abs_return                (Price-based)
+   4. high_low_range            (Price-based)
+   5. close_range               (Price-based)
+   6. overnight_gap             (Price-based)
+   7. realized_vol_5d           (Volatility)
+   8. realized_vol_22d          (Volatility)
+   9. realized_vol_60d          (Volatility)
+  10. rv_daily                  (Volatility)
+  11. rv_weekly                 (Volatility)
+  12. rv_monthly                (Volatility)
+  13. ewm_vol                   (Volatility)
+  14. parkinson_vol             (Volatility)
+  15. volume_change             (Volume)
+  16. relative_volume           (Volume)
+  17. nifty_return              (Market-wide)
+  18. nifty_vol                 (Market-wide)
+  19. day_of_week               (Calendar)
+  20. month                     (Calendar)
+  21. week_of_month             (Calendar)
+  22. is_monday                 (Calendar)
+  23. is_friday                 (Calendar)
+  24. vol_lag1                  (Lags)
+  25. vol_lag5                  (Lags)
+  26. vol_lag22                 (Lags)
+  27. squared_return_lag1       (Lags)
+  28. squared_return_lag5       (Lags)
+================================================================================
+
+
+================================================================================
+=== SAMPLE DATA (First 10 rows of TRAIN) ===
+================================================================================
+      date        ticker  log_return  squared_return  realized_vol_5d  high_low_range  volume  nifty_return  day_of_week  vol_lag1  target_vol
+2015-10-20 ASIANPAINT.NS         NaN             NaN              NaN        0.018676 1806905           NaN            2       NaN    0.022176
+2015-10-21 ASIANPAINT.NS   -0.022176    4.917601e-04              NaN        0.039241 1442218     -0.001205            3       NaN    0.002741
+2015-10-23 ASIANPAINT.NS    0.002741    7.511644e-06         0.017619        0.018286 2540806      0.005288            5       NaN    0.048808
+2015-10-26 ASIANPAINT.NS   -0.039974    1.597949e-03         0.021456        0.040112 3455887     -0.004216            1  0.017619    0.011430
+2015-10-27 ASIANPAINT.NS    0.011430    1.306458e-04         0.023469        0.014388 1247705     -0.003353            2  0.021456    0.001510
+2015-10-28 ASIANPAINT.NS    0.001510    2.280594e-06         0.021203        0.017384 1108455     -0.007523            3  0.023469    0.001206
+2015-10-29 ASIANPAINT.NS    0.001206    1.455621e-06         0.020207        0.017363 1500496     -0.007302            4  0.021203    0.001566
+2015-10-30 ASIANPAINT.NS    0.001566    2.453372e-06         0.020106        0.016373  810491     -0.005681            5  0.020207    0.000662
+2015-11-02 ASIANPAINT.NS   -0.000662    4.387872e-07         0.004795        0.013854  716702     -0.001861            1  0.020106    0.019340
+2015-11-03 ASIANPAINT.NS   -0.019340    3.740393e-04         0.009100        0.025362 1599110      0.001229            2  0.004795    0.014848
+================================================================================
+
+
+================================================================================
+=== FEATURE STATISTICS (Sanity Check) ===
+================================================================================
+
+Feature: log_return
+  Train: mean=0.000580, std=0.015996, min=-0.054104, max=0.057309, missing=0.1%
+  Val  : mean=0.000661, std=0.010864, min=-0.051877, max=0.052054, missing=0.0%
+  Test : mean=0.000324, std=0.013577, min=-0.054104, max=0.057309, missing=0.0%
+
+Feature: squared_return
+  Train: mean=0.000256, std=0.000453, min=0.000000, max=0.003284, missing=0.1%
+  Val  : mean=0.000118, std=0.000233, min=0.000000, max=0.002710, missing=0.0%
+  Test : mean=0.000184, std=0.000350, min=0.000000, max=0.003284, missing=0.0%
+
+Feature: abs_return
+  Train: mean=0.012390, std=0.013233, min=0.000000, max=0.327266, missing=0.1%
+  Val  : mean=0.008170, std=0.007607, min=0.000000, max=0.098966, missing=0.0%
+  Test : mean=0.010231, std=0.010640, min=0.000000, max=0.155532, missing=0.0%
+
+Feature: high_low_range
+  Train: mean=0.023419, std=0.014872, min=0.002351, max=0.291592, missing=0.0%
+  Val  : mean=0.015786, std=0.007703, min=0.003084, max=0.124490, missing=0.0%
+  Test : mean=0.019519, std=0.010771, min=0.002732, max=0.212913, missing=0.0%
+
+Feature: close_range
+  Train: mean=0.000746, std=0.018140, min=-0.279108, max=0.276872, missing=0.1%
+  Val  : mean=0.000703, std=0.011145, min=-0.094227, max=0.067155, missing=0.0%
+  Test : mean=0.000310, std=0.014700, min=-0.144040, max=0.090685, missing=0.0%
+
+Feature: overnight_gap
+  Train: mean=0.001236, std=0.009076, min=-0.099968, max=0.099981, missing=0.1%
+  Val  : mean=0.001132, std=0.005667, min=-0.099986, max=0.049963, missing=0.0%
+  Test : mean=0.000701, std=0.007143, min=-0.096484, max=0.099903, missing=0.0%
+
+Feature: realized_vol_5d
+  Train: mean=0.014276, std=0.007377, min=0.000304, max=0.057487, missing=0.1%
+  Val  : mean=0.009788, std=0.004543, min=0.001190, max=0.035053, missing=0.0%
+  Test : mean=0.012192, std=0.005964, min=0.001101, max=0.043524, missing=0.0%
+
+Feature: realized_vol_22d
+  Train: mean=0.015149, std=0.005304, min=0.003375, max=0.044046, missing=0.6%
+  Val  : mean=0.010530, std=0.002627, min=0.004049, max=0.021695, missing=0.0%
+  Test : mean=0.013216, std=0.003363, min=0.003390, max=0.022958, missing=0.0%
+
+Feature: realized_vol_60d
+  Train: mean=0.015423, std=0.004555, min=0.004816, max=0.039172, missing=1.7%
+  Val  : mean=0.010685, std=0.001977, min=0.004861, max=0.018702, missing=0.0%
+  Test : mean=0.013208, std=0.002459, min=0.006345, max=0.019247, missing=0.0%
+
+Feature: rv_daily
+  Train: mean=0.000256, std=0.000453, min=0.000000, max=0.003284, missing=0.1%
+  Val  : mean=0.000118, std=0.000233, min=0.000000, max=0.002710, missing=0.0%
+  Test : mean=0.000184, std=0.000350, min=0.000000, max=0.003284, missing=0.0%
+
+Feature: rv_weekly
+  Train: mean=0.000256, std=0.000263, min=0.000001, max=0.002739, missing=0.2%
+  Val  : mean=0.000119, std=0.000115, min=0.000003, max=0.001555, missing=0.0%
+  Test : mean=0.000184, std=0.000178, min=0.000002, max=0.001579, missing=0.0%
+
+Feature: rv_monthly
+  Train: mean=0.000257, std=0.000195, min=0.000011, max=0.001884, missing=0.6%
+  Val  : mean=0.000118, std=0.000059, min=0.000016, max=0.000478, missing=0.0%
+  Test : mean=0.000185, std=0.000089, min=0.000015, max=0.000521, missing=0.0%
+
+Feature: ewm_vol
+  Train: mean=0.015188, std=0.005184, min=0.004070, max=0.043653, missing=0.6%
+  Val  : mean=0.010548, std=0.002580, min=0.004107, max=0.024938, missing=0.0%
+  Test : mean=0.013205, std=0.003252, min=0.005442, max=0.027460, missing=0.0%
+
+Feature: parkinson_vol
+  Train: mean=0.014071, std=0.009011, min=0.001412, max=0.179080, missing=0.0%
+  Val  : mean=0.009482, std=0.004630, min=0.001851, max=0.074180, missing=0.0%
+  Test : mean=0.011721, std=0.006428, min=0.001641, max=0.122120, missing=0.0%
+
+Feature: volume_change
+  Train: mean=0.411937, std=33.829097, min=-0.999786, max=5421.000000, missing=0.1%
+  Val  : mean=0.119297, std=0.627529, min=-0.932646, max=10.924851, missing=0.0%
+  Test : mean=0.201822, std=1.131501, min=-0.972136, max=20.807927, missing=0.0%
+
+Feature: relative_volume
+  Train: mean=1.010245, std=0.595113, min=0.000169, max=15.269140, missing=0.5%
+  Val  : mean=1.024003, std=0.514286, min=0.194590, max=10.582294, missing=0.0%
+  Test : mean=0.998743, std=0.588532, min=0.039855, max=8.861869, missing=0.0%
+
+Feature: nifty_return
+  Train: mean=0.000527, std=0.009281, min=-0.026906, max=0.025108, missing=0.1%
+  Val  : mean=0.000745, std=0.006169, min=-0.016205, max=0.020457, missing=0.0%
+  Test : mean=0.000423, std=0.007939, min=-0.026906, max=0.025108, missing=0.0%
+
+Feature: nifty_vol
+  Train: mean=0.008715, std=0.003177, min=0.003375, max=0.024003, missing=0.6%
+  Val  : mean=0.006049, std=0.001137, min=0.004049, max=0.008371, missing=0.0%
+  Test : mean=0.007766, std=0.001828, min=0.003390, max=0.012224, missing=0.0%
+
+Feature: day_of_week
+  Train: mean=2.998871, std=1.409041, min=1.000000, max=5.000000, missing=0.0%
+  Val  : mean=3.028571, std=1.409768, min=1.000000, max=5.000000, missing=0.0%
+  Test : mean=2.979675, std=1.412809, min=1.000000, max=5.000000, missing=0.0%
+
+Feature: month
+  Train: mean=6.663093, std=3.490444, min=1.000000, max=12.000000, missing=0.0%
+  Val  : mean=6.493878, std=3.436882, min=1.000000, max=12.000000, missing=0.0%
+  Test : mean=6.536585, std=3.452297, min=1.000000, max=12.000000, missing=0.0%
+
+Feature: week_of_month
+  Train: mean=2.712754, std=1.270629, min=1.000000, max=5.000000, missing=0.0%
+  Val  : mean=2.689796, std=1.249526, min=1.000000, max=5.000000, missing=0.0%
+  Test : mean=2.691057, std=1.285668, min=1.000000, max=5.000000, missing=0.0%
+
+Feature: is_monday
+  Train: mean=0.198646, std=0.398988, min=0.000000, max=1.000000, missing=0.0%
+  Val  : mean=0.195918, std=0.396957, min=0.000000, max=1.000000, missing=0.0%
+  Test : mean=0.199187, std=0.399440, min=0.000000, max=1.000000, missing=0.0%
+
+Feature: is_friday
+  Train: mean=0.196953, std=0.397703, min=0.000000, max=1.000000, missing=0.0%
+  Val  : mean=0.204082, std=0.403080, min=0.000000, max=1.000000, missing=0.0%
+  Test : mean=0.195122, std=0.396345, min=0.000000, max=1.000000, missing=0.0%
+
+Feature: vol_lag1
+  Train: mean=0.014279, std=0.007378, min=0.000304, max=0.057487, missing=0.2%
+  Val  : mean=0.009790, std=0.004545, min=0.001190, max=0.035053, missing=0.0%
+  Test : mean=0.012198, std=0.005962, min=0.001101, max=0.043524, missing=0.0%
+
+Feature: vol_lag5
+  Train: mean=0.014282, std=0.007381, min=0.000304, max=0.057487, missing=0.4%
+  Val  : mean=0.009821, std=0.004571, min=0.001190, max=0.035053, missing=0.0%
+  Test : mean=0.012217, std=0.005969, min=0.001101, max=0.043524, missing=0.0%
+
+Feature: vol_lag22
+  Train: mean=0.014327, std=0.007394, min=0.000304, max=0.057487, missing=1.4%
+  Val  : mean=0.009750, std=0.004452, min=0.001190, max=0.035053, missing=0.0%
+  Test : mean=0.012224, std=0.006013, min=0.001101, max=0.043524, missing=0.0%
+
+Feature: squared_return_lag1
+  Train: mean=0.000256, std=0.000454, min=0.000000, max=0.003284, missing=0.1%
+  Val  : mean=0.000119, std=0.000233, min=0.000000, max=0.002710, missing=0.0%
+  Test : mean=0.000184, std=0.000350, min=0.000000, max=0.003284, missing=0.0%
+
+Feature: squared_return_lag5
+  Train: mean=0.000257, std=0.000454, min=0.000000, max=0.003284, missing=0.3%
+  Val  : mean=0.000119, std=0.000232, min=0.000000, max=0.002710, missing=0.0%
+  Test : mean=0.000185, std=0.000351, min=0.000000, max=0.003284, missing=0.0%
+
+================================================================================
+
+
+================================================================================
+=== TARGET VARIABLE ANALYSIS ===
+================================================================================
+
+Target: next_day_realized_volatility
+Definition: Absolute value of next 1-day log return
+
+Train Distribution:
+  Count:           28,352
+  Mean:            0.012386
+  Median:          0.008761
+  Std:             0.013231
+  Min:             0.000000
+  Max:             0.327266
+  25th percentile: 0.003943
+  75th percentile: 0.016548
+
+Val Distribution:
+  Count:           3,920
+  Mean:            0.008164
+  Median:          0.006195
+  Std:             0.007609
+  Min:             0.000000
+  Max:             0.098966
+  25th percentile: 0.002747
+  75th percentile: 0.011426
+
+Test Distribution:
+  Count:           3,936
+  Mean:            0.010240
+  Median:          0.007477
+  Std:             0.010642
+  Min:             0.000000
+  Max:             0.155532
+  25th percentile: 0.003255
+  75th percentile: 0.013713
+
+Observations:
+  - Target is right-skewed (mean > median)
+  - Extreme values detected (max = 0.327266)
+  - ⚠  Train/val means differ by 34.1% (regime change noted)
+
+================================================================================
+
+
+================================================================================
+=== SANITY CHECKS (MUST PASS) ===
+================================================================================
+
+✓ Check 1: No Look-Ahead Bias
+  Sample row index: 1000
+  Feature date: 2019-11-25
+  Target date: 2019-11-26
+  ✓ Target is AFTER features (no look-ahead)
+
+✓ Check 2: No Temporal Overlap
+  Train end: 2022-12-30
+  Val start: 2023-01-02
+  ✓ No overlap
+  Val end: 2023-12-29
+  Test start: 2024-01-01
+  ✓ No overlap
+
+✓ Check 3: Missing Data
+  Train missing: 0.2%
+  Val missing: 0.0%
+  Test missing: 0.0%
+  ✓ Acceptable
+
+✓ Check 4: No Weekends
+  Train: 0 weekend rows
+  Val: 0 weekend rows
+  Test: 0 weekend rows
+  ✓ All trading days only
+
+✓ Check 5: Volume No Infinity
+  Train volume_change: 0 infinite values
+  Val volume_change: 0 infinite values
+  Test volume_change: 0 infinite values
+  ✓ No infinities
+
+================================================================================
+✓ ALL SANITY CHECKS PASSED
+================================================================================
+
+
+💾 Saving feature data...
+✓ Saved to: /home/rushi/Documents/ML/street/phase1_outputs
+  - train_features_v2.parquet (28,352 rows)
+  - val_features_v2.parquet (3,920 rows)
+  - test_features_v2.parquet (3,936 rows)
+  - holdout_features_v2.parquet (3,168 rows)
+  - feature_metadata_v2.json
+
+================================================================================
+NEXT STEP: Model training (GARCH, HAR-V, LightGBM)
+================================================================================

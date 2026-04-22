@@ -1,0 +1,236 @@
+Bajaj Finance - FY22
+Management Discussion & Analysis
+================================================================================
+
+
+--- PAGE 29 ---
+BAJAJ FINSERV LIMITED 15th Annual Report 2021-22
+MANAGEMENT DISCUSSION AND ANALYSIS
+Bajaj Finserv Ltd. (‘Bajaj Finserv’, ‘BFS’ or ‘the Company’) is an unregistered core investment company (CIC)
+under RBI regulations 2020 and the holding company for the various financial services businesses under the
+Bajaj group. Its vision is to provide financial solutions for retail and SME customers through their life cycle.
+These involve: (i) asset acquisition and lifestyle enhancement through financing, (ii) asset protection through
+general insurance,(iii) family protection through life and health insurance, (iv) providing healthcare needs
+for the family, (v) offering savings products, (vi) wealth management, and (vii) retirement planning and
+annuities. Through these businesses that offer various attractive solutions, BFS serves crores of customers.
+As an unregistered CIC, the Company is required to invest at least 90% of its net assets in group companies,
+of which at least 60% should be in the form of equity investments. Investments outside the group can only be
+made in specified short-term securities like money market instruments.
+BFS participates in various businesses through controlling stakes. These are:
+• T he financing business through its 52.49% holding in Bajaj Finance Ltd. (BFL), a large, well
+recognised and highly profitable listed enterprise.
+o I n turn, BFL has a 100% unlisted subsidiary called Bajaj Housing Finance Ltd. (BHFL), which
+is a profitable and fast growing enterprise engaged in various aspects of housing finance
+and development.
+o B FL also has another 100% unlisted subsidiary called Bajaj Financial Securities Ltd. (BFinsec),
+which is registered with the Securities and Exchange Board of India (SEBI) as a stockbroker and
+depository participant. BFinsec is a stockbroker that provides its clients a full suite of investment
+products and services in an all-in-one digital platform.
+• L ife, general and health insurance businesses through its 74% holding in two unlisted
+subsidiaries, namely:
+o Bajaj Allianz Life Insurance Company Ltd. (BALIC); and
+o Bajaj Allianz General Insurance Company Ltd. (BAGIC).
+• T he mutual fund and asset management businesses through Bajaj Finserv Asset Management Ltd.,
+a 100% subsidiary of BFS. Having obtained an in-principle approval to set up the asset management
+company, it is in the process of completing the requirements for the final licence.
+• Bajaj Finserv Direct Ltd. (Bajaj Markets): Another subsidiary of BFS, this is a digital marketplace
+for financial services products from loans to cards to insurance, mutual funds, investments, lifestyle
+products, payments and e-commerce. The idea is to attract new-to-Finserv customers by creating
+awareness and discovery of the Finserv brand in a seamless digital medium.
+• Bajaj Finserv Health Ltd.: Also a 100% subsidiary of BFS, this is a health tech venture which aims
+to transform healthcare in India by integrating a fragmented healthcare delivery ecosystem with
+technology and financial services on a digital platform to bring quality healthcare closer to consumers'
+reach through products, networks and technology. As an example, it introduced ‘Aarogya Care’, an
+industry-first product, offering a wide range of personalised, preventive and prepaid healthcare
+packages such as OPD care, telemedicine, and other services.
+• Bajaj Finserv Ventures Ltd.: A 100% subsidiary of BFS, this is an investment platform for
+alternate assets.
+• B ajaj Finserv also has investments in renewable energy in the form of 138 windmills situated in
+Maharashtra with an aggregate installed capacity of 65.2 MW.
+12
+
+--- PAGE 30 ---
+BAJAJ FINSERV LIMITED 15th Annual Report 2021-22 Management Discussion and Analysis Corporate Overview Statutory Reports Financial Statements
+As required by regulation, the standalone and consolidated financial results of BFS are compliant with Indian
+Accounting Standards (Ind AS). The insurance companies are not covered under Ind AS. They prepare
+Ind AS financials only for the purpose of consolidation. Accordingly, the financials in the sections on BAGIC
+and BALIC in this chapter are as per Indian Generally Accepted Accounting Principles (Indian GAAP) and the
+regulations laid down by the Insurance Regulatory and Development Authority of India (IRDAI).
+The Covid-19 pandemic
+Financial year 2021-22 (FY2022) was once again dominated by Covid as new waves of infection swept
+across countries. In India, the second wave (‘Delta’) proved far more deadly than the first. After a shaky start
+in some places, the roll-out of vaccines in India began in dead earnest. The eventual success of nation-wide
+vaccination across this far flung sub-continent played a large role in curbing hospitalisation.
+The advent of the highly transmissible variant ‘Omicron’ arrived in early January 2022. In this third wave,
+India’s daily number of reported cases peaked to nearly 350,000 in January 2022 and the active case load
+was over 22 million. Fortunately, while highly transmissible, Omicron was nowhere as clinically deadly as
+Delta. So, while many got infected, almost all got well again within a week or so, without hospitalisation
+and morbidity. India did not see a re-run of lockdowns and a massive drop in GDP as witnessed in FY2021.
+Thanks to a huge vaccination drive, the earlier strong link between Covid waves and fall in GDP growth was
+considerably reduced.
+It is too early to opine on the matter, but it would seem that India has got used to Covid. So long as the new
+variants are like Omicron, we should have less to worry about mass hospitalisations, huge excess morbidity,
+multiple lockdowns and lower growth.
+There can be no doubt that Covid has inflicted enormous pain and suffering to individuals and corporates
+alike across the globe. Equally, it gave the world an opportunity to reinvent itself to adapt to new ways of life
+and business. This pandemic was a real test of resilience and agility of businesses across all sectors, be it
+manufacturing, service, real estate, entertainment sector and others. Corporates that successfully adapted
+and survived the challenges thrown by Covid have generally become resilient and agile organisations who are
+now future ready to weather such a massive disruption.
+Macroeconomic Overview
+The Indian economy had been staging a recovery since the second half of FY2021. Thus, FY2022 began with
+an expectation that we would soon see GDP surpass the pre-pandemic level of the 2019-20 (FY2020).
+That has just about been the case, as Chart A shows. Nevertheless, the fact is that we as a nation have
+effectively lost two years of GDP growth.
+13
+
+--- PAGE 31 ---
+BAJAJ FINSERV LIMITED 15th Annual Report 2021-22
+4,500,000
+4,000,000
+3,500,000
+3,000,000
+2,500,000
+2,000,000
+1,500,000
+1,000,000
+500,000
+-
+14
+Apr-Jun,
+2018
+Jul-Sep,
+2018
+Oct-Dec,
+2018
+Jan-Mar,
+2019
+Apr-Jun,
+2019
+Jul-Sep,
+2019
+Oct-Dec,
+2019
+Jan-Mar,
+2020
+Apr-Jun,
+2020
+Jul-Sep,
+2020
+Oct-Dec,
+2020
+Jan-Mar,
+2021
+Apr-Jun,
+2021
+Jul-Sep,
+2021
+Oct-Dec,
+2021
+Jan-Mar,
+2022
+Chart A: Real GDP ( ₹ In Crore)
+FY21:Average
+FY20:Average FY22:Average
+₹3,390,428 / qtr
+₹3,628,989 / qtr ₹3,737,881 / qtr
+Chart B depicts India’s real GDP growth over the same period.
+25%
+20.3%
+20%
+15%
+8.2% 7.9% 8.4%
+10%
+5.3% 5.4% 6.6% 4.9% 4.2% 3.1% 2.7% 2.5% 5.4% 4.8%
+5%
+0.7%
+0%
+-5%
+-6.5%
+-10%
+-15%
+-20%
+-25%
+-23.8%
+Jan-Mar,
+2018
+Apr-Jun,
+2018
+Jul-Sep,
+2018
+Oct-Dec,
+2018
+Jan-Mar,
+2019
+Apr-Jun,
+2019
+Jul-Sep,
+2019
+Oct-Dec,
+2019
+Jan-Mar,
+2020
+Apr-Jun,
+2020
+Jul-Sep,
+2020
+Oct-Dec,
+2020
+Jan-Mar,
+2021
+Apr-Jun,
+2021
+Jul-Sep,
+2021
+Oct-Dec,
+2021
+Jan-Mar,
+2022
+Chart B: Real GDP, rate of growth
+The second advance estimates of national income for FY2022 released by the Central Statistics office (CSO)
+on 28 February 2022 pegs GDP growth in FY2022 to be 8.9%. Table 1 gives the data on real GDP and real
+Gross Value Added (GVA) growth for the last four financial years.
+
+--- PAGE 32 ---
+BAJAJ FINSERV LIMITED 15th Annual Report 2021-22 Management Discussion and Analysis Corporate Overview Statutory Reports Financial Statements
+Table 1: Growth in real GDP and GVA, India
+FY2019 (2nd RE) FY2020 (1st RE) FY2021 (2nd RE) FY2022 (2nd AE)
+Real GDP growth 6.5% 4.0% (6.6%) 8.9%
+Real GVA growth 5.9% 4.1% (6.2%) 8.6%
+Source: Government of India, CSO. AE denotes Advance Estimate and RE denotes Revised Estimate.
+The Government of India announced a growth oriented and expansionary budget for the financial year
+2022-23 (FY2023) with a big bet on investment push to lift economic growth. The compound annual
+growth rate for capital expenditure of FY2023 over FY2020 is projected at 28% while revenue expenditure is
+contained at 12%. The budget’s expectation was that such capex-led growth would take India on a growth
+path even at the cost of higher fiscal deficit.
+Unfortunately, the conflict in Ukraine and the sanctions unleashed by the western countries on Russia
+have led to chaos in global commodity markets. While the crude prices have settled at below US$ 100 after
+reaching a high of US$ 139, India will have to deal with a larger oil import bill. This has already impacted the
+exchange rate, with the Indian ₹ crossing ₹ 77 to the US dollar on 7 March 2022 before settling at below ₹ 76
+at the end of March 2022. How these increased commodity prices will unfold is yet to be seen. What is sure,
+however, is that there will be a considerable impact on inflation which was already becoming a cause of
+concern.
+Inflation has emerged as a global challenge both in advanced economies and emerging economies. Surge in
+energy prices, non-food commodities, input price disruptions of global supply chains and rising freight cost
+have stoked global inflation. In India, retail inflation measured by the Consumer Price Index (CPI) edged up
+to 6.01% y-o-y in January 2022 from 5.66% in December 2021 due to large adverse base effects. Chart C
+depicts the India’s Inflation rates based on the CPI and the wholesale price index (WPI).
+Chart C: India's inflation, CPI and WPI
+On balance, we believe that India can now counter the threats it may face on account of further mutations of
+the Covid virus. The inflation challenge needs to be tackled, but without resorting to sharp interest rate hikes,
+which will choke off the recovery and effectively throw the baby out with the bath water. The other serious
+risk relates to major disruptions in the global supply chains. These are mostly emanating from China; and,
+more recently, with the Ukraine conflict, from Russia. It is difficult to predict how these will play out; but it is
+likely that global supply chain disruptions will have a longer life than the other challenges.
+15
+02-raM 02-rpA 02-yaM 02-nuJ 02-luJ 02-guA 02-peS 02-tcO 02-voN 02-ceD 12-naJ 12-beF 12-raM 12-rpA 12-yaM 12-nuJ 12-luJ 12-guA 12-peS 12-tcO 12-voN 12-ceD 22-naJ 22-beF 22-raM
+14.87
+13.83 13.56
+12.96
+12.07
+13.11 11.16 11.64
+10.74 10.66
+7.89 5.52 6.3 6.26 5.59 5.3 4.91 5.66 6.01
+4.354.48
+4.23
+CPI WPI

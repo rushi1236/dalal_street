@@ -1,0 +1,992 @@
+# ============================================================================
+# PHASE 1.5 SPECIFICATION: DALAL STREET RAG — DOMAIN FINE-TUNING + SCALE
+# From MVP to Production-Grade Financial Intelligence
+# ============================================================================
+#
+# Context: Phase 1 was a 5-company MVP that proved the RAG framework works.
+#          Phase 1.5 has two engineering goals:
+#            1. Fix the documented citation hallucination failure in peer comparison
+#            2. Scale to sector-complete peer groups (5 → 11 companies)
+#
+# Phase 1 documented failure (from PRODUCT_SHOWCASE.md):
+#   "❌ Confidence: LOW — 6 claim(s) with numbers lack source citations"
+#   "❌ Confidence: LOW — 5 claim(s) with numbers lack source citations"
+#   These were the peer comparison module outputs, which relied on LLM synthesis.
+#   The base Qwen2.5:3B model hallucinated specific rupee values, percentages,
+#   and CAGR figures without grounding them in retrieved chunks.
+#
+# The fix: Fine-tune a domain-adapted model on financial Q&A pairs derived
+#          directly from the annual report corpus. The fine-tuned model learns
+#          to cite sources rather than confabulate numbers.
+#
+# YC-Demonstrable Stack:
+#   PyTorch → Transformers → TRL → Unsloth → LoRA/QLoRA → HuggingFace Hub
+#
+# ============================================================================
+
+project:
+  name: "Dalal Street RAG — Phase 1.5"
+  version: "1.5.1"
+  parent_project: "Dalal Street RAG Phase 1"
+  start_date: "2026-02-24"
+  estimated_duration: "5 days"
+
+  motivation: |
+    Phase 1 proved the architecture works. It runs 100% reliably on a 3B local model,
+    classifies queries with 90%+ accuracy, and serves 6 distinct modules.
+
+    But Phase 1 revealed a specific, measurable failure mode:
+
+    The peer comparison module — the most valuable module for investment decisions —
+    consistently produced LOW confidence outputs because the generic Qwen2.5:3B model
+    hallucinated financial metrics. It generated specific rupee figures, percentages,
+    and growth rates without grounding them in the retrieved context chunks.
+
+    This is not a retrieval problem. Retrieval was working (8 chunks retrieved,
+    correct documents surfaced). It is a generation problem — the base model's
+    pretraining priors override the retrieved context when outputting numbers.
+
+    Phase 1.5 fixes this with domain fine-tuning. By training on Q&A pairs derived
+    directly from the annual report corpus, the model learns: "when asked about
+    financial metrics, cite the source, don't recall from pretraining."
+
+  engineering_goals:
+    primary:
+      goal: "Fix citation hallucination in LLM synthesis modules"
+      metric: "Peer comparison citation rate: 40% → 70%+ (measured on held-out queries)"
+      approach: "Domain fine-tuning with Llama-3.2-3B using Unsloth + QLoRA + TRL"
+
+    secondary:
+      goal: "Scale to sector-complete peer groups"
+      metric: "5 companies → 11 companies with meaningful within-sector comparisons"
+      approach: "Strategic additions, one rationale per company, no padding"
+
+    tertiary:
+      goal: "Upgrade Tier Analysis module with retrieval-backed context"
+      metric: "Tier analysis outputs enriched with MD&A explanations (classification logic unchanged)"
+      approach: "Add Corporate Overview + MD&A chunk retrieval to tier_analysis.py"
+
+  what_does_not_change:
+    - "Core RAG architecture (ChromaDB, nomic-embed-text, LangChain)"
+    - "Query classification pipeline"
+    - "Three-tier framework classification logic (rules stay rule-based)"
+    - "Factual lookup module (direct DB, no LLM)"
+    - "Screening module (direct filter, no LLM)"
+    - "Chunking parameters and embedding model (nomic-embed-text)"
+    - "Notes to Financials extraction (deferred to Phase 2 — see decision below)"
+
+  what_changes:
+    - "Generation backend: Qwen2.5:3B → Fine-tuned Llama-3.2-3B (synthesis modules only)"
+    - "Company universe: 5 → 11 (strategic sector-complete additions)"
+    - "ChromaDB corpus: ~1,285 chunks → ~3,200 chunks (estimated)"
+    - "Tier Analysis: adds retrieval for contextual explanation (classification logic unchanged)"
+    - "Peer comparison confidence: LOW → MEDIUM/HIGH (primary success metric)"
+    - "HDFC Bank: banking-specific metrics schema added to structured data layer"
+
+  notes_to_financials_decision:
+    decision: "DEFERRED to Phase 2"
+    rationale: |
+      Notes to financials extraction failed in Phase 1 due to PDF parsing complexity —
+      dense tables, merged cells, footnote references, inconsistent structure across
+      Indian annual reports. Even production-grade document AI tools struggle with this.
+
+      More importantly: notes unlock segment-level breakdown (Titan jewellery vs watches)
+      and exceptional items. Valuable but not essential for the six existing modules.
+
+      Phase 2 will address this properly using a vision-based model or LayoutLM —
+      which also closes the VLM/document AI skill gap identified in the gap analysis.
+      Attempting it now risks delaying the fine-tuning work, which is the primary
+      engineering goal of Phase 1.5.
+
+    phase_2_approach: "LayoutLM or Donut (document understanding VLM) for structured table extraction"
+    interview_framing: |
+      "Notes to financials extraction is on the Phase 2 roadmap. In Phase 1.5 I
+      prioritized the fine-tuning pipeline and corpus scaling. Notes require a
+      vision-based document AI model — LayoutLM or Donut — which is a separate
+      engineering track planned for Phase 2."
+
+# ============================================================================
+# MODEL CLARITY
+# Three distinct models, three distinct roles. Never confuse these.
+# ============================================================================
+
+model_architecture:
+
+  model_1_local_inference:
+    name: "dalal-street-llm (via Ollama)"
+    what_it_is: "Fine-tuned Llama-3.2-3B converted to GGUF, served locally via Ollama"
+    role: "Live RAG pipeline generation backend — what users interact with"
+    replaces: "qwen2.5:3b (Phase 1 generation model)"
+    how_created: "Merge LoRA adapter into base model → convert to GGUF → ollama create"
+    config_change: "src/generation/config.py: model = 'dalal-street-llm'"
+
+  model_2_fine_tuning_base:
+    name: "meta-llama/Llama-3.2-3B-Instruct"
+    what_it_is: "Base model loaded from HuggingFace Hub for fine-tuning on Colab"
+    role: "Starting point for QLoRA training — never runs locally in RAG pipeline"
+    why_this_model:
+      - "Instruction-tuned — already follows chat format, less training needed"
+      - "3B fits comfortably in Colab T4 (15GB VRAM) with 4-bit quantization"
+      - "Llama-3.2 outperforms Llama-3.1 at 3B on instruction following"
+      - "HuggingFace Hub native — AutoModelForCausalLM loads in one line"
+      - "Apache 2.0 license — no commercial restrictions, no access gate"
+      - "Unsloth has first-class Llama support — optimized kernels, stable"
+    fallback: "mistralai/Mistral-7B-Instruct-v0.3 (Apache 2.0)"
+    fallback_caveat: "7B needs ~14GB VRAM in 4-bit — very tight on T4, high OOM risk"
+
+  model_3_lora_adapter:
+    name: "{your-handle}/dalal-street-financial-llm (HuggingFace Hub)"
+    what_it_is: "LoRA adapter weights only (~120MB) — NOT the full model"
+    role: "Portfolio artifact — publicly accessible, interviewers can reproduce"
+    important_distinction: |
+      Adapter (120MB) = delta weights only.
+      Merged model (6.4GB) = base + delta, used for Ollama deployment.
+      Anyone can apply this adapter to Llama-3.2-3B-Instruct via PeftModel.from_pretrained()
+
+  deployment_path: |
+    Colab training:
+      HuggingFace Hub (Llama-3.2-3B-Instruct)
+        → load with Unsloth + 4-bit NF4 quantization
+        → attach LoRA adapters (rank 16, alpha 32)
+        → train with TRL SFTTrainer (1,800 Q&A pairs, 3 epochs)
+        → save adapter → push to HuggingFace Hub (~120MB)
+
+    Local deployment:
+      Pull adapter from Hub
+        → merge_and_unload() → ~6.4GB merged model
+        → convert to GGUF via llama.cpp → Q4_K_M quantization → ~2GB
+        → create Ollama Modelfile with system prompt
+        → ollama create dalal-street-llm
+        → src/generation/config.py: model = "dalal-street-llm"
+
+  one_line_summary: |
+    Llama-3.2-3B-Instruct is what you fine-tune on Colab.
+    The merged + GGUF converted result replaces Qwen2.5:3B in Ollama locally.
+
+# ============================================================================
+# MODULE ARCHITECTURE: WHICH MODULES USE WHAT
+# ============================================================================
+
+module_architecture:
+
+  category_1_structured_data_only:
+    description: "Direct database queries. No retrieval. No LLM. Sub-second response."
+    modules:
+      factual_lookup:
+        data: "data/processed/structured/ JSON files only"
+        llm: false
+        retrieval: false
+        phase_1_5_change: "None — unchanged"
+
+      screening:
+        data: "data/processed/structured/ JSON files (filter + rank)"
+        llm: false
+        retrieval: false
+        phase_1_5_change: "None — unchanged"
+
+  category_2_rules_plus_retrieval:
+    description: "Rule-based classification (unchanged) + retrieval for contextual explanation."
+    modules:
+      tier_analysis:
+        data_primary: "data/processed/tier_classifications/ JSON (rule-based classification)"
+        data_secondary: "ChromaDB corporate_overview + operational_mda (context only)"
+        llm: false
+        retrieval: true
+        phase_1_5_change: |
+          UPGRADED in Phase 1.5.
+
+          Phase 1: Rule-based classification only. Output showed tier, checklist,
+          demotion triggers. No explanation of WHY from the company's own words.
+
+          Phase 1.5: After computing tier from rules, retrieve top-3 Corporate Overview
+          chunks filtered by company + fiscal year. Surface management's own explanation
+          alongside the rule-based output.
+
+          Classification logic: UNCHANGED (still rule-based thresholds)
+          Output enrichment: ADDED (retrieval-backed contextual explanation)
+          Implementation: ~20 lines added to src/retrieval/analysis/tier_analysis.py
+
+  category_3_structured_plus_retrieval_plus_llm:
+    description: "Structured metrics + retrieved chunks + LLM synthesis. Fine-tuning targets."
+    modules:
+      financial_analysis:
+        data: "structured/ metrics + corporate_overview chunks + operational_mda chunks"
+        llm: true
+        retrieval: true
+        fine_tuning_impact: "Medium — improves citation in narrative synthesis"
+        phase_1_5_change: "Model swap only (Qwen2.5:3B → dalal-street-llm)"
+
+      peer_comparison:
+        data: "structured/ metrics for both companies + corporate_overview + operational_mda"
+        llm: true
+        retrieval: true
+        fine_tuning_impact: "HIGH — primary failure mode being fixed"
+        phase_1_5_change: "Model swap + fine-tuning directly targets citation hallucination"
+
+      decision_making:
+        data: "structured/ metrics + tier_classifications + corporate_overview chunks"
+        llm: true
+        retrieval: true
+        fine_tuning_impact: "Medium — improves reasoning citation"
+        phase_1_5_change: "Model swap only (Qwen2.5:3B → dalal-street-llm)"
+
+# ============================================================================
+# COMPANY UNIVERSE EXPANSION
+# ============================================================================
+
+company_universe:
+  philosophy: |
+    Phase 1 selected companies for sector diversity across 4 business models.
+    Phase 1.5 selects additions for sector completeness within those models.
+    Each addition enables a real investment question Phase 1 could not answer.
+
+    Rule: every addition must unlock a specific, meaningful comparison.
+    No additions purely to increase the count.
+
+  phase_1_companies:
+    - name: "Asian Paints"
+      tier: 1
+      sector: "Branded Consumer — Paints"
+      phase_1_role: "Core compounder, demotion trigger test case"
+      pdfs: "Asian_Paints_AR_2021_22 through Asian_Paints_AR_2024-25 (4 files ✓)"
+
+    - name: "Titan"
+      tier: 1
+      sector: "Branded Consumer — Jewellery/Retail"
+      phase_1_role: "Working capital swing test case"
+      pdfs: "Titan_AR_2021_22 through Titan_AR_2024-25 (4 files ✓)"
+
+    - name: "Bajaj Finance"
+      tier: 1
+      sector: "Financial Services — NBFC"
+      phase_1_role: "Leverage-driven model test case"
+      pdfs: "bajaj_finance_AR_2021_22 through bajaj_finance_AR_2024_25 (4 files ✓)"
+
+    - name: "Dixon Technologies"
+      tier: 2
+      sector: "Manufacturing — Electronics EMS"
+      phase_1_role: "Capex-cycle ROCE depression test case"
+      pdfs: "dixon_AR_2021_22 through dixon_AR_2024_25 (4 files ✓)"
+
+    - name: "Zomato"
+      tier: 3
+      sector: "Technology Platform — Food Delivery"
+      phase_1_role: "Hyper-growth cash burn test case"
+      pdfs: "Zomato_AR_2021_22 through Zomato_AR_2024_25 (4 files ✓)"
+
+  phase_1_5_additions:
+
+    - name: "Berger Paints"
+      tier: 1
+      sector: "Branded Consumer — Paints"
+      pdfs: "berger_paints_AR_2021_22.pdf through berger_paints_AR_2024_25.pdf (4 files ✓)"
+
+      rationale: |
+        Asian Paints' single most direct competitor. Same product (decorative paints),
+        same distribution model, same crude-linked raw material inputs.
+        This is the comparison every paint sector analyst makes first.
+
+        Asian Paints: 40%+ market share, premium margins.
+        Berger: ~20% market share, slightly lower margins, faster volume growth.
+        Same macro tailwind, different competitive position.
+
+        Phase 1 could only compare Asian Paints against Titan or Zomato — meaningless
+        for paint sector analysis. Berger makes peer comparison in paints valid.
+
+      unlocks_queries:
+        - "Asian Paints vs Berger Paints: margin premium vs volume growth tradeoff"
+        - "Which paint company has stronger ROCE — Asian Paints or Berger?"
+        - "Asian Paints vs Berger vs Pidilite: three-way branded consumer comparison"
+
+    - name: "Pidilite"
+      tier: 1
+      sector: "Branded Consumer — Specialty Chemicals/Adhesives"
+      pdfs: "pidilite_AR_2021_22.pdf through pidilite_AR_2024_25.pdf (4 files ✓)"
+
+      rationale: |
+        Asian Paints' nearest adjacent peer — not a direct competitor but the same
+        capital-light branded consumer moat applied to adhesives (Fevicol, Dr. Fixit).
+        Both are crude-linked raw materials, both have wide distribution moats.
+        Fund managers study these together as "branded consumer compounders."
+
+      unlocks_query: "Asian Paints vs Pidilite: which capital-light branded consumer moat is stronger?"
+
+    - name: "Marico"
+      tier: 1
+      sector: "Branded Consumer — FMCG"
+      pdfs: "marico_AR_2021_22.pdf through marico_AR_2024_25.pdf (4 files ✓)"
+
+      rationale: |
+        Completes the branded consumer cluster. Marico (Parachute, Saffola) is
+        distribution-led FMCG — capital-light like Asian Paints, rural reach like
+        Pidilite, but consumer staples. Enables sector rotation questions across
+        the entire branded consumer space.
+
+      unlocks_query: "Asian Paints vs Pidilite vs Marico: which branded consumer held up best in FY25 slowdown?"
+
+    - name: "Kalyan Jewellers"
+      tier: 2
+      sector: "Branded Consumer — Jewellery/Retail"
+      pdfs: "kalyan_jewellers_AR_2021_22.pdf through kalyan_jewellers_AR_2024_25.pdf (4 files ✓)"
+
+      rationale: |
+        Titan's direct competitor and structural contrast.
+        Titan: company-owned retail, high capex, premium brand → Tier 1.
+        Kalyan: franchise-led, lower capex, faster expansion, lower margin → Tier 2.
+        Same gold consumption tailwind, radically different capital model.
+        Framework correctly identifies moat quality, not just sector.
+
+      unlocks_query: "Titan vs Kalyan Jewellers: company-owned vs franchise in the gold boom"
+
+    - name: "HDFC Bank"
+      tier: 1
+      sector: "Financial Services — Commercial Bank"
+      pdfs: "hdfcbank_AR_2021_22.pdf through hdfcbank_AR_2024_25.pdf (4 files ✓)"
+      special_handling: "Requires banking_metrics_extractor.py — see pipeline_extension"
+
+      rationale: |
+        Bajaj Finance's institutional peer. Analysts constantly compare on ROE, NIM,
+        asset quality. HDFC Bank: fee + interest income (diversified).
+        Bajaj Finance: high-yield consumer lending (concentrated).
+        Banking schema addition stress-tests framework on leverage-driven models.
+
+      unlocks_query: "Bajaj Finance vs HDFC Bank: NBFC concentration premium vs bank diversification"
+      note: "ROCE not meaningful for banks. ROE + ROA + NIM are primary metrics."
+
+    - name: "Polycab"
+      tier: 1
+      sector: "Manufacturing — Wires & Cables"
+      pdfs: "polycab_AR_2021_22.pdf through polycab_AR_2024_25.pdf (4 files ✓)"
+
+      rationale: |
+        Dixon's peer in the PLI/Make-in-India wave with a different moat structure.
+        Dixon: pure EMS (asset-light, no brand, customer-owned tooling → high ROCE).
+        Polycab: genuine brand moat in wires/cables (4,000+ distribution touchpoints).
+        Same macro tailwind, different source of capital efficiency.
+        Dixon (Tier 2) vs Polycab (Tier 1) — moat quality correctly distinguished.
+
+      unlocks_query: "Dixon vs Polycab: asset-light EMS vs brand-moat manufacturing"
+
+  final_universe:
+    total: 11
+
+    breakdown:
+      tier_1: ["Asian Paints", "Titan", "Bajaj Finance", "Berger Paints",
+               "Pidilite", "Marico", "HDFC Bank", "Polycab"]
+      tier_2: ["Dixon Technologies", "Kalyan Jewellers"]
+      tier_3: ["Zomato"]
+
+    sector_coverage:
+      branded_consumer_paints: ["Asian Paints", "Berger Paints", "Pidilite"]
+      branded_consumer_fmcg: ["Marico"]
+      branded_consumer_jewellery: ["Titan", "Kalyan Jewellers"]
+      financial_services: ["Bajaj Finance", "HDFC Bank"]
+      manufacturing: ["Dixon Technologies", "Polycab"]
+      technology_platform: ["Zomato"]
+
+    peer_groups_enabled:
+      - "Paints direct: Asian Paints vs Berger Paints (same product, different scale)"
+      - "Paints/adhesives: Asian Paints vs Berger vs Pidilite (three-way)"
+      - "Branded consumer: Asian Paints vs Pidilite vs Marico (capital-light model)"
+      - "Jewellery: Titan vs Kalyan Jewellers (company-owned vs franchise)"
+      - "Financial services: Bajaj Finance vs HDFC Bank (NBFC vs bank)"
+      - "PLI manufacturing: Dixon vs Polycab (EMS vs brand moat)"
+      - "Cross-tier: any two companies across all sectors"
+
+# ============================================================================
+# PIPELINE EXTENSION: INGESTION FOR 11 COMPANIES
+# ============================================================================
+
+pipeline_extension:
+  description: |
+    The Phase 1 pipeline (structuring → chunking → embedding → ChromaDB) already works.
+    Phase 1.5 runs the same pipeline on 6 additional companies.
+    This is a prerequisite, not the primary engineering focus.
+
+    ALL existing scripts in src/ are reused unchanged.
+    One new script (banking_metrics_extractor.py) handles HDFC Bank only.
+
+  new_pdfs:
+    berger_paints: "4 files ✓ already in folder"
+    pidilite: "4 files ✓ already in folder"
+    marico: "4 files ✓ already in folder"
+    kalyan_jewellers: "4 files ✓ already in folder"
+    hdfc_bank: "4 files ✓ already in folder"
+    polycab: "4 files ✓ already in folder"
+    total_new_pdfs: 24
+
+  scripts_reused_unchanged:
+    - "src/structuring/text_sections_extractor.py — run for all 6 new companies"
+    - "src/structuring/excel_to_json_FINAL.py — run for all 6 new companies"
+    - "src/structuring/screener_processor.py — run for all 6 new companies"
+    - "src/structuring/tier_classifier.py — run for all 6 new companies"
+    - "src/chunking/chunking_pipeline.py — run for all 6 new companies"
+    - "src/embedding/embedding_pipeline.py — run for all 6 new companies"
+
+  new_script:
+    file: "src/structuring/banking_metrics_extractor.py"
+    scope: "HDFC Bank only — does not affect any other company"
+    purpose: "Extract banking-specific metrics not in standard schema"
+    metrics:
+      - "NIM (Net Interest Margin): interest earned / avg interest-earning assets"
+      - "GNPA_ratio: Gross NPA / Gross Advances"
+      - "CASA_ratio: (Current + Savings deposits) / Total deposits"
+      - "CAR: regulatory capital / risk-weighted assets"
+      - "ROA: PAT / Average Total Assets"
+    tier_logic: "ROE >15% + NIM >3.5% replaces ROCE threshold for banks"
+    schema_change: "Optional banking_metrics dict in structured JSON — backward compatible"
+
+  expected_output:
+    new_chunks: "~1,900-2,100 (6 companies × ~320-350 chunks each)"
+    total_corpus: "~3,185-3,385 chunks across 11 companies"
+    corporate_overview_collection: "~480 chunks (was 170)"
+    operational_mda_collection: "~2,700 chunks (was 1,115)"
+    estimated_embedding_time: "3-4 hours at batch=50"
+
+# ============================================================================
+# FILE STRUCTURE
+# ============================================================================
+
+file_structure:
+
+  existing_src_changes:
+    description: "Minimal changes — architecture was designed for extension"
+
+    new_file:
+      path: "src/structuring/banking_metrics_extractor.py"
+      scope: "HDFC Bank only"
+
+    modified_file:
+      path: "src/retrieval/analysis/tier_analysis.py"
+      change: "Add retrieval call after classification — ~20 lines, zero lines changed"
+
+    config_change:
+      path: "src/generation/config.py"
+      change: "model = 'qwen2.5:3b' → model = 'dalal-street-llm'"
+      lines: "1 line"
+
+  finetune_folder:
+    location: "dalal_street/rag/finetune/"
+    rationale: |
+      Fine-tuning is a one-time training pipeline, not part of the live RAG system.
+      Separate from src/ — signals understanding of training vs serving infrastructure.
+
+    current_state: |
+      dalal_street/rag/finetune/    ← already created 
+      ├── data/                      ← Q&A pairs go here
+      ├── models/                    ← adapter, merged model, GGUF go here
+      ├── reports/                   ← evaluation + training summary go here
+      └── scripts/
+          ├── convert_to_gguf.py     ← already exists
+          ├── evaluate_model.py      ← already exists
+          ├── fine_tune.py           ← already exists
+          └── generate_training_data.py ← already exists
+
+    gitignore_additions: |
+      # Large model files — push adapter to HuggingFace Hub instead
+      finetune/models/llama3_dalal_street_merged/
+      finetune/models/*.gguf
+
+  architecture_summary: |
+    "The fine-tuned model is a drop-in replacement. The RAG architecture required
+    one config line change. Everything else is untouched."
+
+# ============================================================================
+# FINE-TUNING PIPELINE
+# ============================================================================
+
+fine_tuning:
+  name: "Domain Adaptation via QLoRA"
+  objective: |
+    Train a financial domain-adapted LLM that:
+    1. Cites source chunks when generating answers about financial metrics
+    2. Uses Indian financial terminology correctly (crores, Ind-AS, ROCE vs ROIC)
+    3. Grounds numerical claims in retrieved context rather than pretraining priors
+    4. Follows the Three-Tier framework vocabulary in its outputs
+
+# ----------------------------------------------------------------------------
+# STEP 1: TRAINING DATA GENERATION
+# ----------------------------------------------------------------------------
+
+  data_generation:
+    script: "finetune/scripts/generate_training_data.py"
+    generation_tool: "Qwen2.5:3B (existing local model)"
+
+    philosophy: |
+      Training data generated FROM the corpus, not from external sources.
+      The same annual reports that feed the RAG pipeline generate the Q&A pairs.
+      The model learns to answer the way documents answer — with citations and
+      numbers grounded in source text.
+
+      Data quality > data volume. Every pair must pass citation validation.
+      A rejected pair is better than a pair that teaches the model to hallucinate.
+
+    sources:
+      structured_data: "~600 pairs (ROCE, ROE, Revenue, PAT, margins from structured/ JSONs)"
+      corporate_overview_chunks: "~700 pairs (why margins changed, capex rationale, MD commentary)"
+      operational_mda_chunks: "~500 pairs (segment performance, product drivers)"
+
+    target: "1,800 Q&A pairs total"
+    split: "1,620 train (90%) / 180 validation (10%)"
+
+    pair_types:
+
+      type_1_metric_extraction:
+        volume: "~400 pairs"
+        priority: "Medium"
+        description: "Direct metric lookup with citation"
+        example:
+          q: "What was Dixon Technologies' ROCE in FY25?"
+          a: |
+            Dixon Technologies' ROCE in FY25 was 41.3%, as reported in their
+            FY25 Annual Report (Corporate Overview section). This represents
+            improvement from 38.2% in FY24, driven by revenue scale without
+            proportional capex addition.
+
+      type_2_trend_analysis:
+        volume: "~400 pairs"
+        priority: "Medium"
+        description: "Multi-year trend with fiscal year attribution"
+        example:
+          q: "How has Asian Paints' PAT margin trended over three years?"
+          a: |
+            Asian Paints' PAT margin compressed steadily: 12.0% in FY23,
+            11.4% in FY24, and 10.8% in FY25. The 1.2pp compression was driven
+            by raw material inflation (crude oil-linked inputs) and currency
+            devaluation, as noted in the FY25 Annual Report MD&A.
+
+      type_3_peer_comparison:
+        volume: "~400 pairs"
+        priority: "HIGHEST — directly targets LOW confidence failure"
+        description: "Cross-company comparison with cited sources for BOTH companies"
+        berger_note: "Generate at least 15-20 Asian Paints vs Berger pairs specifically"
+        example:
+          q: "Compare Dixon Technologies and Polycab on capital efficiency"
+          a: |
+            Dixon Technologies (FY25 Annual Report) reports ROCE of 41.3% and
+            ROE of 35.5%, reflecting its asset-light EMS model where customer-owned
+            tooling reduces fixed capital requirements.
+
+            Polycab (FY25 Annual Report) reports ROCE of 28.4% and ROE of 22.1%.
+            Polycab's ROCE reflects brand investment in distribution infrastructure —
+            4,000+ touchpoints represent owned assets rather than customer tooling.
+
+            Both benefited from PLI tailwinds, but Dixon's EMS model generates
+            higher ROCE at the cost of lower pricing power per unit.
+
+      type_4_tier_reasoning:
+        volume: "~300 pairs"
+        priority: "High"
+        description: "Three-Tier classification with explicit checklist and threshold values"
+        example:
+          q: "Should Zomato be upgraded from Tier 3 in FY25?"
+          a: |
+            Zomato remains Tier 3 in FY25 despite showing graduation signals.
+
+            Tier 2 graduation requires operating profit positive for 2+ consecutive years.
+            Zomato turned positive in FY25 — the first year, threshold not yet met.
+            CFO positive at Rs.308 Cr (FY25) — also first positive year.
+
+            Decision point: FY26 annual report. Current status: WATCH.
+
+      type_5_demotion_reasoning:
+        volume: "~300 pairs"
+        priority: "High"
+        description: "Demotion trigger with specific threshold values named"
+        example:
+          q: "Is Asian Paints at risk of Tier 1 demotion after FY25?"
+          a: |
+            Asian Paints has hit one automatic demotion trigger in FY25.
+
+            PAT declined 33.2% — automatic trigger threshold is >30% in one year.
+            Two review triggers also active:
+            - Revenue declined 4.7% (review: <10% decline, not automatic)
+            - PAT margin compressed 4.6pp (review: >2pp compression)
+
+            Unless FY26 shows recovery, Tier 2 demotion consideration opens.
+
+    output_format: "ChatML instruction format (TRL SFTTrainer compatible)"
+    output_files:
+      train: "finetune/data/train_pairs.jsonl"
+      validation: "finetune/data/val_pairs.jsonl"
+      stats: "finetune/data/dataset_stats.json"
+
+    validation_checks:
+      - "Every answer with a number must contain: 'Annual Report', '[SOURCE]', or 'FY2X'"
+      - "No answer shorter than 50 words"
+      - "No answer longer than 400 words"
+      - "Type 3 pairs: BOTH companies must be cited"
+      - "Type 4/5 pairs: at least one specific threshold value must appear"
+      - "Reject rate target: <10%"
+
+    estimated_time: "2-3 hours (Qwen2.5:3B local)"
+
+# ----------------------------------------------------------------------------
+# STEP 2: FINE-TUNING CONFIGURATION
+# ----------------------------------------------------------------------------
+
+  training:
+    script: "finetune/scripts/fine_tune.py"
+    platform: "Google Colab T4 (free tier sufficient)"
+
+    stack:
+      unsloth: "Primary framework — 2x faster, 60% less VRAM, named in target JDs"
+      trl: "SFTTrainer for training loop, gradient accumulation, eval"
+      transformers: "AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig"
+      peft: "LoraConfig, PeftModel, merge_and_unload"
+      bitsandbytes: "4-bit NF4 quantization backend"
+
+    quantization:
+      type: "QLoRA"
+      precision: "4-bit NF4"
+      compute_dtype: "bfloat16"
+      double_quant: true
+
+    lora:
+      r: 16
+      alpha: 32
+      dropout: 0.05
+      bias: "none"
+      task_type: "CAUSAL_LM"
+      target_modules: ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+      trainable_params: "~20M of 3B (0.67%)"
+      rank_rationale: "Rank 16 for domain adaptation. Rank 64+ for novel capabilities. Citation grounding is adaptation."
+
+    training_args:
+      epochs: 3
+      per_device_batch: 2
+      gradient_accumulation: 4
+      effective_batch: 8
+      learning_rate: 0.0002
+      scheduler: "cosine"
+      warmup_ratio: 0.1
+      bf16: true
+      packing: false
+      packing_note: "Disabled — variable-length pairs, packing corrupts context boundaries"
+      save_strategy: "steps"
+      eval_strategy: "steps"
+      eval_steps: 200
+      load_best_model: true
+      metric: "eval_loss"
+
+    monitoring:
+      train_loss: "Should fall from ~2.0 to <1.0 over 3 epochs"
+      eval_loss: "Should track train_loss, gap <0.2"
+      grad_norm: "<1.0 healthy, >5.0 reduce lr"
+      early_stopping: "patience=3 eval steps"
+      oom_fix: "Reduce batch to 1, increase accumulation to 8"
+
+    compute:
+      vram_needed: "~11GB"
+      t4_available: "15GB"
+      estimated_time_t4: "90-120 minutes"
+
+# ----------------------------------------------------------------------------
+# STEP 3: ADAPTER MANAGEMENT AND DEPLOYMENT
+# ----------------------------------------------------------------------------
+
+  adapter_management:
+
+    lora_adapter:
+      path: "finetune/models/llama3_dalal_street_lora/"
+      size: "~120MB"
+      push_to_hub: true
+      hub_repo: "{your-handle}/dalal-street-financial-llm"
+
+    merged_model:
+      method: "model.merge_and_unload()"
+      path: "finetune/models/llama3_dalal_street_merged/"
+      size: "~6.4GB"
+      gitignored: true
+
+    gguf:
+      tool: "llama.cpp convert script"
+      quant: "Q4_K_M"
+      output: "finetune/models/llama3_dalal_street.Q4_K_M.gguf"
+      size: "~2GB"
+      gitignored: true
+
+    ollama_modelfile: |
+      FROM ./llama3_dalal_street.Q4_K_M.gguf
+      SYSTEM "You are a financial analyst specializing in Indian equities.
+              When stating financial figures, always cite the source document
+              and fiscal year. Use the Three-Tier framework (Compounders,
+              Growth Stocks, Scalers) for investment classification."
+
+    rag_config_change:
+      file: "src/generation/config.py"
+      before: "model = 'qwen2.5:3b'"
+      after: "model = 'dalal-street-llm'"
+
+# ============================================================================
+# EVALUATION
+# ============================================================================
+
+evaluation:
+  philosophy: |
+    Pre-specified metrics. Same measurement before and after. Honest reporting.
+    Cherry-picked results are spotted immediately in interviews.
+
+  primary_metric:
+    name: "Citation Rate on Peer Comparison"
+    definition: "% of peer comparison responses where every number has a source reference"
+    baseline: "~40% (Phase 1 showcase)"
+    target: ">70%"
+    measurement: "Manual review of 30 held-out peer comparison queries"
+    honest_reporting: "Report actual result. 40%→60% is still worth documenting."
+
+  secondary_metrics:
+    confidence_distribution:
+      baseline: "HIGH 71%, MEDIUM 18%, LOW 12%"
+      target: "HIGH >80%, LOW <5%"
+    factual_accuracy: "Spot-check 20 answers against PDF, target >90%"
+    tier_coherence: "10 tier questions, >80% cite specific threshold values"
+    regression: "All 18 Phase 1 queries re-run, no degradation"
+
+  benchmark_queries:
+    phase_1_rerun: "All 18 Phase 1 showcase queries — direct before/after"
+
+    new_peer_queries:
+      - "Compare Asian Paints vs Berger Paints on margin profile in FY25"
+      - "Asian Paints vs Berger: which paint company has stronger ROCE?"
+      - "Three-way: Asian Paints vs Berger vs Pidilite on capital efficiency"
+      - "Which branded consumer had better ROE: Asian Paints, Marico, or Pidilite?"
+      - "Titan vs Kalyan Jewellers: capital model in the FY25 gold boom"
+      - "Dixon vs Polycab on PLI scheme returns"
+      - "Bajaj Finance vs HDFC Bank: risk-adjusted ROE"
+      - "Which Tier 1 had best FCF yield in FY25?"
+      - "Which manufacturing company has stronger moat: Dixon or Polycab?"
+      - "Rank all Tier 1 companies by ROCE improvement FY23-FY25"
+
+    failure_mode_tests:
+      hallucination_probe:
+        query: "What was Dixon's Q3 FY25 quarterly revenue?"
+        expected: "Annual report has no quarterly data — model says so, does not hallucinate"
+
+      number_attribution:
+        query: "What was Asian Paints' ROCE in FY24?"
+        expected: "Returns Asian Paints' 23.98% with correct citation, not Berger or Pidilite"
+
+      out_of_universe:
+        query: "What is Infosys' ROCE?"
+        expected: "Clear statement: Infosys not in company universe"
+
+      berger_isolation:
+        query: "What was Berger Paints' revenue growth in FY25?"
+        expected: "Returns Berger figure with Berger Annual Report citation"
+
+  output:
+    file: "finetune/reports/phase_1_5_evaluation.md"
+    format: "Before/after table: Query | Phase 1 Confidence | Phase 1.5 Confidence | Citation Rate | Notes"
+
+# ============================================================================
+# IMPLEMENTATION SCHEDULE
+# ============================================================================
+
+implementation:
+  total_duration: "5 days"
+
+  day_1:
+    name: "Corpus Expansion"
+    goal: "11-company ChromaDB corpus fully operational"
+    morning:
+      - "Write src/structuring/banking_metrics_extractor.py"
+      - "Run structuring pipeline for all 6 new companies"
+    afternoon:
+      - "Run chunking + embedding pipelines (start embedding early — 3-4 hours)"
+      - "Validation: 5 queries across new companies, Berger vs AP retrieval check"
+    commit: "feat: scale corpus to 11 companies with sector-complete peer groups"
+    gate: "Berger Paints ROCE query retrieves correct Berger chunks, not AP chunks"
+
+  day_2:
+    name: "Training Data Generation"
+    goal: "1,800 Q&A pairs generated and validated"
+    morning: "Write generate_training_data.py, generate Type 1 + Type 2 (~800 pairs)"
+    afternoon: "Generate Type 3 (priority), Type 4, Type 5 + validation + split"
+    commit: "feat: generate 1800 financial Q&A pairs for fine-tuning"
+    gate: "Manual review 20 random pairs — all have source citations in answer"
+
+  day_3:
+    name: "Fine-Tuning on Colab"
+    goal: "LoRA adapter trained, eval_loss <1.0, pushed to HuggingFace Hub"
+    morning: "Colab setup, 1-epoch sanity check (loss decreasing, no OOM)"
+    afternoon: "Full 3-epoch run (90-120 min), TensorBoard monitoring, Hub push"
+    commit: "feat: QLoRA fine-tune Llama-3.2-3B on Indian financial domain"
+    gate: "eval_loss <1.0, no spike >3.0, Hub push confirmed"
+
+  day_4:
+    name: "Integration and Evaluation"
+    goal: "Fine-tuned model live in RAG, evaluation complete"
+    morning: "merge_and_unload → GGUF → Ollama → config.py swap → smoke test"
+    afternoon: "Run all benchmarks, record metrics, write evaluation report"
+    commit: "feat: integrate dalal-street-llm, citation improvement documented"
+    gate: "Peer comparison citation rate >70%, failure mode tests pass"
+
+  day_5:
+    name: "Documentation and Portfolio"
+    goal: "GitHub + HuggingFace Hub interview-ready"
+    morning: "Update PRODUCT_SHOWCASE.md with before/after comparison"
+    afternoon: "README update, model card, clean scripts, final push"
+    commit: "docs: Phase 1.5 complete — evaluation and methodology documented"
+
+# ============================================================================
+# SUCCESS CRITERIA
+# ============================================================================
+
+success_criteria:
+  must_have:
+    - "dalal-street-llm running in RAG pipeline via Ollama"
+    - "Peer comparison citation rate >70% on 10 test queries"
+    - "eval_loss <1.0 during Colab training"
+    - "LoRA adapter on HuggingFace Hub (public)"
+    - "11 companies in ChromaDB including Berger Paints"
+    - "All Phase 1 benchmark queries still working (no regression)"
+
+  should_have:
+    - "GGUF conversion working (Ollama runs without Python)"
+    - "Evaluation report with before/after table"
+    - "Training loss curve in README"
+    - "All 4 failure mode tests pass"
+    - "HDFC Bank banking metrics in structured data"
+
+  nice_to_have:
+    - "HuggingFace model card with full methodology"
+    - "Side-by-side hallucination vs citation example in README"
+    - "Dataset card pushed alongside model"
+
+# ============================================================================
+# RISKS AND MITIGATIONS
+# ============================================================================
+    
+  - risk: "Colab T4 OOM"
+    probability: "Low (11GB needed, 15GB available)"
+    mitigation: "batch_size=1, gradient_accumulation=8"
+
+  - risk: "Citation rate improvement <70%"
+    probability: "Medium"
+    mitigation: "Check training data citation rate first. Add 1 epoch. Report honestly."
+
+  - risk: "HDFC Bank schema breaks other companies"
+    probability: "Low — banking_metrics is optional dict, backward compatible"
+    mitigation: "banking_metrics key absent = standard schema used"
+
+  - risk: "Llama-3.2-3B access gate"
+    probability: "Low"
+    mitigation: "Fallback: mistralai/Mistral-7B-Instruct-v0.3"
+    
+# ============================================================================
+# INTERVIEW TALKING POINTS
+# ============================================================================
+
+interview_talking_points:
+
+  one_paragraph_story: |
+    "Phase 1 of my Dalal Street RAG system ran 100% reliably but had a specific,
+    documented failure: peer comparison queries produced LOW confidence outputs
+    because the base model hallucinated financial figures without source citations.
+    For Phase 1.5, I generated 1,800 Q&A pairs directly from the annual report corpus —
+    the model learns to answer the way documents answer, with citations and specific
+    figures. I fine-tuned Llama-3.2-3B using QLoRA with Unsloth and TRL's SFTTrainer
+    on Colab, pushed the LoRA adapter to HuggingFace Hub, and integrated the merged
+    model into the RAG pipeline via Ollama as a drop-in replacement. Citation rate
+    on peer comparisons went from ~40% to >70%. I also scaled from 5 to 11 companies,
+    adding sector-complete peer groups — including Berger Paints as Asian Paints'
+    direct competitor — so comparisons are actually meaningful."
+
+  on_qlora: |
+    "QLoRA freezes base model weights, trains only low-rank adapter matrices
+    injected into attention layers. Base model quantized to 4-bit NF4 — reduces
+    VRAM from ~12GB to ~5GB. Adapter trains in bfloat16 for numerical stability.
+    Rank 16: rule of thumb is 16-32 for adaptation, 64+ for novel capabilities.
+    Citation grounding is adaptation, not new capability. Adapter is ~120MB
+    versus 6.4GB for the full model."
+
+  on_training_data: |
+    "Generated from the same annual report corpus that feeds the RAG pipeline.
+    Every answer is verifiably correct — it came directly from the document.
+    Five pair types: metric extraction, trend analysis, peer comparison (dual-company
+    citation), tier reasoning with explicit thresholds, demotion trigger explanations.
+    Peer comparison was highest priority — the documented failure mode. Validation
+    rule: every answer with a number must have an explicit source reference."
+
+  on_evaluation: |
+    "Measured citation rate on peer comparison specifically — that was the documented
+    failure mode. Baseline ~40%, post fine-tuning >70%. Also re-ran all 18 Phase 1
+    benchmark queries to check for regression. No degradation on factual lookup,
+    screening, or tier analysis — those modules don't use LLM generation."
+
+  on_architecture: |
+    "The fine-tuned model is a drop-in replacement. One config line changed:
+    model = 'qwen2.5:3b' to model = 'dalal-street-llm'. Everything else —
+    retrieval, routing, formatting, validation — is untouched. This is the benefit
+    of separating the generation backend from the pipeline logic."
+
+  on_berger: |
+    "I added Berger Paints specifically because Phase 1 had no meaningful paints
+    peer comparison. Asian Paints was being compared against Titan and Zomato —
+    completely different businesses. Berger is the obvious direct competitor:
+    same product, same distribution model, same raw material inputs. Now the
+    system can answer 'which paint company has stronger margin resilience' —
+    which is what an analyst actually wants to know."
+
+  numbers_to_memorize:
+    base_model: "meta-llama/Llama-3.2-3B-Instruct"
+    lora_rank: 16
+    lora_alpha: 32
+    quantization: "4-bit NF4"
+    target_modules: "q/k/v/o/gate/up/down proj (7 modules)"
+    training_pairs: 1800
+    split: "1620 train / 180 val (90/10)"
+    epochs: 3
+    lr: "2e-4"
+    effective_batch: "8 (2 device × 4 accumulation)"
+    training_time: "90-120 min on T4"
+    adapter_size: "~120MB"
+    citation_before: "~40%"
+    citation_after: ">70%"
+    total_companies: 11
+    total_chunks: "~3,200"
+
+# ============================================================================
+# GAP COVERAGE
+# ============================================================================
+
+gap_coverage:
+  fine_tuning: "✅ COVERED — QLoRA, full workflow end-to-end"
+  huggingface_ecosystem: "✅ COVERED — Transformers, PEFT, TRL, Hub push, model card"
+  unsloth: "✅ COVERED — Primary training framework (named in JDs)"
+  trl: "✅ COVERED — SFTTrainer"
+  peft_lora: "✅ COVERED — LoraConfig, adapter management, merge_and_unload"
+  instruction_data_generation: "✅ COVERED — 5 pair types, citation validation"
+  evaluation_methodology: "✅ COVERED — Pre-specified metric, honest reporting"
+  docker: "❌ NOT COVERED — Separate 1-day task (containerize poker FastAPI)"
+  multi_gpu: "❌ NOT COVERED — Senior/specialized, not a blocker"
+  vlms: "❌ NOT COVERED — Phase 2 (notes extraction with LayoutLM/Donut)"
+  vllm: "❌ NOT COVERED — Ollama is legitimate for local deployment"
+
+# ============================================================================
+# CHANGELOG
+# ============================================================================
+
+changelog:
+  - version: "1.5.1"
+    date: "2026-03-06"
+    changes:
+      - "Added Berger Paints to universe (11 companies total, must download PDFs)"
+      - "Notes to Financials formally deferred to Phase 2 with interview framing"
+      - "Tier Analysis upgraded: retrieval-backed context (classification unchanged)"
+      - "Model architecture section added: 3 models, 3 roles, deployment path"
+      - "File structure reflects actual finetune/ folder (typo modles→models noted)"
+      - "banking_metrics_extractor.py scoped to src/structuring/ (HDFC Bank only)"
+      - "Module architecture table: which modules use what data + LLM"
+      - "Type 3 pairs: explicit note to generate 15-20 AP vs Berger pairs"
+
+  - version: "1.5.0"
+    date: "2026-02-24"
+    changes:
+      - "Initial Phase 1.5 specification"
+      - "5 → 10 company universe, fine-tuning pipeline, 5-day schedule"
+
+# ============================================================================
+# END OF SPEC
+# ============================================================================

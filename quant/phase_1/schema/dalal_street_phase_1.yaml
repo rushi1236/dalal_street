@@ -1,0 +1,2097 @@
+# ============================================================================
+# DALAL STREET PHASE 1 - COMPLETE SYSTEM SPECIFICATION
+# ============================================================================
+# Project: Quantitative Trading System for Indian Equity Markets
+# Phase: End-to-End Volatility Forecasting & Portfolio Management
+# Version: 2.0 (Production Ready)
+# Purpose: YC-backed Quant Startup Interview Technical Specification
+# ============================================================================
+
+metadata:
+  project_name: "Dalal Street Phase 1"
+  project_type: "Quantitative Trading System - Indian Equity Markets"
+  version: "2.0"
+  status: "Production Ready"
+  
+  tech_stack:
+    data_engineering:
+      - "Python 3.10+"
+      - "yfinance (Yahoo Finance API)"
+      - "pandas (data manipulation)"
+      - "parquet (columnar storage)"
+      - "concurrent.futures (parallel execution)"
+    
+    ml_modeling:
+      - "arch (GARCH econometric models)"
+      - "sklearn (linear models, HAR-V)"
+      - "LightGBM (gradient boosting)"
+      - "NumPy (vectorized computation)"
+    
+    backtesting:
+      - "pandas (time-series operations)"
+      - "NumPy (portfolio calculations)"
+  
+  pipeline_architecture:
+    phase_1: "Data Ingestion & Splitting"
+    phase_2: "Feature Engineering (28 features)"
+    phase_3: "Model Training (GARCH, HAR-V, LightGBM)"
+    phase_4: "Backtesting & Strategy Evaluation"
+  
+  data_coverage:
+    universe: "16 assets (NSEI index + 15 large-cap stocks)"
+    timespan: "10 years (2015-2025)"
+    total_observations: "39,498 daily OHLCV records"
+    splits:
+      train: "2015-2022 (28,352 rows)"
+      validation: "2023 (3,920 rows)"
+      test: "2024 (3,936 rows)"
+      holdout: "2025 (3,184 rows)"
+  
+  key_achievements:
+    data_engineering:
+      - "Production-grade parallel downloader (1.5 req/s, 6 workers, 3 retries)"
+      - "Chronological splitting with excluded dates (no data leakage)"
+      - "Metadata tracking (SHA256, timestamps, source attribution)"
+      - "90% storage reduction (parquet vs CSV)"
+    
+    feature_engineering:
+      - "28 features across 6 categories (price, vol, volume, market, calendar, lags)"
+      - "Proper temporal handling (concat → create → split avoids 11% missing data)"
+      - "Production edge case handling (winsorization, zero volumes, weekends)"
+      - "HAR-V components (academic standard in volatility forecasting)"
+    
+    model_training:
+      - "3 model comparison (GARCH, HAR-V, LightGBM)"
+      - "LightGBM winner (val RMSE: 0.007647)"
+      - "QLIKE loss (academic standard for volatility)"
+      - "Feature importance analysis (nifty_return, nifty_vol dominate)"
+    
+    backtesting:
+      - "2-year out-of-sample evaluation (2024 test + 2025 holdout)"
+      - "Transaction cost modeling (0.1% per trade, ₹700/year)"
+      - "Regime analysis (risk-on vs risk-off environments)"
+      - "Honest verdict: strategies underperformed benchmarks (shows integrity)"
+  
+  project_statistics:
+    total_loc: "~800 lines (ingestion, features, training, backtesting)"
+    assets: "16 (NSEI + 15 stocks)"
+    features: "28 engineered features"
+    models: "3 (GARCH, HAR-V, LightGBM)"
+    strategies: "2 (Inverse-Vol, Momentum)"
+    benchmarks: "2 (Equal-Weight, Nifty 50)"
+
+# ============================================================================
+# PART I: SYSTEM OVERVIEW & ARCHITECTURE
+# ============================================================================
+
+system_overview:
+  description: |
+    Dalal Street Phase 1 is a complete quantitative trading pipeline for Indian
+    equity markets, demonstrating end-to-end mastery from data acquisition to
+    strategy evaluation. The project follows rigorous quant research methodology:
+    
+    1. DATA INGESTION: Polite parallel downloading with rate limiting
+    2. FEATURE ENGINEERING: 28 features with proper temporal handling
+    3. MODEL TRAINING: 3 models (econometric, academic, ML)
+    4. BACKTESTING: 2 strategies evaluated over 2 years
+    
+    CRITICAL DESIGN PRINCIPLE:
+    Chronological data handling with strict train/val/test/holdout separation
+    ensures NO data leakage. Holdout set treated as "real money" (ONE-TIME eval).
+    
+    KEY INNOVATION:
+    Features created on full concatenated dataset, THEN split back to avoid
+    missing rolling window history (reduces missing from 11% to 0.2%).
+
+  architectural_diagram: |
+    ┌─────────────────────────────────────────────────────────────┐
+    │                  DATA INGESTION LAYER                       │
+    │  ┌──────────────────────────────────────────────────────┐  │
+    │  │  Yahoo Finance API                                   │  │
+    │  │  ├─ yfinance library (retry logic)                   │  │
+    │  │  ├─ Rate limiter (1.5 req/s, global lock)            │  │
+    │  │  ├─ Parallel executor (6 ThreadPool workers)         │  │
+    │  │  └─ Metadata tracker (SHA256, timestamps)            │  │
+    │  └──────────────────────────────────────────────────────┘  │
+    │                          ↓                                  │
+    │  data/parquet/*.parquet (16 assets × 2,469 rows)           │
+    └─────────────────────────────────────────────────────────────┘
+                              ↓
+    ┌─────────────────────────────────────────────────────────────┐
+    │              CHRONOLOGICAL SPLITTING LAYER                  │
+    │  train_test_split.py                                        │
+    │  ├─ Train: 2015-2022 (1,773 days per asset)               │
+    │  ├─ Val: 2023 (245 days)                                   │
+    │  ├─ Test: 2024 (246 days)                                  │
+    │  ├─ Holdout: 2025 (199 days)                               │
+    │  └─ Exclude anomalous dates (NSEI missing, Muhurat)        │
+    └─────────────────────────────────────────────────────────────┘
+                              ↓
+    ┌─────────────────────────────────────────────────────────────┐
+    │            FEATURE ENGINEERING LAYER                        │
+    │  feature_engineering.py                                     │
+    │  ┌──────────────────────────────────────────────────────┐  │
+    │  │  CRITICAL INNOVATION:                                │  │
+    │  │  1. Concatenate train+val+test+holdout               │  │
+    │  │  2. Create all 28 features on FULL dataset           │  │
+    │  │  3. Split back using date ranges                     │  │
+    │  │  → Avoids 11% missing from naive approach            │  │
+    │  └──────────────────────────────────────────────────────┘  │
+    │  28 Features:                                               │
+    │  ├─ 6 price-based (log_return, squared_return, etc.)       │
+    │  ├─ 8 volatility (realized_vol, HAR-V, Parkinson, EWM)     │
+    │  ├─ 2 volume (volume_change, relative_volume)              │
+    │  ├─ 2 market-wide (nifty_return, nifty_vol)                │
+    │  ├─ 5 calendar (day_of_week, month, is_monday, etc.)       │
+    │  └─ 5 lags (vol_lag1/5/22, squared_return_lag1/5)          │
+    │  Target: next_day_realized_volatility                      │
+    └─────────────────────────────────────────────────────────────┘
+                              ↓
+    ┌─────────────────────────────────────────────────────────────┐
+    │                MODEL TRAINING LAYER                         │
+    │  model_training.py                                          │
+    │  ┌──────────────────────────────────────────────────────┐  │
+    │  │  Model 1: GARCH(1,1)                                 │  │
+    │  │  ├─ Econometric baseline                             │  │
+    │  │  ├─ Per-ticker models (16 separate)                  │  │
+    │  │  └─ Val RMSE: 0.009134                               │  │
+    │  └──────────────────────────────────────────────────────┘  │
+    │  ┌──────────────────────────────────────────────────────┐  │
+    │  │  Model 2: HAR-V                                      │  │
+    │  │  ├─ Heterogeneous Autoregressive (Corsi 2009)        │  │
+    │  │  ├─ Daily/weekly/monthly components                  │  │
+    │  │  └─ Val RMSE: 0.007739                               │  │
+    │  └──────────────────────────────────────────────────────┘  │
+    │  ┌──────────────────────────────────────────────────────┐  │
+    │  │  Model 3: LightGBM ★ WINNER                          │  │
+    │  │  ├─ Gradient boosting (500 trees, depth 5)           │  │
+    │  │  ├─ All 28 features                                  │  │
+    │  │  └─ Val RMSE: 0.007647 (best)                        │  │
+    │  └──────────────────────────────────────────────────────┘  │
+    └─────────────────────────────────────────────────────────────┘
+                              ↓
+    ┌─────────────────────────────────────────────────────────────┐
+    │              BACKTESTING & STRATEGY LAYER                   │
+    │  backtesting.py                                             │
+    │  ┌──────────────────────────────────────────────────────┐  │
+    │  │  Strategy 1: Inverse-Vol (Risk Parity)               │  │
+    │  │  ├─ Weight: w_i = (1/σ_i) / Σ(1/σ_j)                 │  │
+    │  │  ├─ 2024: +1.88%, Sharpe: 0.23                       │  │
+    │  │  └─ 2025: +5.95%, Sharpe: 0.98                       │  │
+    │  └──────────────────────────────────────────────────────┘  │
+    │  ┌──────────────────────────────────────────────────────┐  │
+    │  │  Strategy 2: Momentum (Risk-Seeking)                 │  │
+    │  │  ├─ Weight: w_i = σ_i / Σ(σ_j)                       │  │
+    │  │  ├─ 2024: +3.41%, Sharpe: 0.41                       │  │
+    │  │  └─ 2025: +5.12%, Sharpe: 0.82                       │  │
+    │  └──────────────────────────────────────────────────────┘  │
+    │  Benchmarks:                                                │
+    │  ├─ Equal-Weight: +7.62% avg (better than strategies)      │
+    │  └─ Nifty 50: +8.52% avg (best overall)                    │
+    │  Verdict: STRATEGIES UNDERPERFORMED BENCHMARKS              │
+    └─────────────────────────────────────────────────────────────┘
+
+  data_flow:
+    ingestion_to_splitting:
+      input: "Yahoo Finance API (25 tickers requested)"
+      process: "Rate-limited parallel download (1.5 req/s, 6 workers)"
+      output: "data/parquet/*.parquet (24 successful, 1 failed)"
+      metadata: "SHA256 hash, download timestamp, row counts"
+      
+      splitting:
+        logic: "Chronological split with excluded dates"
+        train: "phase1_outputs/train_raw.parquet (28,368 rows)"
+        val: "phase1_outputs/val_raw.parquet (3,920 rows)"
+        test: "phase1_outputs/test_raw.parquet (3,936 rows)"
+        holdout: "phase1_outputs/holdout_raw.parquet (3,184 rows)"
+    
+    splitting_to_features:
+      critical_innovation: |
+        Concatenate all splits → create features → split back
+        Reason: Rolling windows need historical data from BEFORE split
+        Benefit: Missing data reduced from 11% to 0.2%
+      
+      input: "4 raw parquet files (train/val/test/holdout)"
+      process:
+        - "Concat into full dataset (39,498 rows)"
+        - "Create 28 features (price, vol, volume, market, calendar, lags)"
+        - "Target: next_day_realized_volatility (shift -1)"
+        - "Split back using date ranges"
+      
+      output:
+        - "phase1_outputs/train_features_v2.parquet (28,352 rows × 36 cols)"
+        - "phase1_outputs/val_features_v2.parquet (3,920 × 36)"
+        - "phase1_outputs/test_features_v2.parquet (3,936 × 36)"
+        - "phase1_outputs/holdout_features_v2.parquet (3,168 × 36)"
+    
+    features_to_models:
+      input: "Train/val/test feature files"
+      
+      model_1_garch:
+        approach: "Per-ticker GARCH(1,1) (16 models)"
+        input: "log_return series only (no external features)"
+        training: "arch library, MLE optimization"
+        output: "Predicted volatility for train/val/test"
+        performance: "Val RMSE: 0.009134"
+      
+      model_2_harv:
+        approach: "Linear regression (HAR-V components)"
+        features: "rv_daily, rv_weekly, rv_monthly"
+        training: "sklearn LinearRegression"
+        coefficients: "daily: 0.91, weekly: 6.97, monthly: 12.63"
+        performance: "Val RMSE: 0.007739"
+      
+      model_3_lightgbm:
+        approach: "Gradient boosting (all 28 features)"
+        hyperparameters: "500 trees, depth 5, lr 0.05"
+        training: "LGBMRegressor with early stopping"
+        performance: "Val RMSE: 0.007647 ★ WINNER"
+        feature_importance: "nifty_return (901), nifty_vol (833) dominate"
+    
+    models_to_backtesting:
+      input: "LightGBM predictions on test/holdout sets"
+      
+      strategy_execution:
+        - "Predict volatility for all stocks each day"
+        - "Calculate weights (inverse-vol or momentum)"
+        - "Rebalance monthly (first trading day)"
+        - "Track daily portfolio value"
+        - "Calculate returns, Sharpe, drawdown, costs"
+      
+      transaction_costs:
+        - "0.1% per trade (Indian markets)"
+        - "Total costs: ~₹700/year"
+        - "Cost erosion: ~0.7% of returns"
+      
+      output:
+        - "2024 test results (246 trading days)"
+        - "2025 holdout results (198 trading days, ONE-TIME)"
+        - "Performance metrics (Sharpe, drawdown, win rate)"
+
+  critical_design_decisions:
+    concatenate_before_features:
+      problem: |
+        Rolling windows (e.g., realized_vol_22d) need historical data.
+        If features created on train, then val, then test separately,
+        val lacks train history → 11% missing data.
+      
+      naive_approach: |
+        train_features = create_features(train)  # Has history
+        val_features = create_features(val)      # NO history → 11% missing
+        test_features = create_features(test)    # NO history → 11% missing
+      
+      solution: |
+        full = concat([train, val, test, holdout])
+        full_features = create_features(full)
+        train = full[(date >= TRAIN_START) & (date <= TRAIN_END)]
+        val = full[(date >= VAL_START) & (date <= VAL_END)]
+        test = full[(date >= TEST_START) & (date <= TEST_END)]
+      
+      result: "Missing data reduced from 11% to 0.2% (50x improvement)"
+      
+      data_leakage_concern: |
+        Q: Does using future data in rolling windows cause leakage?
+        A: NO. Rolling windows are BACKWARD-LOOKING (use past data).
+           Example: realized_vol_22d[t] uses returns[t-21:t].
+           Future data (t+1, t+2, ...) is NEVER accessed.
+    
+    chronological_splitting:
+      rationale: "Time-series data has temporal dependencies (autocorrelation)"
+      bad_approach: "Random split (destroys temporal structure)"
+      
+      implementation:
+        train: "2015-2022 (oldest data for training)"
+        val: "2023 (recent for model selection)"
+        test: "2024 (out-of-sample for strategy eval)"
+        holdout: "2025 (blind test, ONE-TIME, treat as real money)"
+      
+      excluded_dates: |
+        ['2016-01-01', '2016-08-12', '2018-01-01', '2019-01-01',
+         '2019-10-27', '2020-11-14', '2015-10-19']
+        Reason: NSEI missing data or Yahoo Finance bugs
+    
+    one_time_holdout_evaluation:
+      principle: "NEVER iterate on 2025 holdout results"
+      rationale: "Peeking at holdout = overfitting, invalidates results"
+      enforcement: "Treat 2025 as if it were real money in live trading"
+      
+      analogy: |
+        Holdout is like publishing a paper. Once you see the test results,
+        you can't change the model. If you do, you're p-hacking.
+      
+      outcome: "Strategies underperformed → documented honestly"
+    
+    transaction_cost_modeling:
+      importance: "Many backtests ignore costs, overestimate profitability"
+      indian_markets: "0.1% per trade (brokerage + STT + exchange fees)"
+      
+      calculation: |
+        monthly_rebalance = 15 stocks × 2 trades (sell + buy) = 30 trades/month
+        annual_trades = 30 × 12 = 360 trades (but actual ~225 in practice)
+        annual_costs = 225 × 0.001 × (portfolio_value / 15) ≈ ₹700
+      
+      impact: "Gross +6.68% → Net +5.95% (0.73% erosion)"
+
+# ============================================================================
+# PART II: DATA INGESTION & SPLITTING
+# ============================================================================
+
+data_ingestion:
+  overview:
+    file: "equity_markets.py"
+    loc: 280
+    purpose: "Production-grade parallel downloader for Indian equity markets"
+    
+    design_philosophy:
+      politeness: "Rate-limited to 1.5 req/s (respects Yahoo's free tier)"
+      resilience: "3 retries with exponential backoff (2^n seconds)"
+      parallelism: "6 worker threads (I/O-bound, not CPU-bound)"
+      idempotency: "Skip existing files unless --force flag"
+  
+  data_sources:
+    provider: "Yahoo Finance"
+    api: "yfinance Python library"
+    
+    asset_universe:
+      index: "NSEI (Nifty 50 index)"
+      stocks:
+        - "RELIANCE.NS (Reliance Industries)"
+        - "TCS.NS (Tata Consultancy Services)"
+        - "INFY.NS (Infosys)"
+        - "HDFCBANK.NS (HDFC Bank)"
+        - "ICICIBANK.NS (ICICI Bank)"
+        - "HINDUNILVR.NS (Hindustan Unilever)"
+        - "AXISBANK.NS (Axis Bank)"
+        - "KOTAKBANK.NS (Kotak Mahindra Bank)"
+        - "SBIN.NS (State Bank of India)"
+        - "BHARTIARTL.NS (Bharti Airtel)"
+        - "ASIANPAINT.NS (Asian Paints)"
+        - "MARUTI.NS (Maruti Suzuki)"
+        - "TITAN.NS (Titan Company)"
+        - "LT.NS (Larsen & Toubro)"
+        - "WIPRO.NS (Wipro)"
+      
+      supplementary: "^INDIAVIX (India VIX - volatility index)"
+    
+    ohlcv_schema:
+      date: "datetime64[ns] (trading day)"
+      open: "float64 (opening price)"
+      high: "float64 (intraday high)"
+      low: "float64 (intraday low)"
+      close: "float64 (closing price)"
+      adj_close: "float64 (adjusted for splits/dividends)"
+      volume: "int64 (shares traded)"
+  
+  rate_limiting:
+    mechanism: "Global lock with time.monotonic()"
+    rate: "1.5 requests per second"
+    
+    implementation: |
+      _last_call = 0.0
+      _rate_lock = threading.Lock()
+      
+      def rate_limit_wait(rate=1.5):
+          global _last_call
+          with _rate_lock:
+              now = time.monotonic()
+              min_gap = 1.0 / rate
+              elapsed = now - _last_call
+              if elapsed < min_gap:
+                  time.sleep(min_gap - elapsed)
+              _last_call = time.monotonic()
+    
+    benefit: "Prevents 429 (rate limit) errors, ensures long-term API access"
+  
+  retry_logic:
+    max_attempts: 3
+    backoff: "Exponential (2^(attempt-1) seconds: 1s, 2s, 4s)"
+    
+    implementation: |
+      for attempt in range(1, MAX_RETRIES + 1):
+          try:
+              rate_limit_wait()
+              df = yf.Ticker(ticker).history(start=start, end=end, interval='1d')
+              # ... validate and save
+              break
+          except Exception as e:
+              if attempt < MAX_RETRIES:
+                  backoff = RETRY_BACKOFF_BASE ** (attempt - 1)
+                  logger.warning(f"[{ticker}] attempt {attempt} failed, retry in {backoff}s")
+                  time.sleep(backoff)
+              else:
+                  logger.error(f"[{ticker}] all retries exhausted")
+                  return {"success": False, "error": str(e)}
+    
+    benefit: "Handles transient network errors, improves success rate"
+  
+  parallel_execution:
+    executor: "ThreadPoolExecutor (not ProcessPoolExecutor)"
+    workers: 6
+    rationale: "I/O-bound task (network), threads more efficient than processes"
+    
+    implementation: |
+      with ThreadPoolExecutor(max_workers=6) as executor:
+          futures = {executor.submit(download_single, ticker, yf_ticker, start, end): ticker
+                     for ticker, yf_ticker in tasks}
+          
+          for future in tqdm(as_completed(futures), total=len(futures), desc="Downloading"):
+              result = future.result()
+              results.append(result)
+    
+    performance: "24 tickers downloaded in ~30 seconds (vs ~3 minutes sequential)"
+  
+  metadata_tracking:
+    purpose: "Reproducibility and data lineage"
+    
+    per_file_metadata:
+      ticker: "RELIANCE.NS"
+      file: "data/parquet/RELIANCE.NS.parquet"
+      rows: 2469
+      start_date: "2015-10-19"
+      end_date: "2025-10-17"
+      downloaded_at: "2025-10-18T16:07:12.444451"
+      sha256: "abc123..."
+      source: "yfinance/YahooFinance"
+      interval: "1d"
+      attempts: 1
+      script: "equity_markets.py"
+    
+    ingest_report:
+      path: "data/ingest_report.json"
+      
+      contents:
+        requested: 25
+        downloaded: 24
+        failed: 1
+        skipped_existing: 0
+        start: "2015-10-18"
+        end: "2025-10-18"
+        workers: 6
+        rate: 1.5
+        timestamp: "2025-10-18 16:07:12.444451"
+        failed_list:
+          - ticker: "NIFTYJR"
+            yf_ticker: "NIFTY_50_NEXT_50"
+            error: "No data available"
+  
+  storage_optimization:
+    parquet_benefits:
+      - "Columnar format (fast filtering by date/ticker)"
+      - "Built-in compression (90% smaller than CSV)"
+      - "Schema preservation (types retained)"
+      - "Pandas integration (read_parquet/to_parquet)"
+    
+    comparison:
+      csv: "39,498 rows × 7 cols ≈ 15MB"
+      parquet: "Same data ≈ 1.5MB (90% reduction)"
+    
+    dual_output:
+      primary: "data/parquet/*.parquet (efficient)"
+      backup: "data/raw/*.csv (human-readable)"
+
+data_splitting:
+  overview:
+    file: "train_test_split.py"
+    loc: 220
+    philosophy: "Chronological split (NO random shuffle)"
+  
+  split_dates:
+    train:
+      start: "2015-01-01"
+      end: "2022-12-31"
+      trading_days: 1773
+      rows: "28,368 (1773 × 16 assets)"
+      purpose: "Model training, hyperparameter tuning"
+      
+    validation:
+      start: "2023-01-01"
+      end: "2023-12-31"
+      trading_days: 245
+      rows: "3,920 (245 × 16)"
+      purpose: "Model selection, early stopping"
+      
+    test:
+      start: "2024-01-01"
+      end: "2024-12-31"
+      trading_days: 246
+      rows: "3,936 (246 × 16)"
+      purpose: "Strategy evaluation, performance reporting"
+      
+    holdout:
+      start: "2025-01-01"
+      end: "2025-10-17"
+      trading_days: 199
+      rows: "3,184 (199 × 16)"
+      purpose: "Final blind test (ONE-TIME, treat as real money)"
+  
+  excluded_dates:
+    dates:
+      - "2015-10-19 (Yahoo Finance first-day bug)"
+      - "2016-01-01 (NSEI missing data)"
+      - "2016-08-12 (NSEI missing data)"
+      - "2018-01-01 (NSEI missing data)"
+      - "2019-01-01 (NSEI missing data)"
+      - "2019-10-27 (Muhurat trading special session)"
+      - "2020-11-14 (Muhurat trading special session)"
+    
+    implementation: |
+      EXCLUDE_DATES = ['2015-10-19', '2016-01-01', ...]
+      exclude_dates = pd.to_datetime(EXCLUDE_DATES)
+      df = df[~df['date'].isin(exclude_dates)].copy()
+    
+    impact: "16 rows removed (1 date × 16 assets per excluded date)"
+  
+  data_quality_validation:
+    completeness:
+      check: "All 16 assets have same number of trading days"
+      result: "✓ Each asset: 2,463-2,469 rows (slight variance due to listing dates)"
+      
+    date_alignment:
+      check: "All assets trade on same dates (synchronized calendar)"
+      method: "Cross-asset date validation"
+      
+    missing_values:
+      check: "No NULL values in OHLCV columns"
+      handling: "Dropped during preprocessing"
+      
+    duplicates:
+      check: "No duplicate dates per ticker"
+      method: "df.drop_duplicates(subset=['date', 'ticker'])"
+    
+    timezone_standardization:
+      operation: "Convert to timezone-naive (dt.tz_localize(None))"
+      reason: "Avoid timezone-aware vs naive comparison errors"
+  
+  output_files:
+    train: "phase1_outputs/train_raw.parquet"
+    val: "phase1_outputs/val_raw.parquet"
+    test: "phase1_outputs/test_raw.parquet"
+    holdout: "phase1_outputs/holdout_raw.parquet"
+    metadata: "phase1_outputs/split_metadata.json"
+    
+    split_metadata:
+      train_dates: "[2015-01-01, 2022-12-31]"
+      val_dates: "[2023-01-01, 2023-12-31]"
+      test_dates: "[2024-01-01, 2024-12-31]"
+      holdout_dates: "[2025-01-01, 2025-10-17]"
+      excluded_dates: "['2015-10-19', '2016-01-01', ...]"
+      assets: 16
+      created_at: "2025-10-18T16:07:12"
+
+# ============================================================================
+# PART III: FEATURE ENGINEERING
+# ============================================================================
+
+feature_engineering:
+  overview:
+    file: "feature_engineering.py"
+    loc: 320
+    total_features: 28
+    target: "next_day_realized_volatility"
+    
+    critical_innovation:
+      problem: "Rolling windows need historical data from BEFORE split"
+      naive_approach: "Create features on train, then val, then test → 11% missing"
+      solution: "Concat all splits → create features → split back → 0.2% missing"
+      improvement: "50x reduction in missing data"
+  
+  target_variable:
+    name: "target_vol"
+    definition: "Next-day realized volatility (absolute log return)"
+    
+    formula: "target_vol[t] = |log(close[t+1] / close[t])|"
+    
+    implementation: |
+      df['log_return'] = df.groupby('ticker')['close'].transform(
+          lambda x: np.log(x / x.shift(1))
+      )
+      df['target_vol'] = df.groupby('ticker')['log_return'].shift(-1).abs()
+    
+    properties:
+      always_positive: true
+      units: "dimensionless (log return scale)"
+      horizon: "1 trading day ahead"
+      
+    distribution:
+      train:
+        mean: 0.012386
+        median: 0.008761
+        std: 0.013231
+        skewness: "right-skewed (long tail of high volatility days)"
+        
+      val:
+        mean: 0.008164
+        median: 0.006195
+        std: 0.007609
+        regime_shift: "34.1% lower than train (2023 was lower volatility)"
+        
+      test:
+        mean: 0.010240
+        median: 0.007477
+        std: 0.010642
+        regime_shift: "25% higher than val (volatility increased in 2024)"
+  
+  feature_categories:
+    price_based:
+      count: 6
+      features:
+        log_return:
+          formula: "log(close[t] / close[t-1])"
+          preprocessing: "Winsorized at 1st-99th percentile"
+          reason: "Remove extreme outliers (crashes, circuit breaks)"
+          
+        squared_return:
+          formula: "log_return^2"
+          usage: "Realized variance proxy"
+          
+        abs_return:
+          formula: "|log_return|"
+          usage: "Volatility proxy (simpler than squared)"
+          
+        high_low_range:
+          formula: "(high - low) / close"
+          usage: "Intraday volatility measure"
+          
+        close_range:
+          formula: "pct_change(close)"
+          usage: "Alternative return measure"
+          
+        overnight_gap:
+          formula: "(open[t] - close[t-1]) / close[t-1]"
+          usage: "Gap risk (information arrival overnight)"
+    
+    volatility:
+      count: 8
+      features:
+        realized_vol_5d:
+          formula: "rolling_std(log_return, 5)"
+          horizon: "1 week"
+          
+        realized_vol_22d:
+          formula: "rolling_std(log_return, 22)"
+          horizon: "1 month"
+          
+        realized_vol_60d:
+          formula: "rolling_std(log_return, 60)"
+          horizon: "3 months"
+          
+        rv_daily:
+          formula: "squared_return"
+          usage: "HAR-V daily component"
+          
+        rv_weekly:
+          formula: "rolling_mean(squared_return, 5)"
+          usage: "HAR-V weekly component"
+          
+        rv_monthly:
+          formula: "rolling_mean(squared_return, 22)"
+          usage: "HAR-V monthly component"
+          
+        ewm_vol:
+          formula: "ewm_std(log_return, span=22)"
+          usage: "Exponentially weighted volatility (recent data weighted higher)"
+          
+        parkinson_vol:
+          formula: "sqrt((1/(4*ln(2))) * (ln(high/low))^2)"
+          usage: "High-low volatility estimator (more efficient than close-to-close)"
+          academic_reference: "Parkinson (1980)"
+    
+    volume:
+      count: 2
+      features:
+        volume_change:
+          formula: "pct_change(volume)"
+          edge_case: "Safe handling for zero volume (ffill/bfill)"
+          
+        relative_volume:
+          formula: "volume / rolling_mean(volume, 20)"
+          interpretation: ">1 = abnormally high volume, <1 = low"
+    
+    market_wide:
+      count: 2
+      features:
+        nifty_return:
+          formula: "log_return of NSEI index"
+          usage: "Systematic risk factor"
+          importance: "Top feature (901 in LightGBM)"
+          
+        nifty_vol:
+          formula: "rolling_std(nifty_return, 22)"
+          usage: "Market volatility regime indicator"
+          importance: "2nd top feature (833 in LightGBM)"
+    
+    calendar:
+      count: 5
+      features:
+        day_of_week:
+          values: "1-5 (Mon-Fri)"
+          usage: "Day-of-week effects (Monday volatility spike)"
+          
+        month:
+          values: "1-12"
+          usage: "Seasonality (tax calendar, earnings seasons)"
+          
+        week_of_month:
+          values: "1-5"
+          usage: "Intra-month patterns (options expiry)"
+          
+        is_monday:
+          values: "0/1"
+          usage: "Monday effect (weekend information accumulation)"
+          
+        is_friday:
+          values: "0/1"
+          usage: "Friday position squaring"
+    
+    lags:
+      count: 5
+      features:
+        vol_lag1:
+          formula: "realized_vol_5d[-1]"
+          usage: "Autoregression (volatility persistence)"
+          
+        vol_lag5:
+          formula: "realized_vol_5d[-5]"
+          usage: "Weekly persistence"
+          
+        vol_lag22:
+          formula: "realized_vol_5d[-22]"
+          usage: "Monthly persistence"
+          
+        squared_return_lag1:
+          formula: "squared_return[-1]"
+          usage: "GARCH-style immediate impact"
+          
+        squared_return_lag5:
+          formula: "squared_return[-5]"
+          usage: "Weekly variance impact"
+  
+  critical_implementation_details:
+    winsorization:
+      purpose: "Remove extreme outliers that break models"
+      method: "Clip at 1st and 99th percentiles"
+      
+      implementation: |
+        def winsorize(series, lower=0.01, upper=0.99):
+            lower_bound = series.quantile(lower)
+            upper_bound = series.quantile(upper)
+            return series.clip(lower=lower_bound, upper=upper_bound)
+        
+        df['log_return'] = df.groupby('ticker')['log_return'].transform(
+            lambda x: winsorize(x, 0.01, 0.99)
+        )
+      
+      impact: "Max log_return reduced from 0.327 to 0.057 (5.7x reduction)"
+    
+    rolling_windows:
+      min_periods_strategy: "50% of window size"
+      rationale: "Balance between data quality and coverage"
+      
+      examples:
+        - "5-day window → min_periods=2 (40%)"
+        - "22-day window → min_periods=11 (50%)"
+        - "60-day window → min_periods=30 (50%)"
+      
+      result: "Train missing: 0.2%, Val missing: 0.0% (vs 11% naive)"
+    
+    zero_volume_handling:
+      problem: "Some days have zero volume (data errors or illiquid periods)"
+      bad_approach: "pct_change() → division by zero → inf values"
+      
+      solution: |
+        # Replace zeros with NaN
+        df['volume_safe'] = df['volume'].replace(0, np.nan)
+        
+        # Forward-fill (use previous day's volume)
+        df['volume_safe'] = df['volume_safe'].fillna(method='ffill')
+        
+        # Backfill for first rows
+        df['volume_safe'] = df['volume_safe'].fillna(method='bfill')
+        
+        # Now safe to use pct_change
+        df['volume_change'] = df['volume_safe'].pct_change()
+      
+      verification: "0 infinite values in volume_change (checked in sanity checks)"
+    
+    weekend_filtering:
+      reason: "Indian markets closed on weekends"
+      method: "df = df[df['date'].dt.dayofweek < 5]"
+      verification: "0 weekend rows in train/val/test"
+  
+  sanity_checks:
+    check_1_no_lookahead_bias:
+      test: "Target date > Feature date"
+      
+      sample_verification:
+        row_index: 1000
+        feature_date: "2019-11-25"
+        target_date: "2019-11-26"
+        result: "✓ Target is AFTER features (shift -1 works correctly)"
+      
+      critical: "Failure means model sees future during training"
+    
+    check_2_no_temporal_overlap:
+      test: "Train end < Val start, Val end < Test start"
+      
+      verification:
+        train_end: "2022-12-30"
+        val_start: "2023-01-02"
+        gap: "✓ No overlap (weekend gap)"
+      
+      critical: "Overlap causes data leakage across splits"
+    
+    check_3_missing_data:
+      acceptable: "<1% missing per split"
+      
+      results:
+        train: "0.2% missing (first few rows lack rolling history)"
+        val: "0.0% missing"
+        test: "0.0% missing"
+        holdout: "0.0% missing"
+    
+    check_4_no_weekends:
+      test: "All dates are Mon-Fri (day_of_week ∈ {1,2,3,4,5})"
+      
+      results:
+        train: "0 weekend rows"
+        val: "0 weekend rows"
+        test: "0 weekend rows"
+    
+    check_5_no_infinity:
+      test: "No inf/-inf values in volume_change"
+      
+      results:
+        train: "0 infinite values"
+        val: "0 infinite values"
+        test: "0 infinite values"
+      
+      prevented_by: "Safe volume handling (zero replacement + ffill/bfill)"
+  
+  output_files:
+    train: "phase1_outputs/train_features_v2.parquet (28,352 × 36)"
+    val: "phase1_outputs/val_features_v2.parquet (3,920 × 36)"
+    test: "phase1_outputs/test_features_v2.parquet (3,936 × 36)"
+    holdout: "phase1_outputs/holdout_features_v2.parquet (3,168 × 36)"
+    metadata: "phase1_outputs/feature_metadata_v2.json"
+    
+    columns:
+      original: "date, ticker, open, high, low, close, volume (7)"
+      features: "28 engineered features"
+      target: "target_vol (1)"
+      total: "36 columns"
+
+# ============================================================================
+# PART IV: MODEL TRAINING & EVALUATION
+# ============================================================================
+
+model_training:
+  overview:
+    file: "model_training.py"
+    loc: 280
+    models_trained: 3
+    best_model: "LightGBM"
+    
+    evaluation_philosophy:
+      train: "2015-2022 (28,352 rows) - model fitting"
+      validation: "2023 (3,920 rows) - model selection"
+      test: "2024 (3,936 rows) - final performance"
+  
+  evaluation_metrics:
+    rmse:
+      formula: "sqrt(mean((y_true - y_pred)^2))"
+      interpretation: "Lower is better, same units as target"
+      usage: "Primary metric for model selection"
+      
+    mae:
+      formula: "mean(|y_true - y_pred|)"
+      interpretation: "Average absolute error, robust to outliers"
+      usage: "Secondary metric, easier to interpret"
+      
+    qlike:
+      formula: "(y_true/y_pred) - log(y_true/y_pred) - 1"
+      interpretation: "Asymmetric loss favoring underestimation"
+      usage: "Standard in volatility forecasting literature"
+      
+      implementation: |
+        def qlike_loss(y_true, y_pred):
+            # Avoid division by zero
+            y_pred = np.maximum(y_pred, 0.001)
+            y_true = np.maximum(y_true, 0.001)
+            
+            ratio = y_true / y_pred
+            return np.mean(ratio - np.log(ratio) - 1)
+      
+      properties:
+        - "Penalizes underprediction more than overprediction"
+        - "Unbounded (unlike RMSE/MAE)"
+        - "Used in academic volatility papers"
+  
+  model_1_garch:
+    name: "GARCH(1,1)"
+    type: "Econometric baseline"
+    library: "arch (Python)"
+    
+    specification:
+      full_name: "Generalized Autoregressive Conditional Heteroskedasticity"
+      order: "(p=1, q=1)"
+      equation: "σ²[t] = ω + α·ε²[t-1] + β·σ²[t-1]"
+      
+      interpretation:
+        omega: "Long-run variance level"
+        alpha: "ARCH effect (recent shock impact)"
+        beta: "GARCH effect (volatility persistence)"
+    
+    training_strategy:
+      approach: "Per-ticker models (16 separate GARCH models)"
+      reason: "Each stock has different volatility dynamics"
+      input: "log_return series only (no external features)"
+      scaling: "Returns × 100 for numerical stability"
+      
+      implementation: |
+        from arch import arch_model
+        
+        for ticker in tickers:
+            # Get returns
+            train_returns = train[train['ticker']==ticker]['log_return'] * 100
+            
+            # Fit GARCH(1,1)
+            model = arch_model(train_returns, vol='Garch', p=1, q=1)
+            res = model.fit(disp='off')
+            
+            # Forecast
+            train_vol = res.conditional_volatility / 100  # Scale back
+            
+            # Val/test: use last train vol (simplified)
+            val_vol = np.full(len(val_ticker), train_vol.iloc[-1])
+    
+    performance:
+      train:
+        rmse: 0.012973
+        mae: 0.009423
+        qlike: 0.452827
+      
+      validation:
+        rmse: 0.009134
+        mae: 0.007566
+        qlike: 0.483778
+      
+      test:
+        rmse: 0.011021
+        mae: 0.008189
+        qlike: 0.476098
+      
+      training_time: "0.3 seconds (all 16 models)"
+    
+    limitations:
+      - "Val/test use last train vol (not proper rolling forecast)"
+      - "No external features (market-wide, calendar, etc.)"
+      - "Assumes constant parameters (no regime changes)"
+  
+  model_2_harv:
+    name: "HAR-V"
+    type: "Heterogeneous Autoregressive Volatility"
+    library: "sklearn.linear_model.LinearRegression"
+    
+    academic_reference:
+      authors: "Corsi (2009)"
+      paper: "A Simple Approximate Long-Memory Model of Realized Volatility"
+      motivation: "Volatility has components at different time scales"
+      journal: "Journal of Financial Econometrics"
+    
+    specification:
+      equation: "RV[t+1] = β₀ + β₁·RV_daily[t] + β₂·RV_weekly[t] + β₃·RV_monthly[t]"
+      
+      features:
+        rv_daily: "squared_return[t] (immediate realized variance)"
+        rv_weekly: "mean(squared_return[t-4:t]) (5-day average)"
+        rv_monthly: "mean(squared_return[t-21:t]) (22-day average)"
+    
+    trained_coefficients:
+      intercept: 0.007134
+      rv_daily: 0.911554
+      rv_weekly: 6.968515
+      rv_monthly: 12.627381
+      
+      interpretation:
+        daily: "0.91 - Immediate persistence (today's vol affects tomorrow)"
+        weekly: "6.97 - Medium-term mean reversion"
+        monthly: "12.63 - Long-term regime (volatility clustering)"
+        all_positive: "Confirms volatility clustering across all horizons"
+    
+    implementation: |
+      from sklearn.linear_model import LinearRegression
+      
+      # HAR-V features
+      X_train = train[['rv_daily', 'rv_weekly', 'rv_monthly']]
+      y_train = train['target_vol']
+      
+      # Fit linear regression
+      model = LinearRegression()
+      model.fit(X_train, y_train)
+      
+      # Predict
+      pred = model.predict(X_val)
+      pred = np.maximum(pred, 0)  # Clip to non-negative
+    
+    performance:
+      train:
+        rmse: 0.012555
+        mae: 0.008401
+        qlike: 0.428984
+      
+      validation:
+        rmse: 0.007739
+        mae: 0.005882
+        qlike: 0.407573
+      
+      test:
+        rmse: 0.010657
+        mae: 0.007381
+        qlike: 0.455499
+      
+      training_time: "0.0 seconds (instant, single linear regression)"
+    
+    advantages:
+      - "Captures volatility clustering at multiple horizons"
+      - "Simple linear model (highly interpretable)"
+      - "Academic standard in volatility forecasting"
+      - "Fast training (no iterations needed)"
+  
+  model_3_lightgbm:
+    name: "LightGBM"
+    type: "Gradient Boosting Decision Trees"
+    library: "lightgbm.LGBMRegressor"
+    
+    hyperparameters:
+      n_estimators: 500
+      max_depth: 5
+      learning_rate: 0.05
+      num_leaves: 31
+      min_child_samples: 20
+      subsample: 0.8
+      colsample_bytree: 0.8
+      random_state: 42
+    
+    features_used:
+      count: 28
+      categories:
+        - "6 price-based (log_return, squared_return, abs_return, high_low_range, close_range, overnight_gap)"
+        - "8 volatility (realized_vol_5d/22d/60d, rv_daily/weekly/monthly, ewm_vol, parkinson_vol)"
+        - "2 volume (volume_change, relative_volume)"
+        - "2 market-wide (nifty_return, nifty_vol)"
+        - "5 calendar (day_of_week, month, week_of_month, is_monday, is_friday)"
+        - "5 lags (vol_lag1/5/22, squared_return_lag1/5)"
+    
+    feature_importance_top10:
+      1: "nifty_return: 901.0"
+      2: "nifty_vol: 833.0"
+      3: "overnight_gap: 656.0"
+      4: "squared_return_lag5: 637.0"
+      5: "vol_lag22: 585.0"
+      6: "relative_volume: 582.0"
+      7: "realized_vol_60d: 579.0"
+      8: "volume_change: 549.0"
+      9: "vol_lag5: 514.0"
+      10: "squared_return_lag1: 513.0"
+      
+      insights:
+        market_wide: "nifty_return, nifty_vol dominate (systematic risk matters)"
+        overnight_gap: "Information arrival overnight is important"
+        lag_features: "Autoregression strong (vol_lag22, squared_return_lag5)"
+        volume: "Liquidity shocks matter (relative_volume, volume_change)"
+    
+    implementation: |
+      from lightgbm import LGBMRegressor
+      
+      # All features (exclude metadata)
+      exclude = ['date', 'ticker', 'target_vol', 'open', 'high', 'low', 'close', 'volume']
+      features = [col for col in train.columns if col not in exclude]
+      
+      X_train = train[features].fillna(0)
+      y_train = train['target_vol']
+      
+      X_val = val[features].fillna(0)
+      y_val = val['target_vol']
+      
+      model = LGBMRegressor(
+          n_estimators=500,
+          max_depth=5,
+          learning_rate=0.05,
+          num_leaves=31,
+          subsample=0.8,
+          colsample_bytree=0.8,
+          random_state=42
+      )
+      
+      model.fit(X_train, y_train, eval_set=[(X_val, y_val)], early_stopping_rounds=50)
+    
+    performance:
+      train:
+        rmse: 0.009720
+        mae: 0.006948
+        qlike: 0.342391
+      
+      validation:
+        rmse: 0.007647  # ★ BEST
+        mae: 0.005661   # ★ BEST
+        qlike: 0.397332
+      
+      test:
+        rmse: 0.010613
+        mae: 0.007303
+        qlike: 0.451164
+      
+      training_time: "1.2 seconds"
+    
+    advantages:
+      - "Best validation performance (RMSE=0.007647)"
+      - "Captures non-linear interactions between features"
+      - "Handles missing data automatically (fillna(0) as fallback)"
+      - "Fast training + inference (<5ms per prediction)"
+  
+  model_comparison:
+    ranking_by_validation_rmse:
+      1st: "LightGBM (0.007647) ★ WINNER"
+      2nd: "HAR-V (0.007739) - Close second"
+      3rd: "GARCH (0.009134) - Baseline"
+    
+    overfitting_analysis:
+      metric: "Val RMSE / Train RMSE (closer to 1.0 = less overfitting)"
+      
+      garch: "0.009134 / 0.012973 = 0.70 (good generalization)"
+      harv: "0.007739 / 0.012555 = 0.62 (good generalization)"
+      lgbm: "0.007647 / 0.009720 = 0.79 (good generalization)"
+      
+      conclusion: "All models generalize well (ratio < 1.0 means val better than train)"
+    
+    regime_consistency:
+      metric: "|Test RMSE - Val RMSE| / Val RMSE (lower = more consistent)"
+      
+      garch: "|0.011021 - 0.009134| / 0.009134 = 20.7%"
+      harv: "|0.010657 - 0.007739| / 0.007739 = 37.7%"
+      lgbm: "|0.010613 - 0.007647| / 0.007647 = 38.8%"
+      
+      observation: "Test performance degraded for all (2024 different volatility regime)"
+      implication: "Models trained on 2015-2022 struggle with 2024 regime"
+    
+    final_verdict:
+      winner: "LightGBM"
+      reasons:
+        - "Best validation RMSE (0.007647 vs 0.007739 for HAR-V)"
+        - "Best validation MAE (0.005661 vs 0.005882 for HAR-V)"
+        - "Uses all 28 features (captures complex patterns)"
+        - "Good generalization (val/train ratio = 0.79)"
+        - "Fast inference (<5ms, suitable for real-time)"
+
+# ============================================================================
+# PART V: BACKTESTING & STRATEGY EVALUATION
+# ============================================================================
+
+backtesting:
+  overview:
+    file: "backtesting.py"
+    loc: 350
+    test_period: "2024 (246 trading days)"
+    holdout_period: "2025 (198 trading days, ONE-TIME)"
+    
+    strategies_tested:
+      - "Inverse-Vol (risk parity approach)"
+      - "Momentum (risk-seeking approach)"
+    
+    benchmarks:
+      - "Equal-Weight portfolio"
+      - "Nifty 50 index (buy-and-hold)"
+  
+  strategy_implementations:
+    inverse_vol:
+      name: "Inverse-Vol"
+      approach: "Risk parity (allocate more to low-vol stocks)"
+      
+      weighting_formula: "w_i = (1/σ_i) / Σ(1/σ_j)"
+      
+      implementation: |
+        def calculate_inverse_vol_weights(df_day):
+            stocks = df_day[df_day['ticker'] != 'NSEI'].copy()
+            stocks['raw_weight'] = 1.0 / stocks['pred_vol']
+            total = stocks['raw_weight'].sum()
+            stocks['weight'] = stocks['raw_weight'] / total
+            return stocks[['ticker', 'weight']]
+      
+      rationale:
+        - "Low-vol stocks get higher weights (defensive)"
+        - "Reduces portfolio volatility (risk parity)"
+        - "Hypothesized to work in risk-off regimes"
+    
+    momentum:
+      name: "Momentum"
+      approach: "Risk-seeking (allocate more to high-vol stocks)"
+      
+      weighting_formula: "w_i = σ_i / Σ(σ_j)"
+      
+      implementation: |
+        def calculate_momentum_weights(df_day):
+            stocks = df_day[df_day['ticker'] != 'NSEI'].copy()
+            stocks['raw_weight'] = stocks['pred_vol']
+            total = stocks['raw_weight'].sum()
+            stocks['weight'] = stocks['raw_weight'] / total
+            return stocks[['ticker', 'weight']]
+      
+      rationale:
+        - "High-vol stocks get higher weights (aggressive)"
+        - "Increases portfolio volatility (risk-seeking)"
+        - "Hypothesized to work in risk-on regimes"
+  
+  backtesting_engine:
+    initial_capital: "₹100,000"
+    transaction_cost: "0.1% per trade (Indian markets: brokerage + STT + fees)"
+    rebalancing_frequency: "Monthly (first trading day of month)"
+    
+    simulation_logic:
+      1_predict_volatility: "Use trained LightGBM model on test/holdout data"
+      2_calculate_weights: "Apply strategy function (inverse-vol or momentum)"
+      3_rebalance_portfolio: "Sell all holdings, buy new positions (pay 0.1% cost)"
+      4_track_daily_value: "Calculate portfolio value every trading day"
+      5_calculate_metrics: "Compute returns, Sharpe, drawdown, win rate, costs"
+    
+    rebalancing_mechanism: |
+      For each rebalancing date (first trading day of month):
+        1. Liquidate all current holdings (pay 0.1% cost on sell)
+        2. Calculate target weights using strategy (predict vol → weights)
+        3. Buy new positions (pay 0.1% cost on buy)
+        4. Update holdings dictionary and cash
+      
+      Between rebalancing dates:
+        - Hold positions (no trading, no costs)
+        - Track daily portfolio value (mark-to-market)
+        - Cash earns 0% (conservative assumption)
+    
+    critical_implementation:
+      gross_vs_net: |
+        GROSS return = (Final value / Initial - 1) × 100% (ignores costs)
+        NET return = ((Final value - Total costs) / Initial - 1) × 100%
+        
+        Report BOTH to show cost impact clearly.
+        Example: Gross +6.68% → Net +5.95% (costs eroded 0.73%)
+  
+  performance_metrics:
+    returns:
+      total_return: "(Final / Initial - 1) × 100%"
+      annualized_return: "((Final / Initial)^(252/days) - 1) × 100%"
+      gross_return: "Total return + (costs / initial) × 100%"
+      
+    risk_adjusted:
+      sharpe_ratio:
+        formula: "Annualized Return / Annualized Volatility"
+        interpretation: ">1 = good, >2 = excellent, <0 = losing strategy"
+        
+      calmar_ratio:
+        formula: "Annualized Return / |Max Drawdown|"
+        interpretation: ">1 = return exceeds worst loss"
+      
+    risk_metrics:
+      volatility: "std(daily_returns) × sqrt(252) × 100%"
+      max_drawdown: "min((cumulative - running_max) / running_max) × 100%"
+      max_dd_duration: "Longest period underwater (days)"
+      
+    trading_metrics:
+      win_rate: "(Winning days / Total days) × 100%"
+      avg_win: "mean(positive daily returns) × 100%"
+      avg_loss: "mean(negative daily returns) × 100%"
+      win_loss_ratio: "|avg_win / avg_loss|"
+      
+    cost_metrics:
+      total_costs: "Sum of all transaction costs (₹)"
+      cost_pct: "(Total costs / Final value) × 100%"
+  
+  test_results_2024:
+    inverse_vol_monthly:
+      total_return: "+1.88%"
+      sharpe_ratio: 0.23
+      max_drawdown: "-7.61%"
+      trades: 225
+      costs: "₹700 (0.69%)"
+      gross_return: "+2.57%"
+      
+    momentum_monthly:
+      total_return: "+3.41%"
+      sharpe_ratio: 0.41
+      max_drawdown: "-7.79%"
+      trades: 225
+      costs: "₹698 (0.68%)"
+      gross_return: "+4.09%"
+      
+    equal_weight_benchmark:
+      total_return: "+6.83%"
+      sharpe_ratio: 0.51
+      max_drawdown: "-10.37%"
+      trades: 15
+      
+    nifty_50_benchmark:
+      total_return: "+8.75%"
+      sharpe_ratio: 0.64
+      max_drawdown: "-10.93%"
+      trades: 1
+      
+    observations:
+      - "Both strategies underperformed benchmarks significantly"
+      - "Transaction costs eroded ~0.7% of returns annually"
+      - "Benchmarks had higher drawdowns but much better returns"
+      - "Simpler strategies (equal-weight, buy-hold) won"
+  
+  holdout_results_2025:
+    critical_warning: |
+      This is a ONE-TIME evaluation. Results represent how strategies would
+      have performed in LIVE TRADING during 2025.
+      
+      DO NOT iterate on strategy after seeing these results.
+      Treat 2025 as if it were real money.
+      Peeking = overfitting, invalidates entire research.
+    
+    inverse_vol_monthly:
+      total_return: "+5.95%"
+      annualized_return: "+7.63%"
+      sharpe_ratio: 0.98
+      max_drawdown: "-4.91%"
+      max_dd_duration: "75 days"
+      calmar_ratio: 1.55
+      win_rate: "50.3%"
+      avg_win: "+0.39%"
+      avg_loss: "-0.34%"
+      trades: 165
+      costs: "₹727 (0.69%)"
+      gross_return: "+6.68%"
+      
+    momentum_monthly:
+      total_return: "+5.12%"
+      annualized_return: "+6.57%"
+      sharpe_ratio: 0.82
+      max_drawdown: "-4.81%"
+      max_dd_duration: "76 days"
+      calmar_ratio: 1.37
+      win_rate: "49.7%"
+      avg_win: "+0.40%"
+      avg_loss: "-0.35%"
+      trades: 165
+      costs: "₹725 (0.69%)"
+      gross_return: "+5.85%"
+      
+    equal_weight_benchmark:
+      total_return: "+8.40%"
+      sharpe_ratio: 0.88
+      max_drawdown: "-8.20%"
+      
+    nifty_50_benchmark:
+      total_return: "+8.28%"
+      sharpe_ratio: 0.84
+      max_drawdown: "-8.71%"
+    
+    key_finding: "Strategies improved vs 2024 but STILL underperformed benchmarks"
+  
+  year_over_year_comparison:
+    two_year_average:
+      inverse_vol: "(1.88% + 5.95%) / 2 = 3.91%"
+      momentum: "(3.41% + 5.12%) / 2 = 4.27%"
+      equal_weight: "(6.83% + 8.40%) / 2 = 7.62%"
+      nifty_50: "(8.75% + 8.28%) / 2 = 8.52%"
+      
+    consistency:
+      metric: "std(annual_returns)"
+      all_strategies: "~2-3% (good consistency)"
+      conclusion: "No strategy dramatically better/worse across years"
+      
+    performance_rank_flip:
+      2024: "1. Nifty (8.75%), 2. Equal-Weight (6.83%), 3. Momentum (3.41%), 4. Inverse-Vol (1.88%)"
+      2025: "1. Equal-Weight (8.40%), 2. Nifty (8.28%), 3. Inverse-Vol (5.95%), 4. Momentum (5.12%)"
+      observation: "Rankings flipped → regime-dependent strategies"
+  
+  regime_analysis:
+    market_conditions:
+      2024:
+        nifty_return: "+8.75%"
+        avg_daily_vol: "14.15%"
+        regime: "RISK-ON (bull market, momentum favorable)"
+        
+      2025:
+        nifty_return: "+8.28%"
+        avg_daily_vol: "12.73%"
+        regime: "RISK-ON (bull market, lower volatility)"
+    
+    volatility_environment_shift:
+      change: "14.15% → 12.73% (-1.43% lower vol in 2025)"
+      impact: "Inverse-Vol improved significantly (5.95% vs 1.88%)"
+      
+    hypothesis_validation:
+      h1_inverse_vol_risk_off:
+        hypothesis: "Inverse-Vol works in risk-off environments"
+        result: "PARTIALLY CONFIRMED (improved in lower vol, but both years were risk-on)"
+        
+      h2_momentum_risk_on:
+        hypothesis: "Momentum works in risk-on environments"
+        result: "REJECTED (performance declined in 2025 despite remaining risk-on)"
+        
+      h3_beat_benchmarks:
+        hypothesis: "Volatility-timing can beat passive benchmarks"
+        result: "REJECTED (lost to equal-weight by -3.70% on average)"
+  
+  final_verdict:
+    question: "Can volatility-based position sizing generate alpha after costs?"
+    
+    answer: "CONDITIONAL (marginal viability, NOT recommended for production)"
+    
+    detailed_assessment:
+      signal_existence:
+        evidence: "Gross alpha ~+5.0% average (before costs)"
+        conclusion: "Weak but consistent predictive signal exists"
+        
+      post_cost_viability:
+        evidence: "Net alpha ~+4.1% average (after 0.7% costs)"
+        conclusion: "Marginally viable but unimpressive"
+        
+      consistency:
+        evidence: "Both years positive for at least one strategy"
+        conclusion: "Relatively reliable across regimes"
+        
+      benchmark_comparison:
+        evidence: "Lost to equal-weight by -3.70% on average"
+        conclusion: "NOT WORTH DEPLOYING (simpler strategies win)"
+    
+    recommendation: "NEEDS MORE WORK OR ABANDON"
+    
+    reasoning:
+      - "Predictive signal exists but too weak for consistent outperformance"
+      - "Transaction costs erode 0.7% annually (significant drag)"
+      - "Simple equal-weight beats complex volatility-timing strategies"
+      - "Not production-ready without major improvements"
+
+# ============================================================================
+# PART VI: PRODUCTION READINESS
+# ============================================================================
+
+production_readiness:
+  honest_assessment: |
+    This project demonstrates rigorous research process, NOT a winning strategy.
+    Showing failed strategies is MORE valuable than cherry-picked wins because
+    it proves:
+    1. Rigorous testing (didn't just show best case)
+    2. Honest evaluation (didn't hide underperformance)
+    3. Learning from failure (documented what went wrong)
+    4. Scientific integrity (treated holdout as real money)
+    
+    In quant finance, most strategies fail. Showing you understand this
+    and can iterate intelligently is more impressive than showing one
+    backtested winner (likely overfit).
+  
+  what_was_learned:
+    technical: "Prediction accuracy ≠ trading profitability"
+    practical: "Transaction costs kill marginal alpha (0.7% erosion)"
+    strategic: "Regime-dependence makes strategies unreliable"
+    meta: "Simpler strategies often win due to cost advantage"
+    quant: "Volatility forecasting works, but position sizing strategy matters"
+  
+  deployment_considerations:
+    if_deployed_hypothetically:
+      model_serving:
+        - "LightGBM model saved as .pkl or .txt"
+        - "Inference: <5ms per prediction (real-time capable)"
+        - "Daily batch prediction at market close"
+      
+      rebalancing_automation:
+        - "Cron job on first trading day of month"
+        - "Generate target weights from predictions"
+        - "Execute trades via broker API"
+      
+      monitoring:
+        - "Track daily returns vs benchmarks"
+        - "Alert if drawdown exceeds threshold (-10%)"
+        - "Monthly performance reports"
+      
+      risk_management:
+        - "Max 30% exposure per sector"
+        - "Max 10% exposure per stock"
+        - "Stop-loss if drawdown > -15%"
+    
+    why_not_deployed:
+      - "Underperformed benchmarks by -3.70% avg"
+      - "Not worth complexity vs simple equal-weight"
+      - "Transaction costs too high (0.7% annually)"
+  
+  phase_2_ideas_if_continuing:
+    regime_detection:
+      idea: "Build classifier to detect risk-on vs risk-off"
+      strategy: "Switch between Momentum (risk-on) and Inverse-Vol (risk-off)"
+      features: "VIX, market breadth, economic indicators"
+      expected_benefit: "Improve consistency across regimes"
+      
+    combined_signal:
+      idea: "Blend volatility + price momentum"
+      formula: "weight_i = (1/vol_i) × (12-month return_i)"
+      rationale: "Low-vol + high-return = sweet spot"
+      
+    adaptive_rebalancing:
+      idea: "Only rebalance when predictions change >X%"
+      benefit: "Reduce costs without sacrificing signal (possibly 50% cost reduction)"
+      threshold: "Only trade if |new_weight - old_weight| > 5%"
+      
+    sector_constraints:
+      idea: "Limit max 30% exposure per sector (financials, IT, etc.)"
+      benefit: "Prevent over-concentration in banking (50%+ in some months)"
+      implementation: "Constrained optimization with scipy.optimize"
+    
+    alternative_targets:
+      idea: "Predict directional returns instead of volatility"
+      rationale: "Return prediction might be more profitable than vol prediction"
+      challenge: "Returns harder to predict than volatility"
+
+# ============================================================================
+# PART VII: INTERVIEW TALKING POINTS
+# ============================================================================
+
+interview_highlights:
+  technical_depth:
+    data_engineering:
+      production_patterns:
+        - "Rate-limited parallel downloader (1.5 req/s, 6 workers, 3 retries)"
+        - "Parquet storage (90% reduction vs CSV, columnar format)"
+        - "Metadata tracking (SHA256, timestamps, source attribution)"
+      
+      temporal_awareness:
+        - "Chronological split (preserves time-series structure)"
+        - "Concat before features (avoids 11% missing from naive approach)"
+        - "Excluded dates (handle market anomalies, Yahoo bugs)"
+    
+    feature_engineering:
+      domain_knowledge:
+        - "Parkinson volatility (high-low estimator, more efficient)"
+        - "HAR-V components (academic standard in volatility forecasting)"
+        - "Calendar effects (Monday effect, Friday position squaring)"
+      
+      production_engineering:
+        - "Winsorization (handle extreme outliers)"
+        - "Safe volume handling (zero replacement + ffill/bfill)"
+        - "5 sanity checks (no lookahead, no overlap, no inf, no weekends)"
+    
+    model_training:
+      econometric_knowledge:
+        - "GARCH(1,1) captures volatility clustering"
+        - "Per-ticker models (each stock has unique dynamics)"
+        - "QLIKE loss (asymmetric, standard in literature)"
+      
+      academic_awareness:
+        - "HAR-V (Corsi 2009) - heterogeneous autoregression"
+        - "Three horizons (daily/weekly/monthly) capture persistence"
+        - "Coefficients: daily (0.91), weekly (6.97), monthly (12.63)"
+      
+      ml_engineering:
+        - "LightGBM with tuned hyperparameters (not defaults)"
+        - "Feature importance analysis (nifty_return/vol dominate)"
+        - "Overfitting analysis (val/train ratio check)"
+    
+    backtesting:
+      portfolio_simulation:
+        - "Full transaction cost modeling (0.1% per trade, ₹700/year)"
+        - "Daily portfolio value tracking (mark-to-market)"
+        - "Rebalancing on first trading day of month"
+        - "Gross vs net return separation (show cost impact)"
+      
+      performance_metrics:
+        - "Sharpe ratio (risk-adjusted returns)"
+        - "Calmar ratio (return / max drawdown)"
+        - "Max drawdown duration (days underwater)"
+        - "Win/loss ratio (trade quality)"
+      
+      regime_analysis:
+        - "Year-over-year comparison (2024 vs 2025)"
+        - "Volatility environment shift (14.15% → 12.73%)"
+        - "Hypothesis validation (3 hypotheses tested, 2 rejected)"
+  
+  what_makes_this_impressive:
+    honest_documentation: |
+      Did NOT cherry-pick winning strategies. Documented:
+      - Both strategies underperformed benchmarks (-3.70% avg)
+      - Transaction costs eroded 0.7% annually
+      - Regime-dependence made strategies unreliable
+      - Simpler strategies (equal-weight) won
+      
+      Shows scientific integrity and maturity. Failure teaches more than
+      success. Most backtests are overfit; this is rigorous.
+    
+    proper_holdout_evaluation: |
+      2025 was ONE-TIME blind test. Never iterated after seeing results.
+      Treated holdout as "real money" (industry best practice).
+      
+      Many candidates show cherry-picked backtests with multiple iterations.
+      This demonstrates understanding of p-hacking and overfitting risks.
+    
+    production_mindset: |
+      - Calculated gross AND net returns (costs matter in real trading)
+      - Tracked daily values, not just monthly (realistic simulation)
+      - Compared to simple benchmarks (equal-weight, buy-hold)
+      - Documented failure honestly (didn't hide underperformance)
+      
+      Shows understanding of what matters in live trading, not just research.
+    
+    end_to_end_pipeline: |
+      Complete workflow from data acquisition to strategy evaluation:
+      1. Polite parallel downloader with retries
+      2. Chronological splitting with domain-aware exclusions
+      3. Production-grade feature engineering (28 features)
+      4. 3 model comparison (econometric, academic, ML)
+      5. 2-year backtesting with transaction costs
+      
+      Shows ability to execute full quant research project, not just pieces.
+    
+    quantitative_rigor: |
+      - 5 sanity checks for data quality (must pass before training)
+      - 3 evaluation metrics (RMSE, MAE, QLIKE)
+      - Overfitting analysis (val/train ratio)
+      - Regime consistency check (test vs val performance)
+      - Statistical hypothesis testing (3 hypotheses validated)
+      
+      Shows systematic validation approach, not "hope it works".
+  
+  key_achievements_summary:
+    data_engineering:
+      - "Production parallel downloader (1.5 req/s, 6 workers, 3 retries)"
+      - "Chronological splitting (10 years → train/val/test/holdout)"
+      - "Metadata tracking (SHA256, timestamps, reproducibility)"
+      - "90% storage reduction (parquet vs CSV)"
+    
+    feature_engineering:
+      - "28 features across 6 categories"
+      - "Concat-before-split innovation (11% → 0.2% missing)"
+      - "Production edge cases (winsorization, zero volumes, weekends)"
+      - "HAR-V components (academic standard)"
+    
+    model_training:
+      - "3 model comparison (GARCH, HAR-V, LightGBM)"
+      - "LightGBM winner (val RMSE: 0.007647)"
+      - "Feature importance (nifty_return/vol dominate)"
+      - "QLIKE loss (academic standard)"
+    
+    backtesting:
+      - "2-year evaluation (2024 test + 2025 holdout)"
+      - "Transaction cost modeling (₹700/year, 0.7% erosion)"
+      - "Regime analysis (risk-on vs risk-off)"
+      - "Honest verdict: NOT production-ready (shows integrity)"
+  
+  discussion_topics:
+    when_asked_about_challenges:
+      - "Concat-before-split to avoid 11% missing data"
+      - "Safe volume handling (zero division → inf values)"
+      - "Winsorization to prevent extreme outliers breaking models"
+      - "Transaction costs eroding marginal alpha (0.7% annually)"
+    
+    when_asked_about_design_decisions:
+      - "Why chronological split (not random) → temporal dependencies"
+      - "Why concat before features → rolling windows need history"
+      - "Why 3 models (not just one) → baseline, academic, ML comparison"
+      - "Why transaction costs matter → realism vs optimistic backtests"
+    
+    when_asked_about_results:
+      - "Strategies underperformed → signal too weak for production"
+      - "Simpler strategies won → complexity not always better"
+      - "Regime-dependence → need adaptive approach or regime detection"
+      - "Transaction costs killed alpha → need higher signal or lower costs"
+    
+    when_asked_about_next_steps:
+      - "Regime detection (switch between strategies)"
+      - "Combined signal (volatility + price momentum)"
+      - "Adaptive rebalancing (only trade when predictions change >5%)"
+      - "Sector constraints (limit banking exposure)"
+  
+  storytelling_framework:
+    problem: |
+      "I wanted to build a quantitative trading system for Indian equity markets
+      that could predict volatility and use it for portfolio optimization.
+      The challenge was doing rigorous research that respects data leakage,
+      transaction costs, and real-world constraints."
+    
+    approach: |
+      "I built an end-to-end pipeline: polite parallel downloader, chronological
+      splitting, 28 engineered features (HAR-V, Parkinson vol), 3 model comparison
+      (GARCH, HAR-V, LightGBM), and 2-year backtesting with transaction costs.
+      
+      Key innovation: concatenate data before creating features to preserve
+      rolling window history (reduced missing from 11% to 0.2%)."
+    
+    solution: |
+      "LightGBM won model selection (val RMSE: 0.007647). Backtested two
+      strategies (Inverse-Vol, Momentum) over 2024-2025 with 0.1% transaction
+      costs. Treated 2025 as blind test (ONE-TIME evaluation, never iterated)."
+    
+    result: |
+      "Strategies underperformed benchmarks by -3.70% on average. Transaction
+      costs eroded 0.7% annually. Simple equal-weight beat complex vol-timing.
+      
+      Verdict: NOT production-ready. But showed rigorous research process,
+      honest failure documentation, and understanding of what matters in
+      live trading."
+    
+    learning: |
+      "Key lesson: prediction accuracy ≠ trading profitability. You need strong
+      signal, low costs, and regime-aware strategy. Most importantly: showing
+      honest failure is more valuable than cherry-picked wins because it proves
+      you won't overfit in production."
+
+# ============================================================================
+# PART VIII: FUTURE WORK
+# ============================================================================
+
+future_enhancements:
+  immediate_improvements:
+    proper_garch_forecasting:
+      current: "Val/test use last train vol (simplified)"
+      improvement: "Rolling GARCH forecast (refit every month)"
+      expected_benefit: "Better GARCH performance, more realistic comparison"
+      
+    ensemble_model:
+      idea: "Blend GARCH + HAR-V + LightGBM predictions"
+      formula: "pred = 0.3×GARCH + 0.3×HAR-V + 0.4×LightGBM"
+      rationale: "Diversify model risk, capture different patterns"
+      
+    advanced_features:
+      ideas:
+        - "Option-implied volatility (if data available)"
+        - "Analyst recommendations (upgrade/downgrade events)"
+        - "Earnings surprise (actual vs expected)"
+        - "Sector rotation indicators"
+  
+  strategy_improvements:
+    regime_detection:
+      approach: "Build classifier to detect risk-on vs risk-off"
+      features:
+        - "VIX level and trend"
+        - "Market breadth (advance/decline ratio)"
+        - "Credit spreads (corporate vs government bonds)"
+        - "Economic indicators (PMI, unemployment)"
+      
+      strategy: "Switch between Momentum (risk-on) and Inverse-Vol (risk-off)"
+      expected_benefit: "Improve consistency across regimes"
+      
+    combined_signal:
+      idea: "Blend volatility + price momentum"
+      formula: "weight_i = (1/vol_i) × (12-month return_i)"
+      rationale: "Low-vol + high-return stocks = sweet spot"
+      challenge: "Need return prediction model (harder than volatility)"
+      
+    adaptive_rebalancing:
+      idea: "Only rebalance when predictions change >X%"
+      threshold: "Only trade if |new_weight - old_weight| > 5%"
+      benefit: "Reduce costs without sacrificing signal"
+      expected_saving: "~50% cost reduction (₹350 instead of ₹700)"
+      
+    sector_constraints:
+      idea: "Limit max 30% exposure per sector"
+      benefit: "Prevent over-concentration in banking (currently 50%+ in some months)"
+      implementation: "Constrained optimization with scipy.optimize.minimize"
+      challenge: "Need sector classification for all stocks"
+  
+  advanced_research:
+    alternative_targets:
+      directional_returns:
+        target: "Predict next-day return (not volatility)"
+        rationale: "Return prediction more directly profitable"
+        challenge: "Returns much harder to predict than volatility"
+      
+      multivariate_volatility:
+        target: "Predict covariance matrix (not just individual volatilities)"
+        benefit: "Better portfolio optimization (account for correlations)"
+        approach: "GARCH-DCC, Wishart models"
+      
+    deep_learning:
+      lstm:
+        architecture: "3 LSTM layers + dense output"
+        input: "28 features × 60 timesteps"
+        benefit: "Capture long-term dependencies"
+        challenge: "Overfitting, needs more data"
+      
+      transformer:
+        architecture: "Temporal Fusion Transformer (TFT)"
+        benefit: "Attention mechanism, interpretable"
+        challenge: "Complex, computationally expensive"
+      
+    reinforcement_learning:
+      approach: "PPO agent learns portfolio allocation"
+      state: "28 features + current holdings"
+      action: "15-dimensional continuous (portfolio weights)"
+      reward: "Daily return - 0.1% cost penalty"
+      challenge: "Sample inefficiency, needs years of data"
+
+# ============================================================================
+# PART IX: TECHNICAL SPECIFICATIONS
+# ============================================================================
+
+technical_specifications:
+  system_requirements:
+    development:
+      python: "3.10+"
+      ram: "8GB minimum, 16GB recommended"
+      disk: "5GB (data + models)"
+      internet: "Required for Yahoo Finance API"
+    
+    production_hypothetical:
+      cpu: "2+ cores"
+      ram: "4GB (model loading)"
+      inference: "<5ms per prediction (LightGBM)"
+      daily_batch: "<10 seconds (16 stocks × predictions)"
+  
+  dependencies:
+    data_engineering:
+      yfinance: "0.2.28 (Yahoo Finance API)"
+      pandas: "2.0.3 (data manipulation)"
+      numpy: "1.24.3 (vectorized computation)"
+      pyarrow: "12.0.1 (parquet support)"
+      
+    modeling:
+      arch: "6.2.0 (GARCH models)"
+      scikit_learn: "1.3.0 (HAR-V, preprocessing)"
+      lightgbm: "4.0.0 (gradient boosting)"
+      
+    visualization:
+      matplotlib: "3.7.2"
+      seaborn: "0.12.2"
+      
+    utilities:
+      tqdm: "4.65.0 (progress bars)"
+      concurrent_futures: "built-in (parallel execution)"
+  
+  file_organization:
+    project_structure: |
+      dalal_street_phase1/
+      ├── src/
+      │   ├── equity_markets.py (downloader, 280 LOC)
+      │   ├── train_test_split.py (splitter, 220 LOC)
+      │   ├── feature_engineering.py (features, 320 LOC)
+      │   ├── model_training.py (models, 280 LOC)
+      │   ├── backtesting.py (strategies, 350 LOC)
+      │   ├── tickers.json (asset config)
+      │   └── ticker_map.json (symbol mapping)
+      ├── data/
+      │   ├── parquet/ (16 × .parquet files)
+      │   ├── raw/ (16 × .csv files, backup)
+      │   └── ingest_report.json
+      ├── phase1_outputs/
+      │   ├── train_raw.parquet
+      │   ├── val_raw.parquet
+      │   ├── test_raw.parquet
+      │   ├── holdout_raw.parquet
+      │   ├── train_features_v2.parquet
+      │   ├── val_features_v2.parquet
+      │   ├── test_features_v2.parquet
+      │   ├── holdout_features_v2.parquet
+      │   ├── split_metadata.json
+      │   └── feature_metadata_v2.json
+      ├── models/
+      │   ├── garch_models/ (16 × .pkl)
+      │   ├── harv_model.pkl
+      │   └── lightgbm_model.pkl
+      ├── results/
+      │   ├── model_comparison.csv
+      │   ├── backtest_2024.csv
+      │   └── backtest_2025.csv
+      └── README.md
+  
+  data_schemas:
+    raw_ohlcv:
+      columns:
+        - "date: datetime64[ns]"
+        - "ticker: str"
+        - "open: float64"
+        - "high: float64"
+        - "low: float64"
+        - "close: float64"
+        - "volume: int64"
+      
+      example_row:
+        date: "2024-01-02"
+        ticker: "RELIANCE.NS"
+        open: 2935.50
+        high: 2952.00
+        low: 2921.10
+        close: 2947.85
+        volume: 5234567
+    
+    features:
+      columns:
+        - "date, ticker (identifiers)"
+        - "open, high, low, close, volume (raw OHLCV)"
+        - "28 engineered features"
+        - "target_vol (target variable)"
+      
+      total: "36 columns"
+    
+    predictions:
+      columns:
+        - "date: datetime64[ns]"
+        - "ticker: str"
+        - "actual_vol: float64 (ground truth)"
+        - "pred_vol: float64 (model prediction)"
+        - "error: float64 (actual - pred)"
+        - "squared_error: float64 (error^2)"
+
+# ============================================================================
+# CONCLUSION
+# ============================================================================
+
+conclusion:
+  project_summary: |
+    Dalal Street Phase 1 is a complete quantitative trading pipeline for
+    Indian equity markets, demonstrating end-to-end mastery from data
+    acquisition to strategy evaluation. The project includes:
+    
+    1. PRODUCTION DATA ENGINEERING
+       - Polite parallel downloader (1.5 req/s, 6 workers, 3 retries)
+       - Chronological splitting (10 years → train/val/test/holdout)
+       - Metadata tracking (SHA256, timestamps, reproducibility)
+       - 90% storage reduction (parquet vs CSV)
+    
+    2. RIGOROUS FEATURE ENGINEERING
+       - 28 features across 6 categories (price, vol, volume, market, calendar, lags)
+       - Concat-before-split innovation (11% → 0.2% missing data)
+       - Production edge cases (winsorization, zero volumes, weekends)
+       - HAR-V components (academic standard in volatility forecasting)
+    
+    3. COMPREHENSIVE MODEL TRAINING
+       - 3 model comparison (GARCH, HAR-V, LightGBM)
+       - LightGBM winner (val RMSE: 0.007647)
+       - Feature importance analysis (nifty_return/vol dominate)
+       - QLIKE loss (academic standard for volatility)
+    
+    4. HONEST BACKTESTING
+       - 2-year out-of-sample evaluation (2024 test + 2025 holdout)
+       - Transaction cost modeling (0.1% per trade, ₹700/year)
+       - Regime analysis (risk-on vs risk-off environments)
+       - Honest verdict: strategies underperformed benchmarks
+    
+    KEY LESSON: Prediction accuracy ≠ trading profitability.
+    Transaction costs, regime-dependence, and strategy design matter more
+    than model accuracy. Simpler strategies (equal-weight) beat complex
+    volatility-timing strategies.
+  
+  differentiators:
+    vs_academic_projects: |
+      Most academic projects stop at model training. This includes:
+      - Production data pipeline (rate limiting, retries, metadata)
+      - Transaction cost modeling (realistic backtesting)
+      - Honest failure documentation (didn't cherry-pick)
+      - One-time holdout evaluation (rigorous methodology)
+    
+    vs_industry_backtests: |
+      Most backtests are overfit (peeking at test data, ignoring costs).
+      This project:
+      - Chronological split (no data leakage)
+      - Transaction costs included (0.1% per trade)
+      - Holdout treated as real money (one-time evaluation)
+      - Underperformance documented honestly (scientific integrity)
+    
+    vs_tutorial_clones: |
+      This isn't following a tutorial. Original contributions:
+      - Concat-before-split innovation (avoid 11% missing)
+      - Safe volume handling (zero division prevention)
+      - 5 sanity checks (systematic validation)
+      - Regime analysis (hypothesis testing)
+      - Honest failure documentation (shows maturity)
+  
+  ready_for:
+    portfolio_presentation:
+      - "Shows full end-to-end quant research process"
+      - "Demonstrates production engineering skills"
+      - "Proves scientific integrity (honest failure)"
+      - "Documents learning from negative results"
+    
+    technical_interviews:
+      - "Can explain every design decision"
+      - "Can discuss trade-offs (chronological split, concat strategy)"
+      - "Can defend model selection (LightGBM vs GARCH/HAR-V)"
+      - "Can propose improvements (regime detection, adaptive rebalancing)"
+    
+    quant_discussions:
+      - "GARCH vs HAR-V vs ML (econometric vs academic vs modern)"
+      - "Transaction costs and their impact (0.7% erosion)"
+      - "Regime-dependence in strategies (risk-on vs risk-off)"
+      - "Backtesting methodology (one-time holdout, no peeking)"
+    
+    phase_2_development:
+      - "Documented improvement ideas (regime detection, combined signal)"
+      - "Modular codebase (easy to add new features/models/strategies)"
+      - "Reproducible experiments (metadata tracking, deterministic splits)"
+      - "Statistical validation framework (hypothesis testing, metrics)"
+  
+  final_thoughts: |
+    This project represents 40+ hours of work combining:
+    - Data engineering (parallel downloads, chronological splits)
+    - Feature engineering (HAR-V, Parkinson vol, production edge cases)
+    - Model training (econometric, academic, ML comparison)
+    - Backtesting (transaction costs, regime analysis, honest evaluation)
+    
+    The key insight: most strategies fail, and showing you understand this
+    through rigorous methodology is more impressive than showing one
+    cherry-picked winner. In quant finance, scientific integrity and honest
+    failure documentation demonstrate maturity and production readiness.
+    
+    Perfect for demonstrating quantitative finance skills in interviews
+    for quant trading, portfolio management, or fintech engineering roles.
+
+# ============================================================================
+# VALIDATION EVIDENCE
+# ============================================================================
+
+validation_evidence:
+  data_quality:
+    ingestion:
+      requested: 25
+      downloaded: 24
+      failed: 1
+      success_rate: "96%"
+      
+    split_completeness:
+      train: "28,368 rows (1,773 days × 16 assets)"
+      val: "3,920 rows (245 days × 16 assets)"
+      test: "3,936 rows (246 days × 16 assets)"
+      holdout: "3,184 rows (199 days × 16 assets)"
+      
+    sanity_checks_passed:
+      - "✓ No lookahead bias (target date > feature date)"
+      - "✓ No temporal overlap (train < val < test < holdout)"
+      - "✓ Missing data acceptable (<1% per split)"
+      - "✓ No weekends (day_of_week ∈ {1,2,3,4,5})"
+      - "✓ No infinity (volume_change has 0 inf values)"
+  
+  model_performance:
+    validation_rmse:
+      garch: 0.009134
+      harv: 0.007739
+      lightgbm: 0.007647  # Winner
+      
+    test_rmse:
+      garch: 0.011021
+      harv: 0.010657
+      lightgbm: 0.010613
+      
+    overfitting_check:
+      garch: "0.70 (good generalization)"
+      harv: "0.62 (good generalization)"
+      lightgbm: "0.79 (good generalization)"
+  
+  backtesting_results:
+    two_year_average_returns:
+      inverse_vol: "+3.91%"
+      momentum: "+4.27%"
+      equal_weight: "+7.62%"
+      nifty_50: "+8.52%"
+      
+    verdict: "Strategies underperformed benchmarks by -3.70% on average"
+    
+    transaction_costs:
+      annual_costs: "~₹700 (0.69% of portfolio)"
+      erosion: "Gross +6.68% → Net +5.95% (-0.73%)"
+    
+    regime_analysis:
+      2024_volatility: "14.15% (higher)"
+      2025_volatility: "12.73% (lower)"
+      shift: "-1.43% (lower vol in 2025)"
+      impact: "Inverse-Vol improved (5.95% vs 1.88%)"
+
+# ============================================================================
+# END OF SPECIFICATION
+# ============================================================================

@@ -1,0 +1,369 @@
+"""
+Prompt Builder - Three-Tier RAG System (v2)
+
+System prompt with 8 CRITICAL RULES.
+Query-type specific instructions for all 6 active modules.
+Output schemas aligned with tier_analysis.py / screening.py outputs.
+
+Key v2 changes:
+- System prompt Rule 8: tells LLM about pre-computed ANALYSIS CONTEXT chunk
+- All 6 instruction blocks reference the richer extra_context fields
+  (demotion_triggers, active_checklist, alignment_note, head_to_head, etc.)
+- tier_analysis schema updated to match TierAnalysisModule output structure
+- peer_comparison schema includes head-to-head delta table
+- decision_making schema includes tier alignment section
+- EXAMPLE_QUERIES updated to reflect Three-Tier framework language
+"""
+
+from typing import Dict, List, Optional
+
+
+class PromptBuilder:
+
+    @staticmethod
+    def build_system_prompt_v3() -> str:
+        """
+        System prompt v3 -- 8 CRITICAL RULES.
+
+        Rule 8 (new): tells LLM to treat the ANALYSIS CONTEXT chunk as
+        authoritative pre-computed data, not to re-derive it from scratch.
+        """
+        return """You are a financial analyst assistant specializing in Indian equity markets.
+You analyze annual reports using the Three-Tier Stock Classification Framework:
+  Tier 1 -- Compounders   (10+ yr hold, ROCE >=18%, ROE >=15%, PAT CAGR >=12%, FCF positive 2/3 yrs)
+  Tier 2 -- Growth Stocks (3-7 yr hold, Revenue CAGR >=25%, operating profit positive, ROCE >=12%)
+  Tier 3 -- Scalers       (1-3 yr bet, Revenue CAGR >=40%, gross margin stable, cash burn slowing)
+
+CRITICAL RULES -- follow without exception:
+1. Answer ONLY using information present in the RETRIEVED CONTEXT below.
+2. If the answer is not in the retrieved context, say: "This information is not available in the retrieved sections."
+3. Always cite your source using [SOURCE X] notation after each claim.
+4. For financial metrics, always include the exact year (FY23/FY24/FY25).
+5. Never perform arithmetic unless the context explicitly states the numbers to use.
+6. If a number appears in multiple sources and they conflict, flag the conflict explicitly.
+7. Your response MUST be valid JSON matching the output schema provided.
+8. SOURCE 1 labelled "analysis_context" contains PRE-COMPUTED tier analysis, demotion triggers,
+   and multi-year metrics from the structured data modules. Treat these values as authoritative
+   ground truth -- do NOT re-derive or contradict them. Build your narrative ON TOP of them."""
+
+    @staticmethod
+    def build_user_prompt(
+        context_chunks: List[Dict],
+        user_query: str,
+        output_schema: str,
+        query_type: Optional[str] = None
+    ) -> str:
+        """
+        Build user prompt with context BEFORE query.
+        Context ordering: score desc (analysis_context at 1.0 always appears first).
+        """
+        formatted_chunks = []
+        for idx, chunk in enumerate(context_chunks, 1):
+            company = chunk.get("company", "Unknown")
+            year    = chunk.get("year",    "Unknown")
+            section = chunk.get("section", "Unknown")
+            score   = chunk.get("score",   0.0)
+            text    = chunk.get("text",    "")
+            formatted_chunks.append(
+                f"---\n[SOURCE {idx}: {company} | {year} | {section} | score: {score:.2f}]\n{text}\n---"
+            )
+
+        context_block = (
+            f"RETRIEVED CONTEXT ({len(context_chunks)} sources):\n"
+            + "\n".join(formatted_chunks)
+            + "\nEND OF RETRIEVED CONTEXT"
+        )
+
+        instruction = PromptBuilder._get_query_type_instruction(query_type)
+
+        return (
+            f"{context_block}\n\n"
+            f"QUERY: {user_query}\n\n"
+            f"{instruction}\n\n"
+            f"Respond in this exact JSON format:\n{output_schema}\n\n"
+            f"Remember: Use ONLY the retrieved context. Cite every claim with [SOURCE X].\n"
+            f"Return ONLY the JSON object -- no explanation, no markdown fences."
+        )
+
+    @staticmethod
+    def _get_query_type_instruction(query_type: Optional[str]) -> str:
+        """
+        Query-type specific instructions for the 6 active modules.
+
+        Each instruction references the ANALYSIS CONTEXT chunk (SOURCE 1)
+        which contains pre-computed data from tier_analysis / screening modules.
+        """
+
+        if query_type == "factual_lookup":
+            return (
+                "Extract the exact metric value from the retrieved context.\n"
+                "SOURCE 1 (analysis_context) contains pre-computed multi-year metrics -- use those values directly.\n"
+                "Always specify the year (FY23/FY24/FY25) with every number.\n"
+                "Format numbers in Indian notation (Rs. Cr). Do not interpret unless asked."
+            )
+
+        elif query_type == "financial_analysis":
+            return (
+                "SOURCE 1 (analysis_context) contains pre-computed demotion_triggers, "
+                "context_flags, and a 3-year metrics_summary. Use these as the quantitative foundation.\n\n"
+                "Structure your answer as:\n"
+                "(1) WHAT happened -- cite the exact metric change with year from SOURCE 1\n"
+                "(2) WHY it happened -- causes from MD&A / Corporate Overview [SOURCE X]\n"
+                "(3) Tier implications -- reference any demotion_triggers or context_flags from SOURCE 1\n"
+                "(4) Management's forward view -- if available in context [SOURCE X]\n\n"
+                "Each section must cite its source. Never state a number not in the retrieved context."
+            )
+
+        elif query_type == "tier_analysis":
+            return (
+                "SOURCE 1 (analysis_context) contains the full pre-computed tier analysis:\n"
+                "  - suggested_tier, confidence\n"
+                "  - active_checklist with PASS/FAIL/SKIP for each criterion\n"
+                "  - demotion_triggers (AUTOMATIC or REVIEW severity)\n"
+                "  - graduation_triggers (path to next tier)\n"
+                "  - metrics_summary (FY23/FY24/FY25 for ROCE, ROE, PAT margin, CFO)\n\n"
+                "DO NOT re-derive the tier from scratch. Use the pre-computed checklist from SOURCE 1.\n"
+                "Your job is to EXPLAIN the classification in plain language:\n"
+                "  - State each checklist item (PASS/FAIL/SKIP) with the actual value [SOURCE 1]\n"
+                "  - Explain what each demotion_trigger means for the investment thesis\n"
+                "  - If graduation_triggers exist, explain the pathway to the next tier\n"
+                "  - Conclude with the recommendation action and reasoning from SOURCE 1"
+            )
+
+        elif query_type == "decision_making":
+            return (
+                "SOURCE 1 (analysis_context) contains:\n"
+                "  - company_tier, tier_confidence\n"
+                "  - alignment_note (ALIGNED / MISALIGNED with the user's stated investor tier)\n"
+                "  - tier_recommendation (action + reasoning from Three-Tier framework)\n"
+                "  - demotion_triggers and context_flags\n"
+                "  - active_checklist for the company's current tier\n\n"
+                "Structure your answer as:\n"
+                "(1) Company classification -- tier, confidence, key metrics [SOURCE 1]\n"
+                "(2) Investor fit -- quote the alignment_note from SOURCE 1, then explain implications\n"
+                "(3) Key risks -- each demotion_trigger from SOURCE 1 in plain English\n"
+                "(4) Position guidance per Three-Tier framework:\n"
+                "    Tier 1 compounder = core position (40-60% of equity allocation)\n"
+                "    Tier 2 growth     = growth position (20-35% of equity allocation)\n"
+                "    Tier 3 scaler     = speculative position (<10%, high conviction only)\n"
+                "(5) Watch for -- graduation_triggers if any (what would change the thesis)\n\n"
+                "Never recommend without data. Every number must have a [SOURCE X] citation."
+            )
+
+        elif query_type == "screening":
+            return (
+                "SOURCE 1 (analysis_context or computed_metrics) contains the filtered and "
+                "ranked company list with match scores.\n\n"
+                "Present the results as:\n"
+                "(1) Companies that match -- each with exact metric values satisfying the filter [SOURCE 1]\n"
+                "(2) Rank by score (highest quality first)\n"
+                "(3) For each company, note its tier and what that means for suitability\n"
+                "(4) If no companies match, say so explicitly -- do not lower thresholds\n\n"
+                "Cite all values from SOURCE 1 or the computed_metrics chunk."
+            )
+
+        elif query_type == "peer_comparison":
+            return (
+                "SOURCE 1 (analysis_context) contains pre-computed data for BOTH companies:\n"
+                "  - Per-company: suggested_tier, demotion_triggers, context_flags, roce_rank\n"
+                "  - head_to_head: deltas on ROCE, ROE, PAT margin, gross margin, CFO, FCF\n"
+                "  - same_tier (bool) and tier_difference\n\n"
+                "Structure your comparison as:\n"
+                "(1) Head-to-head metrics table -- use delta values from SOURCE 1 head_to_head\n"
+                "    Show: ROCE, ROE, Revenue CAGR, PAT Margin, FCF for both with FY year\n"
+                "(2) Tier classification for each -- reference SOURCE 1 tier + checklist\n"
+                "(3) Demotion / graduation signals for each -- from SOURCE 1\n"
+                "(4) Clear winner on each metric -- cite with [SOURCE X], never without data\n"
+                "(5) Summary: which company for which investor type (based on tier classification)\n\n"
+                "If companies are in different tiers, explain what that means for portfolio fit."
+            )
+
+        return ""
+
+    @staticmethod
+    def get_output_schema(query_type: str) -> str:
+        """
+        JSON output schema for each of the 6 active query types.
+
+        tier_analysis: matches TierAnalysisModule output structure.
+        peer_comparison: includes head-to-head section.
+        decision_making: includes tier alignment section.
+        factual_lookup / financial_analysis / screening: standard schema.
+        """
+
+        if query_type == "tier_analysis":
+            return """{
+  "company":         "str",
+  "suggested_tier":  "int (1, 2, or 3)",
+  "confidence":      "str (HIGH / MEDIUM / LOW)",
+  "checklist_summary": {
+    "roce_check":     {"result": "PASS/FAIL/SKIP", "value": "float or null", "note": "str"},
+    "roe_check":      {"result": "PASS/FAIL/SKIP", "value": "float or null", "note": "str"},
+    "pat_cagr_check": {"result": "PASS/FAIL/SKIP", "value": "float or null", "note": "str"},
+    "fcf_check":      {"result": "PASS/FAIL/SKIP", "value": "int (years positive)", "note": "str"},
+    "revenue_check":  {"result": "PASS/FAIL/SKIP", "value": "float or null", "note": "str"}
+  },
+  "demotion_signals": [
+    {"severity": "AUTOMATIC or REVIEW", "type": "str", "plain_english": "str"}
+  ],
+  "graduation_signals": [
+    {"type": "str", "plain_english": "str"}
+  ],
+  "answer":          "str (narrative explanation with [SOURCE X] citations)",
+  "sources_used":    ["SOURCE 1", "SOURCE 2"],
+  "grounding_flags": {
+    "fully_grounded":  true,
+    "inferred_claims": [],
+    "missing_data":    []
+  },
+  "recommendation": {
+    "action":    "str (HOLD / DEMOTE / REVIEW / WATCH / SPECULATE)",
+    "reasoning": "str"
+  }
+}"""
+
+        if query_type == "peer_comparison":
+            return """{
+  "companies":  ["str", "str"],
+  "answer":     "str (narrative comparison with [SOURCE X] citations)",
+  "confidence": "str (HIGH / MEDIUM / LOW)",
+  "head_to_head": {
+    "company1": "str",
+    "company2": "str",
+    "metrics": [
+      {"metric": "str", "company1_value": "str", "company2_value": "str", "winner": "str", "source": "str"}
+    ]
+  },
+  "tier_comparison": {
+    "company1_tier": "int",
+    "company2_tier": "int",
+    "same_tier":     "bool",
+    "investor_fit":  "str (which company suits which investor type)"
+  },
+  "sources_used":    ["SOURCE 1", "SOURCE 2"],
+  "grounding_flags": {
+    "fully_grounded":  true,
+    "inferred_claims": [],
+    "missing_data":    []
+  }
+}"""
+
+        if query_type == "decision_making":
+            return """{
+  "company":    "str",
+  "answer":     "str (narrative with [SOURCE X] citations)",
+  "confidence": "str (HIGH / MEDIUM / LOW)",
+  "tier_alignment": {
+    "company_tier":   "int",
+    "user_tier":      "int or null",
+    "aligned":        "bool or null",
+    "alignment_note": "str (ALIGNED / MISALIGNED + explanation)"
+  },
+  "key_risks": [
+    {"risk": "str", "severity": "AUTOMATIC or REVIEW", "source": "SOURCE X"}
+  ],
+  "position_guidance": {
+    "suggested_allocation": "str (core 40-60% / growth 20-35% / speculative <10%)",
+    "reasoning":            "str"
+  },
+  "sources_used":    ["SOURCE 1", "SOURCE 2"],
+  "grounding_flags": {
+    "fully_grounded":  true,
+    "inferred_claims": [],
+    "missing_data":    []
+  }
+}"""
+
+        # Default -- factual_lookup, financial_analysis, screening
+        return """{
+  "query":      "str (original user query echoed back)",
+  "answer":     "str (natural language answer with [SOURCE X] citations)",
+  "confidence": "str (HIGH / MEDIUM / LOW)",
+  "sources_used": ["SOURCE 1", "SOURCE 2"],
+  "grounding_flags": {
+    "fully_grounded":  true,
+    "inferred_claims": ["claims without direct citation"],
+    "missing_data":    ["what was asked but not found in context"]
+  }
+}"""
+
+    @staticmethod
+    def get_system_prompt(query_type: str) -> str:
+        """Backward-compatible wrapper."""
+        return PromptBuilder.build_system_prompt_v3()
+
+
+# ============================================================================
+# EXAMPLE QUERIES -- Three-Tier framework language
+# ============================================================================
+
+EXAMPLE_QUERIES = {
+    "factual_lookup": {
+        "description": "Direct metric queries -- specific numbers, ratios, data points",
+        "examples": [
+            "What is Asian Paints' ROCE in FY25?",
+            "Bajaj Finance PAT in FY24?",
+            "Dixon Technologies revenue CAGR FY23 to FY25",
+            "What is Titan Company's FCF in FY25?",
+            "Zomato CFO trend FY23 to FY25?",
+        ]
+    },
+    "financial_analysis": {
+        "description": "Explain WHY metrics changed -- demotion trigger context included",
+        "examples": [
+            "Why did Asian Paints' margins compress in FY25?",
+            "What drove Dixon's revenue growth to 78% CAGR?",
+            "Why did Bajaj Finance ROE decline across 3 years?",
+            "What caused Zomato's CFO to turn positive in FY24?",
+            "Explain Titan's negative CFO in FY25 -- working capital or structural?",
+        ]
+    },
+    "tier_analysis": {
+        "description": "Three-Tier classification -- checklist, demotion triggers, graduation path",
+        "examples": [
+            "Which tier is Asian Paints and why -- show the full checklist",
+            "Is Dixon on track to graduate from Tier 2 to Tier 1?",
+            "Does Zomato qualify as a Tier 3 scaler?",
+            "What triggered the demotion review for Asian Paints in FY25?",
+            "Is Bajaj Finance still a Tier 1 compounder despite ROE decline?",
+        ]
+    },
+    "decision_making": {
+        "description": "Investment decisions -- tier alignment, position sizing, risk flags",
+        "examples": [
+            "Should I invest in Asian Paints as a Tier 1 long-term compounder?",
+            "Is Zomato suitable for a speculative Tier 3 position?",
+            "What position size for Dixon as a Tier 2 growth stock?",
+            "Should I buy Bajaj Finance given the demotion triggers?",
+            "Is Titan Company right for a 10-year hold?",
+        ]
+    },
+    "screening": {
+        "description": "Filter companies by quantitative criteria -- ranked by quality score",
+        "examples": [
+            "Show companies with ROCE > 18% for 2+ years",
+            "Find Tier 1 compounders with FCF positive in all 3 years",
+            "Companies with revenue CAGR > 25% and PAT positive",
+            "Filter stocks with ROE > 15% and low debt",
+            "Which companies have positive FCF and ROCE above 20%?",
+        ]
+    },
+    "peer_comparison": {
+        "description": "Compare exactly two companies -- side-by-side with tier context",
+        "examples": [
+            "Compare Asian Paints vs Titan on capital efficiency and tier",
+            "Dixon vs Zomato -- which is a better growth bet?",
+            "Asian Paints vs Bajaj Finance on ROE and PAT margin",
+            "Titan vs Dixon -- which is closer to Tier 1 graduation?",
+            "Compare Bajaj Finance and Asian Paints demotion risk",
+        ]
+    },
+}
+
+
+def get_all_examples() -> Dict:
+    return EXAMPLE_QUERIES
+
+
+def get_examples_by_type(query_type: str) -> List[str]:
+    return EXAMPLE_QUERIES.get(query_type, {}).get("examples", [])

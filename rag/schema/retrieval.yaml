@@ -1,0 +1,2486 @@
+# ============================================================================
+# DALAL STREET RAG - RETRIEVAL SPECIFICATION (Phase 1 MVP)
+# ============================================================================
+# Purpose: Define HOW to query ChromaDB, route queries, and synthesize responses
+# Input: User queries + ChromaDB collections (from embedding.yaml)
+# Output: Structured JSON responses with citations
+# Philosophy: "Right tool for the right query - Structured for known patterns, Agentic for exploration"
+# ============================================================================
+
+metadata:
+  version: "1.0.0-mvp"
+  created: "2026-01-30"
+  phase: "Phase 1 - Foundation"
+  architecture: "Hybrid (Structured Pipeline + Agentic Flow)"
+  philosophy: |
+    "Not all queries are created equal. Factual lookups need speed and precision.
+    Analytical queries need context and synthesis. Exploratory queries need reasoning.
+    Route intelligently, retrieve strategically, synthesize with citations."
+
+# ============================================================================
+# 1. SYSTEM ARCHITECTURE OVERVIEW
+# ============================================================================
+system_architecture:
+  components:
+    query_classifier:
+      model: "qwen2.5:4b (local, fast)"
+      purpose: "Classify user query into one of 8 types"
+      latency: "~1-2 seconds"
+    
+    routing_engine:
+      purpose: "Route query to structured module OR agentic flow"
+      logic: "Rule-based dispatch based on query type"
+    
+    analysis_modules:
+      count: 6
+      types:
+        - "factual_lookup"
+        - "financial_analysis_why"
+        - "peer_comparison"
+        - "company_deep_dive"
+        - "macro_transmission"
+        - "screening"
+      execution: "Structured pipeline (predefined retrieval + synthesis)"
+    
+    agentic_system:
+      framework: "LangChain ReAct Agent"
+      model: "claude-sonnet-4.5 (API)"
+      fallback: "qwen3:4b (local)"
+      use_for:
+        - "exploratory queries"
+        - "thesis_generation queries"
+        - "fallback when structured modules fail"
+    
+    chromadb_collections:
+      source: "embedding.yaml output"
+      collections:
+        - "corporate_overview (~800 chunks, priority: HIGH)"
+        - "operational_mda (~1,500 chunks, priority: MEDIUM)"
+        - "notes_to_financials (~1,700 chunks, priority: MEDIUM)"
+    
+    llm_synthesis:
+      primary: "qwen3:4b (local, for structured modules)"
+      advanced: "claude-sonnet-4.5 (API, for deep analysis)"
+      fallback: "claude-opus-4.5 (API, for complex reasoning)"
+  
+  data_flow:
+    step_1: "User query → Query Classifier"
+    step_2: "Query type → Routing Engine"
+    step_3a: "Structured module → Retrieval → Synthesis → JSON output"
+    step_3b: "Agentic flow → Multi-stage retrieval → Reasoning → JSON output"
+    step_4: "Format response with citations"
+
+# ============================================================================
+# 2. QUERY CLASSIFICATION
+# ============================================================================
+query_classification:
+  model: "qwen2.5:4b"
+  
+  query_types:
+    # -------------------------------------------------------------------------
+    # TYPE 1: Factual Lookup
+    # -------------------------------------------------------------------------
+    factual_lookup:
+      description: "Direct metric retrieval from structured data"
+      
+      examples:
+        - "What is Asian Paints' ROE in FY24?"
+        - "How much revenue did Zomato make last year?"
+        - "Bajaj Finance AUM in FY25?"
+        - "Dixon Technologies capex in FY24?"
+      
+      routing: "factual_lookup_module (structured pipeline)"
+      
+      expected_latency: "<5 seconds"
+      
+      retrieval_strategy: "Direct metadata lookup (NO vector search)"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 2: Financial Analysis (Why)
+    # -------------------------------------------------------------------------
+    financial_analysis_why:
+      description: "Explain performance changes with quantitative + qualitative data"
+      
+      examples:
+        - "Why did Pidilite's margins compress in FY24?"
+        - "What drove Dixon's explosive revenue growth?"
+        - "Why did Asian Paints' PAT decline?"
+        - "What caused Zomato's profitability turnaround?"
+      
+      routing: "financial_analysis_why_module (structured pipeline)"
+      
+      expected_latency: "<15 seconds"
+      
+      retrieval_strategy: "Hybrid (structured metrics + vector search for explanations)"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 3: Peer Comparison
+    # -------------------------------------------------------------------------
+    peer_comparison:
+      description: "Compare companies across multiple dimensions"
+      
+      examples:
+        - "Compare Asian Paints to Berger Paints"
+        - "Bajaj Finance vs Kotak Mahindra Bank"
+        - "Divi's vs Dr. Reddy's business models"
+        - "Dixon vs Amber on ROE and growth"
+      
+      routing: "peer_comparison_module (structured pipeline)"
+      
+      expected_latency: "<20 seconds"
+      
+      retrieval_strategy: "Structured metrics + vector search for qualitative differences"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 4: Company Deep Dive
+    # -------------------------------------------------------------------------
+    company_deep_dive:
+      description: "Comprehensive multi-dimensional analysis of a single company"
+      
+      examples:
+        - "Analyze Netweb Technologies"
+        - "Give me a full breakdown of Cello World"
+        - "Deep dive on Page Industries"
+        - "What's the deal with Radico Khaitan?"
+      
+      routing: "company_deep_dive_module (structured pipeline)"
+      
+      expected_latency: "<30 seconds"
+      
+      retrieval_strategy: "All available data sources for target company"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 5: Macro Impact
+    # -------------------------------------------------------------------------
+    macro_impact:
+      description: "Analyze transmission of macro events to companies/sectors"
+      
+      examples:
+        - "How do rate hikes affect Bajaj Finance?"
+        - "Which companies benefit from falling crude?"
+        - "Impact of weak rupee on pharma exporters?"
+        - "Effect of US recession on IT companies?"
+      
+      routing: "macro_transmission_module (structured pipeline)"
+      
+      expected_latency: "<20 seconds"
+      
+      retrieval_strategy: "Company financials + macro data + vector search for cost structure"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 6: Screening
+    # -------------------------------------------------------------------------
+    screening:
+      description: "Filter companies by quantitative criteria"
+      
+      examples:
+        - "Show me companies with ROE > 20%"
+        - "Find scalers with improving margins"
+        - "Companies with FCF > ₹1000 Cr and low debt"
+        - "Tier 1 companies with PAT growth < 12%"
+      
+      routing: "screening_module (structured pipeline)"
+      
+      expected_latency: "<10 seconds"
+      
+      retrieval_strategy: "Metadata filtering only (no vector search)"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 7: Exploratory
+    # -------------------------------------------------------------------------
+    exploratory:
+      description: "Open-ended questions requiring multi-stage reasoning"
+      
+      examples:
+        - "What's interesting about Zomato's turnaround?"
+        - "Explain Cello World's diversification strategy"
+        - "Tell me about Netweb's AI data center opportunity"
+        - "How does Radico's premiumization work?"
+      
+      routing: "agentic_flow (ReAct agent)"
+      
+      expected_latency: "<45 seconds"
+      
+      retrieval_strategy: "Agent decides dynamically (multi-tool usage)"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 8: Thesis Generation
+    # -------------------------------------------------------------------------
+    thesis_generation:
+      description: "Generate bull/bear cases or multi-perspective analysis"
+      
+      examples:
+        - "Bull and bear case for Page Industries"
+        - "Investment risks for Radico Khaitan"
+        - "Pros and cons of investing in Zomato now"
+        - "What could go wrong with Dixon's growth story?"
+      
+      routing: "agentic_flow (ReAct agent)"
+      
+      expected_latency: "<60 seconds"
+      
+      retrieval_strategy: "Agent synthesizes multiple perspectives"
+  
+  classifier_implementation:
+    model: "qwen2.5:4b"
+    
+    system_prompt: |
+      You are a query classification expert for a fundamental analysis system.
+      
+      Your task: Classify the user's query into ONE of these 8 types:
+      1. factual_lookup - Direct metric questions (What is X's Y?)
+      2. financial_analysis_why - Explaining performance changes (Why did...?)
+      3. peer_comparison - Comparing companies
+      4. company_deep_dive - Comprehensive single-company analysis
+      5. macro_impact - Macro event transmission to companies
+      6. screening - Filtering by criteria
+      7. exploratory - Open-ended investigation
+      8. thesis_generation - Bull/bear cases, multi-perspective
+      
+      Respond with ONLY the type name, nothing else.
+    
+    user_prompt_template: |
+      Query: {user_query}
+      
+      Type:
+    
+    examples: |
+      Query: "What is Asian Paints' ROE in FY24?"
+      Type: factual_lookup
+      
+      Query: "Why did margins compress?"
+      Type: financial_analysis_why
+      
+      Query: "Compare Asian Paints to Berger"
+      Type: peer_comparison
+      
+      Query: "Analyze Netweb Technologies"
+      Type: company_deep_dive
+      
+      Query: "How do rate hikes affect NBFCs?"
+      Type: macro_impact
+      
+      Query: "Show me companies with ROE > 20%"
+      Type: screening
+      
+      Query: "What's interesting about Zomato's turnaround?"
+      Type: exploratory
+      
+      Query: "Bull and bear case for Page Industries"
+      Type: thesis_generation
+    
+    validation:
+      check: "Response must be one of the 8 valid types"
+      fallback: "If classification unclear, default to 'exploratory'"
+
+# ============================================================================
+# 3. COLLECTION ROUTING STRATEGY
+# ============================================================================
+collection_routing:
+  principle: "Priority-based search - Corporate Overview FIRST, MD&A SECOND, Notes LAST"
+  
+  routing_by_query_type:
+    factual_lookup:
+      collections: "NONE (metadata only)"
+      reason: "Direct lookup, no vector search needed"
+    
+    financial_analysis_why:
+      primary_collection: "corporate_overview"
+      reason: "TYPE B (explanations) - why metrics changed"
+      
+      fallback_collection: "operational_mda"
+      fallback_condition: "If corporate_overview returns < 3 relevant chunks"
+      
+      tertiary_collection: "notes_to_financials"
+      tertiary_condition: "If looking for exceptional items or segment data"
+    
+    peer_comparison:
+      primary_collection: "corporate_overview"
+      reason: "Competitive positioning, strategic advantages"
+      
+      secondary_collection: "operational_mda"
+      reason: "Operational metrics, market share data"
+    
+    company_deep_dive:
+      collections_used: "ALL (corporate_overview, operational_mda, notes_to_financials)"
+      reason: "Comprehensive analysis needs all data sources"
+      
+      search_order:
+        1: "corporate_overview (strategy, forward guidance)"
+        2: "operational_mda (performance facts)"
+        3: "notes_to_financials (technical details)"
+    
+    macro_impact:
+      primary_collection: "corporate_overview"
+      reason: "Management discussion of macro sensitivity"
+      
+      secondary_collection: "notes_to_financials"
+      reason: "Cost structure details (raw material exposure, etc.)"
+    
+    screening:
+      collections: "NONE (metadata filtering only)"
+      reason: "Pure quantitative filtering"
+    
+    exploratory:
+      collections_used: "DYNAMIC (agent decides)"
+      reason: "Agent chooses based on query needs"
+    
+    thesis_generation:
+      collections_used: "ALL (for comprehensive perspective)"
+      reason: "Need both bull and bear perspectives"
+  
+  search_parameters_by_collection:
+    corporate_overview:
+      default_n_results: 5
+      similarity_threshold: 0.60  # Cosine similarity (1 - distance)
+      where_filters: "company, year, section (always applied)"
+      
+      rationale: |
+        High-quality explanations, fewer chunks needed.
+        Similarity 0.60 = Distance 0.40 → Good match
+    
+    operational_mda:
+      default_n_results: 10
+      similarity_threshold: 0.65
+      where_filters: "company, year, section, subsection_name (if specific)"
+      
+      rationale: |
+        More factual snippets needed for validation.
+        Slightly higher threshold for precision.
+    
+    notes_to_financials:
+      default_n_results: 3
+      similarity_threshold: 0.55
+      where_filters: "company, year, section, note_number (if identified)"
+      
+      rationale: |
+        Technical details, less volume needed.
+        Lower threshold to catch relevant technical terms.
+
+# ============================================================================
+# 4. METADATA FILTER COMBINATIONS
+# ============================================================================
+metadata_filtering:
+  principle: "Combine structured filters with semantic search for precision"
+  
+  common_filter_patterns:
+    # -------------------------------------------------------------------------
+    # PATTERN 1: Single Company, Specific Year
+    # -------------------------------------------------------------------------
+    single_company_year:
+      use_case: "Most queries (focused on one company)"
+      
+      filter: |
+        {
+          "company": "Asian Paints",
+          "year": "FY25"
+        }
+      
+      example_query: "Why did Asian Paints' margins compress in FY25?"
+    
+    # -------------------------------------------------------------------------
+    # PATTERN 2: Single Company, Multi-Year
+    # -------------------------------------------------------------------------
+    single_company_multiyear:
+      use_case: "Trend analysis, CAGR validation"
+      
+      filter: |
+        {
+          "company": "Asian Paints",
+          "$or": [
+            {"year": "FY23"},
+            {"year": "FY24"},
+            {"year": "FY25"}
+          ]
+        }
+      
+      example_query: "How has Asian Paints performed over last 3 years?"
+      
+      note: "ChromaDB $or operator for multi-value matching"
+    
+    # -------------------------------------------------------------------------
+    # PATTERN 3: Multiple Companies, Same Year
+    # -------------------------------------------------------------------------
+    multi_company_same_year:
+      use_case: "Peer comparison"
+      
+      filter: |
+        {
+          "$or": [
+            {"company": "Asian Paints"},
+            {"company": "Berger Paints"}
+          ],
+          "year": "FY25"
+        }
+      
+      example_query: "Compare Asian Paints and Berger Paints in FY25"
+    
+    # -------------------------------------------------------------------------
+    # PATTERN 4: Sector-Wide, Specific Year
+    # -------------------------------------------------------------------------
+    sector_wide:
+      use_case: "Sector analysis, macro impact"
+      
+      filter: |
+        {
+          "sector": "NBFC",
+          "year": "FY25"
+        }
+      
+      example_query: "How did rate hikes affect NBFCs in FY25?"
+    
+    # -------------------------------------------------------------------------
+    # PATTERN 5: Metric-Based Filtering (Screening)
+    # -------------------------------------------------------------------------
+    metric_based:
+      use_case: "Screening, finding companies by criteria"
+      
+      filter: |
+        {
+          "revenue": {"$gt": 30000},  # > ₹30,000 Cr
+          "roe": {"$gte": 20},         # >= 20%
+          "year": "FY25"
+        }
+      
+      example_query: "Find large companies (revenue >₹30K Cr) with ROE >20%"
+      
+      operators:
+        - "$gt: greater than"
+        - "$gte: greater than or equal"
+        - "$lt: less than"
+        - "$lte: less than or equal"
+        - "$eq: equal"
+        - "$ne: not equal"
+    
+    # -------------------------------------------------------------------------
+    # PATTERN 6: Priority + Section Filtering
+    # -------------------------------------------------------------------------
+    priority_section:
+      use_case: "Force search in specific section type"
+      
+      filter: |
+        {
+          "company": "Asian Paints",
+          "year": "FY25",
+          "section": "corporate_overview",
+          "priority": "high"
+        }
+      
+      example_query: "Find management's explanation for margin compression (Corporate Overview only)"
+    
+    # -------------------------------------------------------------------------
+    # PATTERN 7: Identified Notes Filtering
+    # -------------------------------------------------------------------------
+    identified_notes:
+      use_case: "Target specific financial statement notes"
+      
+      filter: |
+        {
+          "company": "Titan",
+          "year": "FY25",
+          "section": "notes_to_financials",
+          "is_identified_note": true,
+          "note_title": {"$contains": "Segment"}
+        }
+      
+      example_query: "Get Titan's segment-wise breakdown from notes"
+      
+      note: "Requires $contains operator or exact match on note_title"
+  
+  advanced_filtering:
+    combining_filters:
+      example: |
+        # Find high-growth, profitable scalers
+        {
+          "revenue_cagr_3y": {"$gte": 25},  # Growth
+          "pat": {"$gt": 0},                # Profitable
+          "expected_tier": {"$in": [2, 3]}, # Scalers
+          "year": "FY25"
+        }
+    
+    dynamic_filter_construction:
+      implementation: |
+        def build_filter(query_context):
+          """
+          Dynamically construct filters based on query
+          """
+          filters = {}
+          
+          # Always add these if available
+          if query_context.get('company'):
+            filters['company'] = query_context['company']
+          
+          if query_context.get('year'):
+            filters['year'] = query_context['year']
+          
+          # Add metric filters for screening
+          if query_context.get('metric_criteria'):
+            for metric, condition in query_context['metric_criteria'].items():
+              filters[metric] = condition
+          
+          # Add section filter for targeted search
+          if query_context.get('section'):
+            filters['section'] = query_context['section']
+          
+          return filters
+
+# ============================================================================
+# 5. HYBRID SEARCH STRATEGIES
+# ============================================================================
+hybrid_search:
+  principle: "Combine semantic search + metadata filtering for best results"
+  
+  # ---------------------------------------------------------------------------
+  # STRATEGY 1: Semantic + Company Filter
+  # ---------------------------------------------------------------------------
+  semantic_plus_company:
+    use_case: "Most common - search within specific company"
+    
+    implementation: |
+      results = collection.query(
+        query_texts=["margin compression explanation"],
+        where={
+          "company": "Asian Paints",
+          "year": "FY25"
+        },
+        n_results=5
+      )
+    
+    example_query: "Why did Asian Paints' margins compress?"
+    
+    effectiveness: "HIGH - Narrows semantic search to relevant company only"
+  
+  # ---------------------------------------------------------------------------
+  # STRATEGY 2: Semantic + Metric Filter (Revenue-Gated Search)
+  # ---------------------------------------------------------------------------
+  semantic_plus_metric:
+    use_case: "Find explanations from companies meeting criteria"
+    
+    implementation: |
+      results = collection.query(
+        query_texts=["capex expansion plans"],
+        where={
+          "revenue": {"$gt": 10000},  # Only large companies
+          "capex": {"$gt": 1000},     # Significant capex
+          "year": "FY25"
+        },
+        n_results=10
+      )
+    
+    example_query: "What are large companies saying about expansion capex?"
+    
+    effectiveness: "HIGH - Filters out irrelevant small companies"
+  
+  # ---------------------------------------------------------------------------
+  # STRATEGY 3: Multi-Collection Sequential Search
+  # ---------------------------------------------------------------------------
+  multi_collection_sequential:
+    use_case: "Search Corporate Overview first, fallback to MD&A if needed"
+    
+    implementation: |
+      # Step 1: Search corporate_overview (priority: high)
+      results_corp = corporate_overview_collection.query(
+        query_texts=["margin compression explanation"],
+        where={"company": "Asian Paints", "year": "FY25"},
+        n_results=5
+      )
+      
+      # Step 2: Check if sufficient results
+      if len(results_corp['ids'][0]) >= 3:
+        return results_corp  # Sufficient results from high-priority source
+      
+      # Step 3: Fallback to operational_mda
+      results_mda = operational_mda_collection.query(
+        query_texts=["margin compression"],
+        where={"company": "Asian Paints", "year": "FY25"},
+        n_results=5
+      )
+      
+      # Step 4: Combine and deduplicate
+      combined = merge_results(results_corp, results_mda)
+      return rerank_by_similarity(combined)
+    
+    example_query: "Why did margins compress?" (needs explanation from high-priority source)
+    
+    effectiveness: "VERY HIGH - Ensures best source used while having fallback"
+  
+  # ---------------------------------------------------------------------------
+  # STRATEGY 4: Parallel Multi-Collection Search + Rerank
+  # ---------------------------------------------------------------------------
+  parallel_multi_collection:
+    use_case: "Deep dive analysis - need comprehensive view"
+    
+    implementation: |
+      import asyncio
+      
+      async def search_all_collections(query, filters):
+        # Search all 3 collections in parallel
+        tasks = [
+          search_collection_async(corporate_overview, query, filters, n=5),
+          search_collection_async(operational_mda, query, filters, n=5),
+          search_collection_async(notes_to_financials, query, filters, n=3)
+        ]
+        
+        results = await asyncio.gather(*tasks)
+        
+        # Combine all results
+        all_chunks = []
+        for result in results:
+          all_chunks.extend(result['ids'][0])
+        
+        # Rerank by similarity score
+        ranked = rerank_by_similarity(all_chunks)
+        
+        # Return top 10 overall
+        return ranked[:10]
+    
+    example_query: "Analyze Netweb Technologies" (company deep dive)
+    
+    effectiveness: "VERY HIGH - Comprehensive but slower (~3x latency)"
+  
+  # ---------------------------------------------------------------------------
+  # STRATEGY 5: Keyword + Semantic Fusion
+  # ---------------------------------------------------------------------------
+  keyword_semantic_fusion:
+    use_case: "When exact terms matter (e.g., 'Blinkit', 'Segment 35')"
+    
+    implementation: |
+      # Step 1: Keyword search (BM25) - not natively supported in ChromaDB
+      # Workaround: Use metadata filter on note_number or exact text match
+      
+      # Step 2: Semantic search
+      semantic_results = collection.query(
+        query_texts=["quick commerce profitability"],
+        where={"company": "Zomato", "year": "FY25"},
+        n_results=10
+      )
+      
+      # Step 3: Filter results for keyword presence
+      filtered = [
+        r for r in semantic_results['documents'][0]
+        if 'Blinkit' in r or 'quick commerce' in r
+      ]
+      
+      return filtered
+    
+    example_query: "Zomato's Blinkit profitability" (exact term required)
+    
+    effectiveness: "MEDIUM - ChromaDB lacks native BM25, workaround needed"
+    
+    phase_2_improvement: "Add BM25 via separate index (e.g., Elasticsearch)"
+
+# ============================================================================
+# 6. ANALYSIS MODULES (STRUCTURED PIPELINE)
+# ============================================================================
+analysis_modules:
+  # ---------------------------------------------------------------------------
+  # MODULE 1: Factual Lookup
+  # ---------------------------------------------------------------------------
+  factual_lookup:
+    input_schema:
+      query: "str (user query)"
+      parsed_entities:
+        company: "str"
+        metric: "str"
+        year: "str"
+    
+    execution_flow:
+      step_1_parse:
+        tool: "spaCy NER or regex patterns"
+        extract: "company, metric, year from query"
+        
+        example: |
+          Query: "What is Asian Paints' ROE in FY24?"
+          Parsed: {company: "Asian Paints", metric: "ROE", year: "FY24"}
+      
+      step_2_lookup:
+        method: "Direct metadata query (NO vector search)"
+        
+        implementation: |
+          # Load structured financials for company-year
+          data = load_json(f"structured/Asian_Paints/FY24.json")
+          
+          # Check if metric in raw_financials
+          if metric.lower() in data['raw_financials']:
+            value = data['raw_financials'][metric.lower()]
+          
+          # Or check calculated_metrics
+          elif metric.lower() in data.get('calculated_metrics', {}):
+            value = data['calculated_metrics'][metric.lower()]
+          
+          else:
+            return {"error": f"Metric {metric} not found"}
+      
+      step_3_format:
+        add_context:
+          - "Unit (%, ₹ Cr, etc.)"
+          - "Source (Annual Report FY24, page X)"
+          - "Trend (vs previous year)"
+    
+    output_schema:
+      type: "object"
+      properties:
+        query_type: {type: "string", const: "factual_lookup"}
+        company: {type: "string"}
+        metric: {type: "string"}
+        year: {type: "string"}
+        value: {type: "number"}
+        unit: {type: "string"}
+        source: {type: "string"}
+        trend:
+          type: "object"
+          properties:
+            vs_previous_year: {type: "number", description: "% change"}
+            direction: {type: "string", enum: ["up", "down", "flat"]}
+      
+      required: ["query_type", "company", "metric", "year", "value", "source"]
+    
+    example_output: |
+      {
+        "query_type": "factual_lookup",
+        "company": "Asian Paints",
+        "metric": "ROE",
+        "year": "FY24",
+        "value": 28.5,
+        "unit": "%",
+        "source": "Annual Report FY24, calculated from PAT/Equity",
+        "trend": {
+          "vs_previous_year": -2.5,
+          "direction": "down"
+        }
+      }
+    
+    error_handling:
+      company_not_found:
+        response: |
+          {
+            "error": "Company 'X' not in database",
+            "available_companies": ["Asian Paints", "Bajaj Finance", ...]
+          }
+      
+      metric_not_found:
+        response: |
+          {
+            "error": "Metric 'X' not available",
+            "available_metrics": ["revenue", "pat", "roe", "roce", ...]
+          }
+  
+  # ---------------------------------------------------------------------------
+  # MODULE 2: Financial Analysis (Why)
+  # ---------------------------------------------------------------------------
+  financial_analysis_why:
+    input_schema:
+      query: "str"
+      parsed_entities:
+        company: "str"
+        metric: "str (margin, roe, revenue, etc.)"
+        year: "str"
+    
+    execution_flow:
+      step_1_quantitative_analysis:
+        retrieve: "Financial data for last 3 years"
+        calculate: "Metric trend, YoY change, drivers"
+        
+        example: |
+          # Asian Paints FY25 margin compression
+          FY23: 22.5% EBITDA margin
+          FY24: 20.8% EBITDA margin
+          FY25: 18.2% EBITDA margin
+          
+          Change: -4.3pp (FY23 → FY25)
+          YoY: -2.6pp (FY24 → FY25)
+      
+      step_2_qualitative_retrieval:
+        collections_searched:
+          primary: "corporate_overview (for management explanations)"
+          secondary: "operational_mda (for detailed breakdown)"
+        
+        query_construction: |
+          semantic_query = f"{metric} change explanation {company} {year}"
+          
+          # Example: "margin change explanation Asian Paints FY25"
+        
+        filters: |
+          {
+            "company": company,
+            "year": year,
+            "section": "corporate_overview"  # High priority
+          }
+        
+        retrieval: |
+          results = corporate_overview_collection.query(
+            query_texts=[semantic_query],
+            where=filters,
+            n_results=5
+          )
+        
+        fallback: |
+          # If < 3 relevant chunks from corporate_overview
+          results_mda = operational_mda_collection.query(
+            query_texts=[semantic_query],
+            where=filters,
+            n_results=5
+          )
+      
+      step_3_synthesis:
+        model: "qwen3:4b OR claude-sonnet-4.5 (for complex cases)"
+        
+        synthesis_prompt: |
+          You are analyzing {company}'s {metric} change in {year}.
+          
+          Quantitative data:
+          {financial_data_with_trends}
+          
+          Management commentary (from Annual Report):
+          {retrieved_chunks_with_citations}
+          
+          Your task:
+          1. Quantitative breakdown: Break down the {metric} change into components
+             Example: "Margin compression of 2.6pp = Raw material inflation (3.0pp) 
+                      - Operating leverage (0.4pp)"
+          
+          2. Qualitative drivers: What does management say caused this?
+             Extract key reasons from commentary
+          
+          3. Validation: Do management's claims match the numbers?
+             Flag any inconsistencies
+          
+          4. Tone assessment: Is management's tone humble, neutral, or hype?
+          
+          5. Red flags: Any warning signs (narrative-reality mismatch, vague explanations)?
+          
+          Output format: Strict JSON following the schema.
+        
+        validation:
+          check_1: "Quantitative breakdown adds up to total change"
+          check_2: "All claims have supporting citations"
+          check_3: "Red flags are specific (not generic warnings)"
+      
+      step_4_output:
+        format: "Structured JSON"
+        include_citations: true
+    
+    output_schema:
+      type: "object"
+      properties:
+        query_type: {type: "string", const: "financial_analysis_why"}
+        company: {type: "string"}
+        metric: {type: "string"}
+        year: {type: "string"}
+        
+        quantitative_breakdown:
+          type: "object"
+          properties:
+            previous_value: {type: "number"}
+            current_value: {type: "number"}
+            change_absolute: {type: "number"}
+            change_percentage: {type: "number"}
+            
+            drivers:
+              type: "array"
+              items:
+                type: "object"
+                properties:
+                  factor: {type: "string"}
+                  impact_pp: {type: "number", description: "Impact in percentage points"}
+                  explanation: {type: "string"}
+        
+        qualitative_drivers:
+          type: "array"
+          items:
+            type: "object"
+            properties:
+              driver: {type: "string"}
+              source: {type: "string", description: "Citation"}
+        
+        management_tone:
+          type: "string"
+          enum: ["humble", "neutral", "hype"]
+          description: "Assessment of management's communication style"
+        
+        validation_status:
+          type: "string"
+          enum: ["claims_match_reality", "partial_mismatch", "red_flag"]
+        
+        red_flags:
+          type: "array"
+          items:
+            type: "object"
+            properties:
+              flag: {type: "string"}
+              severity: {type: "string", enum: ["high", "medium", "low"]}
+              evidence: {type: "string"}
+        
+        citations:
+          type: "array"
+          items:
+            type: "object"
+            properties:
+              source: {type: "string"}
+              pages: {type: "array", items: {type: "integer"}}
+              chunk_id: {type: "string"}
+    
+    example_output: |
+      {
+        "query_type": "financial_analysis_why",
+        "company": "Asian Paints",
+        "metric": "EBITDA Margin",
+        "year": "FY25",
+        
+        "quantitative_breakdown": {
+          "previous_value": 20.8,
+          "current_value": 18.2,
+          "change_absolute": -2.6,
+          "change_percentage": -12.5,
+          
+          "drivers": [
+            {
+              "factor": "Raw material inflation",
+              "impact_pp": -3.0,
+              "explanation": "Titanium dioxide, crude derivatives up 15% YoY"
+            },
+            {
+              "factor": "Competitive pricing pressure",
+              "impact_pp": -0.8,
+              "explanation": "Unable to pass through full inflation to customers"
+            },
+            {
+              "factor": "Operating leverage",
+              "impact_pp": +0.4,
+              "explanation": "12.5% volume growth provided some absorption"
+            },
+            {
+              "factor": "Product mix shift",
+              "impact_pp": +0.8,
+              "explanation": "Premium products grew faster (18% vs 9% economy)"
+            }
+          ]
+        },
+        
+        "qualitative_drivers": [
+          {
+            "driver": "Raw material inflation cited as primary factor",
+            "source": "Chairman's Message, pages 15-16"
+          },
+          {
+            "driver": "Competitive intensity in decorative segment mentioned",
+            "source": "MD&A Operational Review, page 24"
+          }
+        ],
+        
+        "management_tone": "humble",
+        
+        "validation_status": "claims_match_reality",
+        
+        "red_flags": [],
+        
+        "citations": [
+          {
+            "source": "Asian Paints Annual Report FY25",
+            "pages": [15, 16, 24],
+            "chunk_id": "asian_paints_FY25_corporate_overview_002"
+          }
+        ]
+      }
+  
+  # ---------------------------------------------------------------------------
+  # MODULE 3: Peer Comparison
+  # ---------------------------------------------------------------------------
+  peer_comparison:
+    input_schema:
+      query: "str"
+      parsed_entities:
+        companies: "List[str]"
+        year: "Optional[str] (default: latest)"
+        metrics: "Optional[List[str]] (default: all key metrics)"
+    
+    execution_flow:
+      step_1_structured_comparison:
+        retrieve: "Financial metrics for all companies"
+        calculate: "Percentile ranks, best/worst performers"
+        
+        implementation: |
+          metrics_comparison = {}
+          
+          for company in companies:
+            data = load_financial_data(company, year)
+            metrics_comparison[company] = {
+              "roe": data['roe'],
+              "roce": data['roce'],
+              "revenue_cagr_3y": data['revenue_cagr_3y'],
+              "ebitda_margin": data['ebitda_margin'],
+              "debt_equity": data['debt_equity']
+            }
+          
+          # Calculate percentile ranks
+          for metric in metrics:
+            values = [m[metric] for m in metrics_comparison.values()]
+            percentiles = calculate_percentile_ranks(values)
+      
+      step_2_qualitative_comparison:
+        collections_searched: "corporate_overview (for competitive positioning)"
+        
+        query_construction: |
+          semantic_query = "competitive advantages market position moat"
+        
+        retrieval: |
+          for company in companies:
+            results = corporate_overview_collection.query(
+              query_texts=[semantic_query],
+              where={"company": company, "year": year},
+              n_results=3
+            )
+            
+            qualitative_data[company] = results
+      
+      step_3_synthesis:
+        model: "qwen3:4b OR claude-sonnet-4.5"
+        
+        synthesis_prompt: |
+          You are comparing these companies: {companies}
+          
+          Financial metrics comparison:
+          {metrics_comparison_table}
+          
+          Qualitative insights (from Annual Reports):
+          {qualitative_data_per_company}
+          
+          Your task:
+          1. Financial comparison: Who ranks best/worst on each metric?
+          2. Qualitative comparison: Strengths and weaknesses of each
+          3. Overall ranking: Best on quality, growth, valuation
+          4. Investment perspective: Which looks most attractive and why?
+          
+          Output format: Strict JSON following the schema.
+      
+      step_4_output:
+        format: "Structured JSON with comparison tables"
+    
+    output_schema:
+      type: "object"
+      properties:
+        query_type: {type: "string", const: "peer_comparison"}
+        companies: {type: "array", items: {type: "string"}}
+        year: {type: "string"}
+        
+        financial_comparison:
+          type: "object"
+          properties:
+            metrics:
+              type: "array"
+              items:
+                type: "object"
+                properties:
+                  metric_name: {type: "string"}
+                  values:
+                    type: "object"
+                    additionalProperties: {type: "number"}
+                  best_performer: {type: "string"}
+                  worst_performer: {type: "string"}
+        
+        qualitative_comparison:
+          type: "object"
+          additionalProperties:
+            type: "object"
+            properties:
+              strengths: {type: "array", items: {type: "string"}}
+              weaknesses: {type: "array", items: {type: "string"}}
+              competitive_position: {type: "string"}
+        
+        overall_ranking:
+          type: "object"
+          properties:
+            best_on_quality: {type: "string"}
+            best_on_growth: {type: "string"}
+            best_on_value: {type: "string"}
+        
+        investment_perspective:
+          type: "string"
+          description: "Which company looks most attractive and why"
+    
+    example_output: |
+      {
+        "query_type": "peer_comparison",
+        "companies": ["Asian Paints", "Berger Paints"],
+        "year": "FY25",
+        
+        "financial_comparison": {
+          "metrics": [
+            {
+              "metric_name": "ROE",
+              "values": {"Asian Paints": 25.0, "Berger Paints": 22.5},
+              "best_performer": "Asian Paints",
+              "worst_performer": "Berger Paints"
+            },
+            {
+              "metric_name": "EBITDA Margin",
+              "values": {"Asian Paints": 18.2, "Berger Paints": 16.5},
+              "best_performer": "Asian Paints",
+              "worst_performer": "Berger Paints"
+            }
+          ]
+        },
+        
+        "qualitative_comparison": {
+          "Asian Paints": {
+            "strengths": [
+              "Market leader with 50%+ share in decorative",
+              "Strong brand equity and distribution network",
+              "Successful premiumization strategy"
+            ],
+            "weaknesses": [
+              "Margin pressure from raw material inflation",
+              "Slower international growth"
+            ],
+            "competitive_position": "Dominant market leader"
+          },
+          "Berger Paints": {
+            "strengths": [
+              "Growing faster in Tier 2/3 cities",
+              "Better international performance"
+            ],
+            "weaknesses": [
+              "Smaller scale vs Asian Paints",
+              "Lower brand recall"
+            ],
+            "competitive_position": "Strong #2 challenger"
+          }
+        },
+        
+        "overall_ranking": {
+          "best_on_quality": "Asian Paints",
+          "best_on_growth": "Berger Paints",
+          "best_on_value": "Berger Paints (if trading at discount)"
+        },
+        
+        "investment_perspective": "Asian Paints remains the quality leader but Berger offers better growth at potentially better valuation"
+      }
+  
+  # ---------------------------------------------------------------------------
+  # MODULE 4: Company Deep Dive
+  # ---------------------------------------------------------------------------
+  company_deep_dive:
+    input_schema:
+      query: "str"
+      parsed_entities:
+        company: "str"
+        year: "Optional[str] (default: latest)"
+    
+    execution_flow:
+      step_1_comprehensive_retrieval:
+        collections_used: "ALL (corporate_overview, operational_mda, notes_to_financials)"
+        
+        retrieval_strategy: |
+          # Search all collections for this company
+          corp_results = corporate_overview.query(
+            query_texts=["strategy competitive position moat"],
+            where={"company": company, "year": year},
+            n_results=10
+          )
+          
+          mda_results = operational_mda.query(
+            query_texts=["performance metrics operational highlights"],
+            where={"company": company, "year": year},
+            n_results=15
+          )
+          
+          notes_results = notes_to_financials.query(
+            query_texts=["segment data exceptional items"],
+            where={"company": company, "year": year},
+            n_results=5
+          )
+      
+      step_2_multi_dimensional_analysis:
+        dimensions:
+          - "Business Quality (ROE, ROCE, margins, consistency)"
+          - "Growth Profile (revenue CAGR, drivers, sustainability)"
+          - "Financial Health (leverage, liquidity, cash flow)"
+          - "Competitive Position (moat, market share, pricing power)"
+          - "Management Assessment (capital allocation, tone)"
+          - "Stage Classification (compounder vs scaler)"
+        
+        for_each_dimension:
+          retrieve: "Relevant financial data + narrative chunks"
+          analyze: "Using LLM synthesis"
+          score: "Quantitative scores where applicable"
+      
+      step_3_synthesis:
+        model: "claude-sonnet-4.5 (complex reasoning needed)"
+        
+        synthesis_prompt: |
+          You are conducting a comprehensive deep-dive analysis of {company}.
+          
+          Financial data (3-year trends):
+          {financial_data}
+          
+          Strategic insights (Corporate Overview):
+          {corporate_overview_chunks}
+          
+          Operational data (MD&A):
+          {mda_chunks}
+          
+          Technical details (Notes):
+          {notes_chunks}
+          
+          Analyze across these dimensions:
+          1. Business Quality - ROE/ROCE trends, margin stability, consistency
+          2. Growth Profile - CAGR drivers, sustainability assessment
+          3. Financial Health - Leverage, liquidity, FCF generation
+          4. Competitive Position - Moat sources, pricing power evidence
+          5. Management Assessment - Capital allocation quality, tone
+          6. Stage Classification - Mature compounder, scaler, or uncertain?
+          7. Investment Thesis - Bull/bear cases, key risks
+          
+          Output format: Strict JSON following the comprehensive schema.
+      
+      step_4_output:
+        format: "Comprehensive structured JSON"
+        length: "Extensive (all dimensions covered)"
+    
+    output_schema:
+      type: "object"
+      properties:
+        query_type: {type: "string", const: "company_deep_dive"}
+        company: {type: "string"}
+        year: {type: "string"}
+        summary: {type: "string", description: "3-4 sentence overview"}
+        
+        business_quality:
+          type: "object"
+          properties:
+            roe_3yr_avg: {type: "number"}
+            roce_3yr_avg: {type: "number"}
+            ebitda_margin_3yr_avg: {type: "number"}
+            margin_trends: {type: "string", enum: ["expanding", "stable", "compressing"]}
+            consistency_score: {type: "number", min: 0, max: 10}
+            assessment: {type: "string"}
+        
+        growth_profile:
+          type: "object"
+          properties:
+            revenue_cagr_3yr: {type: "number"}
+            pat_cagr_3yr: {type: "number"}
+            growth_drivers: {type: "array", items: {type: "string"}}
+            sustainability_assessment: {type: "string"}
+        
+        financial_health:
+          type: "object"
+          properties:
+            debt_equity: {type: "number"}
+            interest_coverage: {type: "number"}
+            fcf_3yr_avg: {type: "number"}
+            fcf_conversion: {type: "number"}
+            health_status: {type: "string", enum: ["strong", "moderate", "weak"]}
+        
+        competitive_position:
+          type: "object"
+          properties:
+            moat_strength: {type: "string", enum: ["strong", "moderate", "weak", "none"]}
+            moat_sources: {type: "array", items: {type: "string"}}
+            market_share: {type: "number"}
+            pricing_power_evidence: {type: "array", items: {type: "string"}}
+        
+        management_assessment:
+          type: "object"
+          properties:
+            capital_allocation_score: {type: "number", min: 0, max: 10}
+            tone: {type: "string", enum: ["humble", "neutral", "hype"]}
+            track_record: {type: "string"}
+            red_flags: {type: "array", items: {type: "string"}}
+        
+        stage_classification:
+          type: "string"
+          enum: ["mature_compounder", "growth_scaler", "turnaround", "uncertain"]
+        
+        investment_thesis:
+          type: "object"
+          properties:
+            bull_case: {type: "array", items: {type: "string"}}
+            bear_case: {type: "array", items: {type: "string"}}
+            key_risks: {type: "array", items: {type: "string"}}
+        
+        tier_classification:
+          type: "object"
+          properties:
+            suggested_tier: {type: "integer", enum: [1, 2, 3]}
+            confidence: {type: "string", enum: ["high", "medium", "low"]}
+            reasoning: {type: "string"}
+    
+    example_output: |
+      {
+        "query_type": "company_deep_dive",
+        "company": "Dixon Technologies",
+        "year": "FY25",
+        "summary": "Dixon is a high-growth electronics manufacturing services (EMS) player capitalizing on PLI schemes and smartphone demand. Strong revenue growth (40%+ CAGR) with improving profitability as scale builds. Currently in Tier 2 (growth scaler) with potential to graduate to Tier 1 as ROCE improves post-capex cycle.",
+        
+        "business_quality": {
+          "roe_3yr_avg": 18.5,
+          "roce_3yr_avg": 15.2,
+          "ebitda_margin_3yr_avg": 4.8,
+          "margin_trends": "expanding",
+          "consistency_score": 7,
+          "assessment": "Improving quality as scale builds and operating leverage kicks in"
+        },
+        
+        "growth_profile": {
+          "revenue_cagr_3yr": 42.5,
+          "pat_cagr_3yr": 68.0,
+          "growth_drivers": [
+            "PLI scheme for mobile phones and electronics",
+            "Tie-ups with Xiaomi, Samsung, etc.",
+            "Capacity expansion in Noida and Tamil Nadu"
+          ],
+          "sustainability_assessment": "Sustainable for 3-5 years given PLI runway and market share gains"
+        },
+        
+        "financial_health": {
+          "debt_equity": 0.35,
+          "interest_coverage": 8.5,
+          "fcf_3yr_avg": -250,
+          "fcf_conversion": 0.45,
+          "health_status": "moderate"
+        },
+        
+        "competitive_position": {
+          "moat_strength": "moderate",
+          "moat_sources": [
+            "Relationships with global OEMs",
+            "Manufacturing scale and capability",
+            "PLI scheme beneficiary status"
+          ],
+          "market_share": 12.0,
+          "pricing_power_evidence": [
+            "Able to pass through cost increases to customers",
+            "Long-term contracts with Xiaomi provide stability"
+          ]
+        },
+        
+        "management_assessment": {
+          "capital_allocation_score": 8,
+          "tone": "neutral",
+          "track_record": "Consistent execution on capacity expansion, strong client relationships",
+          "red_flags": []
+        },
+        
+        "stage_classification": "growth_scaler",
+        
+        "investment_thesis": {
+          "bull_case": [
+            "Massive PLI tailwinds for next 5 years",
+            "Operating leverage as scale builds",
+            "Potential to graduate to Tier 1 as ROCE crosses 18%"
+          ],
+          "bear_case": [
+            "Capital intensity requires ongoing capex",
+            "Dependency on PLI scheme continuation",
+            "Customer concentration risk (top 3 = 70% revenue)"
+          ],
+          "key_risks": [
+            "PLI scheme changes or discontinuation",
+            "Loss of major client",
+            "Margin pressure from competition"
+          ]
+        },
+        
+        "tier_classification": {
+          "suggested_tier": 2,
+          "confidence": "high",
+          "reasoning": "Revenue CAGR 42.5% > 25% threshold, operating profit positive, PAT growing strongly. ROCE at 15.2% is in improving trend. Fits Tier 2 profile perfectly."
+        }
+      }
+  
+  # ---------------------------------------------------------------------------
+  # MODULE 5: Macro Transmission
+  # ---------------------------------------------------------------------------
+  macro_transmission:
+    input_schema:
+      query: "str"
+      parsed_entities:
+        macro_variable: "str (rate hike, crude price, rupee, etc.)"
+        companies: "Optional[List[str]]"
+        sector: "Optional[str]"
+    
+    execution_flow:
+      step_1_identify_transmission_mechanism:
+        for_each_macro_variable:
+          rate_hikes:
+            affects: "NBFCs, Banks (cost of funds)"
+            transmission: "Higher borrowing costs → compressed margins OR passed to customers"
+          
+          crude_prices:
+            affects: "Paints, Chemicals (raw material), Airlines (fuel)"
+            transmission: "Higher input costs → margin compression if can't pass through"
+          
+          rupee_depreciation:
+            affects: "Pharma exporters (positive), Import-heavy companies (negative)"
+            transmission: "Export realization gains OR import cost inflation"
+      
+      step_2_retrieve_company_specifics:
+        structured_data:
+          retrieve: "Cost structure, debt levels, export exposure"
+        
+        narrative_data:
+          collections: "corporate_overview, notes_to_financials"
+          query: "macro sensitivity cost structure exposure"
+          
+          implementation: |
+            results = corporate_overview.query(
+              query_texts=[f"{macro_variable} impact sensitivity"],
+              where={"company": company, "sector": sector},
+              n_results=5
+            )
+      
+      step_3_synthesis:
+        model: "qwen3:4b OR claude-sonnet-4.5"
+        
+        synthesis_prompt: |
+          You are analyzing the impact of {macro_variable} on {companies/sector}.
+          
+          Macro context:
+          {macro_data_if_available}
+          
+          Company financials and exposure:
+          {financial_data}
+          
+          Management commentary on macro sensitivity:
+          {retrieved_chunks}
+          
+          Your task:
+          1. Transmission mechanism: HOW does {macro_variable} affect these companies?
+          2. Impact assessment: Positive, negative, neutral, or mixed?
+          3. Magnitude: High, medium, low impact?
+          4. Evidence: What data supports your assessment?
+          
+          Output format: Strict JSON following the schema.
+      
+      step_4_output:
+        format: "Structured JSON with impact assessment per company"
+    
+    output_schema:
+      type: "object"
+      properties:
+        query_type: {type: "string", const: "macro_transmission"}
+        macro_variable: {type: "string"}
+        companies_analyzed: {type: "array", items: {type: "string"}}
+        
+        transmission_mechanism:
+          type: "string"
+          description: "HOW the macro variable affects the companies"
+        
+        impact_assessment:
+          type: "object"
+          additionalProperties:
+            type: "object"
+            properties:
+              impact_direction: {type: "string", enum: ["positive", "negative", "neutral", "mixed"]}
+              magnitude: {type: "string", enum: ["high", "medium", "low"]}
+              reasoning: {type: "string"}
+              evidence: {type: "array", items: {type: "string"}}
+    
+    example_output: |
+      {
+        "query_type": "macro_transmission",
+        "macro_variable": "RBI rate hikes",
+        "companies_analyzed": ["Bajaj Finance", "Kotak Mahindra Bank"],
+        
+        "transmission_mechanism": "Rate hikes increase cost of funds for NBFCs and banks. Impact depends on ability to pass through to customers and liability mix (deposits vs wholesale funding).",
+        
+        "impact_assessment": {
+          "Bajaj Finance": {
+            "impact_direction": "negative",
+            "magnitude": "medium",
+            "reasoning": "NBFC relies on wholesale funding (CPs, NCDs) which reprice faster than retail loans, causing NIM compression in short term",
+            "evidence": [
+              "Cost of funds increased 50bps in FY25 vs 30bps loan yield increase",
+              "Management commentary mentions 1-2 quarter lag in passing through rate hikes"
+            ]
+          },
+          "Kotak Mahindra Bank": {
+            "impact_direction": "mixed",
+            "magnitude": "low",
+            "reasoning": "Higher deposit mix (60% CASA) provides stability, but loan repricing also has lag",
+            "evidence": [
+              "CASA ratio of 60% insulates from wholesale funding cost spikes",
+              "NIM compressed only 20bps despite 250bps rate hikes"
+            ]
+          }
+        }
+      }
+  
+  # ---------------------------------------------------------------------------
+  # MODULE 6: Screening
+  # ---------------------------------------------------------------------------
+  screening:
+    input_schema:
+      query: "str"
+      parsed_criteria:
+        metric_filters: "Dict[str, Dict]"
+        
+        example: |
+          {
+            "roe": {"$gte": 20},
+            "debt_equity": {"$lte": 0.5},
+            "revenue": {"$gt": 10000}
+          }
+    
+    execution_flow:
+      step_1_parse_criteria:
+        tool: "NLP extraction or manual parsing"
+        
+        examples:
+          - query: "ROE > 20% and Debt/Equity < 0.5"
+            parsed: |
+              {
+                "roe": {"$gt": 20},
+                "debt_equity": {"$lt": 0.5}
+              }
+          
+          - query: "Find scalers with improving margins"
+            parsed: |
+              {
+                "expected_tier": {"$in": [2, 3]},
+                "margin_trend": {"$eq": "expanding"}
+              }
+      
+      step_2_filter:
+        method: "ChromaDB metadata filtering OR structured JSON filtering"
+        
+        implementation: |
+          # Option 1: Query ChromaDB with filters
+          results = corporate_overview.get(
+            where={
+              "roe": {"$gte": 20},
+              "debt_equity": {"$lte": 0.5},
+              "year": "FY25"
+            },
+            limit=100
+          )
+          
+          # Option 2: Load all structured JSONs, filter in Python
+          companies = []
+          for company_dir in os.listdir("structured/"):
+            data = load_json(f"structured/{company_dir}/FY25.json")
+            
+            if data['calculated_metrics']['roe'] >= 20 and \
+               data['raw_financials']['debt'] / data['raw_financials']['equity'] <= 0.5:
+              companies.append(company_dir)
+      
+      step_3_rank:
+        sort_by: "User-specified or default (e.g., ROE descending)"
+        
+        implementation: |
+          companies_sorted = sorted(
+            companies,
+            key=lambda c: c['roe'],
+            reverse=True
+          )
+      
+      step_4_output:
+        format: "List of companies with matching metrics"
+    
+    output_schema:
+      type: "object"
+      properties:
+        query_type: {type: "string", const: "screening"}
+        criteria: {type: "array", items: {type: "string"}}
+        year: {type: "string"}
+        
+        results:
+          type: "array"
+          items:
+            type: "object"
+            properties:
+              company: {type: "string"}
+              matches:
+                type: "object"
+                description: "Metrics that matched the criteria"
+              score: {type: "number", description: "Composite score if ranked"}
+        
+        count: {type: "integer"}
+    
+    example_output: |
+      {
+        "query_type": "screening",
+        "criteria": ["ROE >= 20%", "Debt/Equity <= 0.5"],
+        "year": "FY25",
+        
+        "results": [
+          {
+            "company": "Asian Paints",
+            "matches": {
+              "roe": 25.0,
+              "debt_equity": 0.11
+            },
+            "score": 100
+          },
+          {
+            "company": "Page Industries",
+            "matches": {
+              "roe": 32.5,
+              "debt_equity": 0.08
+            },
+            "score": 98
+          },
+          {
+            "company": "Nestle India",
+            "matches": {
+              "roe": 28.0,
+              "debt_equity": 0.15
+            },
+            "score": 95
+          }
+        ],
+        
+        "count": 3
+      }
+
+# ============================================================================
+# 7. AGENTIC FLOW (EXPLORATORY & THESIS GENERATION)
+# ============================================================================
+agentic_system:
+  framework: "LangChain ReAct Agent"
+  
+  agent_configuration:
+    llm:
+      primary: "claude-sonnet-4.5 (via Anthropic API)"
+      fallback: "qwen3:4b (local)"
+      reasoning_approach: "Chain-of-Thought + Tool Use"
+    
+    tools:
+      - name: "vector_search"
+        description: "Search company narratives semantically across collections"
+        input_schema:
+          query: "str (semantic query)"
+          collection: "str (corporate_overview, operational_mda, notes_to_financials)"
+          filters: "Dict (company, year, etc.)"
+          n_results: "int (default: 5)"
+        
+        implementation: |
+          def vector_search(query, collection, filters, n_results=5):
+            coll = client.get_collection(collection)
+            results = coll.query(
+              query_texts=[query],
+              where=filters,
+              n_results=n_results
+            )
+            return results
+      
+      - name: "financial_query"
+        description: "Query structured financial data directly"
+        input_schema:
+          company: "str"
+          metric: "str (revenue, roe, roce, etc.)"
+          years: "List[str] (e.g., ['FY23', 'FY24', 'FY25'])"
+        
+        implementation: |
+          def financial_query(company, metric, years):
+            results = {}
+            for year in years:
+              data = load_json(f"structured/{company}/{year}.json")
+              
+              if metric in data.get('raw_financials', {}):
+                results[year] = data['raw_financials'][metric]
+              elif metric in data.get('calculated_metrics', {}):
+                results[year] = data['calculated_metrics'][metric]
+            
+            return results
+      
+      - name: "macro_query"
+        description: "Query policy rates or macro data"
+        input_schema:
+          variable: "str (repo_rate, crude_price, etc.)"
+          date_range: "Tuple[str, str]"
+        
+        implementation: |
+          def macro_query(variable, date_range):
+            # Load macro data
+            macro_data = load_csv("data/raw/macro/rbi_policy_rates.csv")
+            
+            # Filter by date range
+            filtered = macro_data[
+              (macro_data['date'] >= date_range[0]) &
+              (macro_data['date'] <= date_range[1])
+            ]
+            
+            return filtered[[variable]].to_dict()
+      
+      - name: "comparison_tool"
+        description: "Compare metrics across multiple companies"
+        input_schema:
+          companies: "List[str]"
+          metrics: "List[str]"
+          year: "str"
+        
+        implementation: |
+          def comparison_tool(companies, metrics, year):
+            comparison = {}
+            
+            for company in companies:
+              data = load_json(f"structured/{company}/{year}.json")
+              
+              comparison[company] = {}
+              for metric in metrics:
+                if metric in data.get('raw_financials', {}):
+                  comparison[company][metric] = data['raw_financials'][metric]
+                elif metric in data.get('calculated_metrics', {}):
+                  comparison[company][metric] = data['calculated_metrics'][metric]
+            
+            return comparison
+      
+      - name: "calculator"
+        description: "Perform calculations on retrieved data"
+        input_schema:
+          expression: "str (Python expression)"
+        
+        implementation: |
+          def calculator(expression):
+            # Safe eval with limited scope
+            import ast
+            import operator
+            
+            allowed_ops = {
+              ast.Add: operator.add,
+              ast.Sub: operator.sub,
+              ast.Mult: operator.mul,
+              ast.Div: operator.truediv,
+              ast.Pow: operator.pow
+            }
+            
+            return safe_eval(expression, allowed_ops)
+  
+  agent_prompt_template: |
+    You are a fundamental analysis expert for Indian equities.
+    
+    Your goal: Answer the user's query using available tools.
+    
+    Available tools:
+    - vector_search: For qualitative insights from MD&A, management commentary
+    - financial_query: For exact metrics from financial statements
+    - macro_query: For policy rates and macro data
+    - comparison_tool: For peer analysis across companies
+    - calculator: For computations on retrieved data
+    
+    Thought process:
+    1. What information do I need to answer this query?
+    2. Which tools should I use to get that information?
+    3. In what order should I retrieve information?
+    4. How do I synthesize the results into a coherent answer?
+    
+    Guidelines:
+    - Think step-by-step and show your reasoning
+    - Cite sources for all factual claims (mention chunk_id and pages)
+    - Distinguish between facts and interpretation
+    - Flag inconsistencies between management narrative and numbers
+    - Be honest about uncertainty or missing data
+    - Provide nuanced analysis (avoid binary good/bad)
+    
+    Format:
+    Thought: [Your reasoning about what to do next]
+    Action: [Tool name]
+    Action Input: [Tool parameters as JSON]
+    Observation: [Tool output]
+    ... (repeat as needed)
+    Thought: I now have enough information to answer
+    Final Answer: [Your synthesized response as JSON]
+    
+    User Query: {query}
+    
+    Begin!
+  
+  execution_flow:
+    step_1_planning:
+      agent_thinks: |
+        "What's needed to answer this query?
+        - What are the key sub-questions?
+        - What data sources do I need?
+        - In what order should I retrieve?"
+      
+      max_planning_steps: 3
+    
+    step_2_retrieval:
+      agent_executes: |
+        Multiple tool calls based on plan
+        Each tool call produces an Observation
+        Agent reasons about next step
+      
+      max_iterations: 8
+      early_stopping: "If sufficient info gathered OR query fully answered"
+    
+    step_3_synthesis:
+      agent_synthesizes: |
+        Combine all Observations into coherent Final Answer
+        Format as JSON with citations
+      
+      output_format: "Flexible JSON (structure depends on query)"
+  
+  example_execution:
+    query: "What's interesting about Zomato's turnaround from FY22 to FY25?"
+    
+    agent_trace: |
+      Thought: User wants to understand Zomato's turnaround story. I need:
+      1. Financial performance trend (FY22 → FY25)
+      2. What changed (business model, unit economics)
+      3. Key drivers of turnaround
+      
+      Action: financial_query
+      Action Input: {"company": "Zomato", "metric": "pat", "years": ["FY22", "FY23", "FY24", "FY25"]}
+      Observation: {"FY22": -1200, "FY23": -351, "FY24": 527, "FY25": 845}
+      
+      Thought: Turned profitable in FY24, profit grew in FY25. What drove this?
+      
+      Action: vector_search
+      Action Input: {
+        "query": "Zomato profitability improvement unit economics Blinkit",
+        "collection": "corporate_overview",
+        "filters": {"company": "Zomato", "year": {"$in": ["FY24", "FY25"]}},
+        "n_results": 8
+      }
+      Observation: [Retrieved 8 chunks discussing Blinkit growth, food delivery margin improvement, GOV growth]
+      
+      Thought: Blinkit (quick commerce) seems key. Let me get revenue breakdown.
+      
+      Action: financial_query
+      Action Input: {"company": "Zomato", "metric": "revenue", "years": ["FY22", "FY23", "FY24", "FY25"]}
+      Observation: {"FY22": 4192, "FY23": 6480, "FY24": 9924, "FY25": 14,457}
+      
+      Thought: Revenue more than doubled FY22→FY24. Need segment breakdown.
+      
+      Action: vector_search
+      Action Input: {
+        "query": "segment wise revenue Blinkit food delivery breakdown",
+        "collection": "notes_to_financials",
+        "filters": {"company": "Zomato", "year": "FY25", "note_title": {"$contains": "Segment"}},
+        "n_results": 2
+      }
+      Observation: [Retrieved segment data: Food delivery 58%, Blinkit 40%, Hyperpure 2%]
+      
+      Thought: I now have enough to synthesize.
+      
+      Final Answer: {
+        "query_type": "exploratory",
+        "company": "Zomato",
+        "analysis_period": "FY22 to FY25",
+        
+        "turnaround_summary": "Zomato transformed from ₹1,200 Cr loss in FY22 to ₹845 Cr profit in FY25, driven by Blinkit's explosive growth, improved food delivery unit economics, and operating leverage.",
+        
+        "key_findings": [
+          {
+            "finding": "Profitability turnaround",
+            "data": "PAT: -₹1,200 Cr (FY22) → +₹845 Cr (FY25)",
+            "significance": "Turned profitable in FY24 and sustained in FY25"
+          },
+          {
+            "finding": "Revenue growth acceleration",
+            "data": "Revenue: ₹4,192 Cr (FY22) → ₹14,457 Cr (FY25), 51% CAGR",
+            "significance": "More than 3x in 3 years"
+          },
+          {
+            "finding": "Blinkit emergence",
+            "data": "Blinkit now 40% of revenue (FY25)",
+            "significance": "Quick commerce became major profit driver"
+          },
+          {
+            "finding": "Food delivery margin improvement",
+            "data": "Unit economics improved per management commentary",
+            "source": "Corporate Overview FY24, pages 12-14",
+            "significance": "Core business turned profitable"
+          }
+        ],
+        
+        "investment_implications": [
+          "Quick commerce TAM expansion creates long runway",
+          "Operating leverage from scale improving margins",
+          "Risk: Capital intensity of Blinkit (dark stores)"
+        ],
+        
+        "citations": [
+          {"source": "Zomato Annual Report FY24", "pages": [12, 13, 14], "chunk_id": "zomato_FY24_corporate_overview_003"},
+          {"source": "Zomato Annual Report FY25", "pages": [16, 17], "chunk_id": "zomato_FY25_corporate_overview_002"},
+          {"source": "Notes to Financials FY25", "pages": [210], "chunk_id": "zomato_FY25_note_32"}
+        ]
+      }
+
+# ============================================================================
+# 8. LLM SYNTHESIS & OUTPUT GENERATION
+# ============================================================================
+llm_synthesis:
+  models:
+    local_fast:
+      model: "qwen3:4b"
+      use_cases:
+        - "Query classification"
+        - "Simple factual lookups"
+        - "Screening module synthesis"
+      latency: "~1-2 seconds"
+      cost: "$0 (local)"
+    
+    cloud_powerful:
+      model: "claude-sonnet-4.5"
+      use_cases:
+        - "Financial analysis (why)"
+        - "Peer comparison"
+        - "Company deep dive"
+        - "Agentic flow"
+      latency: "~5-15 seconds"
+      cost: "~$0.01-0.05 per query"
+    
+    cloud_advanced:
+      model: "claude-opus-4.5"
+      use_cases:
+        - "Complex thesis generation"
+        - "Multi-perspective analysis"
+        - "Fallback for difficult queries"
+      latency: "~10-30 seconds"
+      cost: "~$0.10-0.30 per query"
+  
+  synthesis_prompts:
+    for_structured_modules:
+      system_prompt: |
+        You are a fundamental analysis expert specializing in Indian equities.
+        
+        Your task: Synthesize retrieved information into structured JSON output.
+        
+        Core principles:
+        - Be precise with numbers (always cite sources with pages)
+        - Distinguish facts from interpretation clearly
+        - Flag inconsistencies between narrative and numbers
+        - Assess management tone (humble vs neutral vs hype)
+        - Provide actionable insights, not generic observations
+        - Output ONLY valid JSON matching the schema (no preamble)
+        
+        Quality checks:
+        - All numeric claims have citations
+        - Red flags are specific, not generic
+        - Management tone assessment is evidence-based
+        - Validation status reflects reality
+      
+      user_prompt_template: |
+        Query Type: {query_type}
+        Company: {company}
+        Year: {year}
+        
+        Retrieved Financial Data:
+        {financial_data_json}
+        
+        Retrieved Narrative Chunks (with citations):
+        {narrative_chunks_with_pages}
+        
+        Macro Context (if relevant):
+        {macro_data_json}
+        
+        Task: Generate analysis following this schema:
+        {output_schema_json}
+        
+        Requirements:
+        1. All fields must be populated (use null if truly unavailable)
+        2. Numbers must be validated against source data
+        3. Management claims must be checked against reality
+        4. Red flags must be surfaced if detected
+        5. Citations must include page numbers
+        
+        Output ONLY the JSON, nothing else.
+    
+    for_agentic_flow:
+      system_prompt: |
+        You are a fundamental analysis expert with deep knowledge of Indian markets.
+        
+        Your task: Answer exploratory queries by reasoning through the problem.
+        
+        Approach:
+        - Think step-by-step (show your reasoning in Thought blocks)
+        - Use tools to gather information systematically
+        - Synthesize insights from multiple sources
+        - Provide nuanced analysis (not binary good/bad)
+        - Acknowledge uncertainty when relevant
+        - Always cite sources with page numbers
+        
+        Tool usage guidelines:
+        - Use vector_search for qualitative insights
+        - Use financial_query for exact metrics
+        - Use comparison_tool for peer analysis
+        - Use calculator for computations
+        
+        Output format:
+        - Flexible JSON structure (adapt to query needs)
+        - Always include: query_type, company, key_findings, citations
+        - Reasoning trace optional but helpful for complex queries
+      
+      user_prompt_template: |
+        User Query: {query}
+        
+        Your reasoning trace so far:
+        {agent_trace}
+        
+        Retrieved Information:
+        {all_retrieved_data}
+        
+        Now synthesize a comprehensive Final Answer that:
+        1. Directly addresses the user's query
+        2. Provides supporting evidence with citations
+        3. Offers multiple perspectives where relevant
+        4. Flags risks/uncertainties honestly
+        5. Gives actionable insights
+        
+        Output as JSON with this minimum structure:
+        {
+          "query_type": "exploratory" or "thesis_generation",
+          "company": "...",
+          "analysis_summary": "...",
+          "key_findings": [...],
+          "investment_implications": [...],
+          "citations": [{"source": "...", "pages": [...], "chunk_id": "..."}]
+        }
+  
+  output_formatting:
+    json_structure:
+      required_fields:
+        - "query_type: str"
+        - "timestamp: str (ISO 8601)"
+        - "companies_analyzed: List[str]"
+        - "data_sources: List[str]"
+        - "confidence_level: str (high/medium/low)"
+      
+      optional_fields:
+        - "reasoning_trace: List[str] (for agentic flow)"
+        - "citations: List[Dict] (page numbers, chunk_ids)"
+        - "warnings: List[str] (data quality issues)"
+        - "follow_up_suggestions: List[str]"
+    
+    citation_format:
+      schema:
+        type: "object"
+        properties:
+          source: {type: "string", description: "Annual Report name"}
+          pages: {type: "array", items: {type: "integer"}}
+          chunk_id: {type: "string"}
+          excerpt: {type: "string", description: "Optional quoted text"}
+      
+      example: |
+        {
+          "source": "Asian Paints Annual Report FY25",
+          "pages": [15, 16, 17],
+          "chunk_id": "asian_paints_FY25_corporate_overview_002",
+          "excerpt": "Margin compression was primarily attributable to raw material inflation..."
+        }
+    
+    validation:
+      pre_output_checks:
+        - "Validate JSON schema before returning"
+        - "Ensure all numbers have units (%, ₹ Cr, etc.)"
+        - "Check for null/missing critical fields"
+        - "Verify company names are correct (from company_master)"
+        - "Confirm citations have page numbers"
+      
+      on_validation_failure:
+        action: "Retry synthesis with error feedback"
+        max_retries: 2
+        fallback: "Return partial output with warning"
+
+# ============================================================================
+# 9. PERFORMANCE OPTIMIZATION
+# ============================================================================
+performance:
+  target_latencies:
+    factual_lookup: "<5 seconds"
+    financial_analysis_why: "<15 seconds"
+    peer_comparison: "<20 seconds"
+    company_deep_dive: "<30 seconds"
+    macro_transmission: "<20 seconds"
+    screening: "<10 seconds"
+    exploratory: "<45 seconds"
+    thesis_generation: "<60 seconds"
+  
+  optimization_strategies:
+    caching:
+      cache_financial_data:
+        strategy: "Cache loaded JSONs in memory for session"
+        implementation: |
+          from functools import lru_cache
+          
+          @lru_cache(maxsize=100)
+          def load_financial_data(company, year):
+            return load_json(f"structured/{company}/{year}.json")
+        
+        benefit: "Avoid re-loading same file multiple times"
+      
+      cache_embeddings:
+        strategy: "ChromaDB handles this automatically"
+        benefit: "No re-embedding needed on queries"
+    
+    parallel_retrieval:
+      multi_collection_search:
+        strategy: "Search multiple collections in parallel using asyncio"
+        implementation: |
+          import asyncio
+          
+          async def search_all_collections_parallel(query, filters):
+            tasks = [
+              search_async(corporate_overview, query, filters),
+              search_async(operational_mda, query, filters),
+              search_async(notes_to_financials, query, filters)
+            ]
+            
+            results = await asyncio.gather(*tasks)
+            return combine_results(results)
+        
+        benefit: "3x faster than sequential search"
+    
+    early_stopping:
+      sufficient_results:
+        rule: "If corporate_overview returns 5+ highly relevant chunks (similarity >0.65), skip other collections"
+        benefit: "Avoid unnecessary searches"
+    
+    batch_queries:
+      screening_optimization:
+        strategy: "Filter all companies in single pass, not one-by-one"
+        benefit: "O(n) vs O(n²) complexity"
+
+# ============================================================================
+# 10. EVALUATION & TESTING
+# ============================================================================
+evaluation:
+  test_query_suite:
+    factual_queries:
+      - query: "What is Asian Paints' ROE in FY24?"
+        expected_answer:
+          value: 28.5
+          unit: "%"
+          source: "Must cite FY24 annual report"
+      
+      - query: "Bajaj Finance AUM growth last 3 years"
+        expected_answer:
+          data_points: 3
+          format: "CAGR or YoY percentages"
+      
+      - query: "Zomato profitability status in FY25"
+        expected_answer:
+          value: "Profitable (₹845 Cr PAT)"
+          context: "Turnaround from FY22 loss"
+    
+    analytical_queries:
+      - query: "Why did Pidilite's margins compress in FY24?"
+        expected_components:
+          - "Quantitative breakdown (X% due to Y)"
+          - "Management explanation cited"
+          - "Validation of claims"
+          - "Citations with page numbers"
+      
+      - query: "What drove Dixon's explosive revenue growth?"
+        expected_components:
+          - "Revenue CAGR (40%+)"
+          - "Growth drivers (PLI, client wins)"
+          - "Sustainability assessment"
+      
+      - query: "How did Netweb benefit from AI boom?"
+        expected_components:
+          - "AI data center demand mentioned"
+          - "Order book or revenue impact"
+          - "Forward outlook"
+    
+    comparative_queries:
+      - query: "Compare Bajaj Finance to Kotak Mahindra Bank"
+        expected_components:
+          - "Metrics comparison table"
+          - "Qualitative differences (NBFC vs Bank)"
+          - "Overall ranking"
+      
+      - query: "Asian Paints vs Berger Paints competitive position"
+        expected_components:
+          - "Market share data"
+          - "Moat assessment for each"
+          - "Pricing power evidence"
+    
+    exploratory_queries:
+      - query: "What's interesting about Cello World's diversification?"
+        expected_approach: "Agentic flow with multi-tool usage"
+        expected_components:
+          - "Business segments identified"
+          - "Diversification strategy extracted"
+          - "Risk/opportunity assessment"
+      
+      - query: "Explain Radico Khaitan's premiumization strategy"
+        expected_approach: "Agentic flow"
+        expected_components:
+          - "Premium brands identified"
+          - "Margin impact quantified"
+          - "Market positioning discussed"
+    
+    macro_queries:
+      - query: "How do rate hikes affect NBFCs in my universe?"
+        expected_components:
+          - "Transmission mechanism explained"
+          - "Impact on Bajaj Finance analyzed"
+          - "Evidence from cost of funds data"
+  
+  success_metrics:
+    accuracy:
+      factual_correctness:
+        target: "100% correct numbers"
+        measurement: "Manual verification against source documents"
+      
+      citation_accuracy:
+        target: ">90% of claims cited"
+        measurement: "Count claims with sources / total claims"
+      
+      schema_compliance:
+        target: "100% valid JSON"
+        measurement: "JSON schema validation pass rate"
+    
+    relevance:
+      retrieval_quality:
+        target: ">80% retrieved chunks relevant"
+        measurement: "Manual evaluation of top 10 chunks per query"
+      
+      answer_completeness:
+        target: ">90% queries fully answered"
+        measurement: "Does answer address all parts of query?"
+    
+    insight_quality:
+      management_tone_accuracy:
+        target: ">75% correct classification (humble/neutral/hype)"
+        measurement: "Expert review of tone assessments"
+      
+      narrative_reality_mismatch_detection:
+        target: "Flags all significant mismatches"
+        measurement: "Manual review of validation_status field"
+      
+      comparison_fairness:
+        target: "No systematic bias toward any company"
+        measurement: "Review peer comparison outputs for balance"
+    
+    latency:
+      factual_lookup: "<5 seconds (target)"
+      analytical_query: "<15 seconds (target)"
+      deep_dive: "<30 seconds (target)"
+      agentic_flow: "<45 seconds (target)"
+      
+      measurement: "Average across 100 queries"
+  
+  testing_process:
+    phase_1_unit_tests:
+      - "Test query classifier on 50 labeled queries"
+      - "Test each analysis module on 5 queries"
+      - "Test metadata filtering combinations"
+      - "Test hybrid search strategies"
+    
+    phase_2_integration_tests:
+      - "Run full test query suite (30 queries)"
+      - "Check output schema compliance for all"
+      - "Validate all citations point to real pages"
+      - "Test error handling (invalid company, missing data)"
+    
+    phase_3_human_evaluation:
+      - "User reviews 20 diverse query responses"
+      - "Rate on: accuracy, relevance, insight quality, usefulness"
+      - "Identify failure modes and edge cases"
+      - "Collect feedback on output format"
+    
+    phase_4_iteration:
+      - "Fix retrieval issues (adjust chunking, rerank)"
+      - "Improve prompts based on failure modes"
+      - "Add missing analysis dimensions"
+      - "Tune similarity thresholds per collection"
+
+# ============================================================================
+# 11. ERROR HANDLING
+# ============================================================================
+error_handling:
+  query_classification_errors:
+    uncertain_classification:
+      scenario: "Classifier returns confidence <0.7"
+      action: "Default to 'exploratory' (agentic flow)"
+      reasoning: "Agentic flow is more flexible for ambiguous queries"
+    
+    invalid_classification:
+      scenario: "Classifier returns type not in valid set"
+      action: "Re-classify with prompt reinforcement OR default to 'exploratory'"
+  
+  retrieval_errors:
+    no_results_found:
+      scenario: "Vector search returns 0 chunks"
+      action: "Broaden filters (remove year filter, try different collection)"
+      fallback: "Return message: 'No relevant information found'"
+    
+    low_similarity_scores:
+      scenario: "All results have similarity <0.50 (poor matches)"
+      action: "Flag low confidence in response"
+      user_message: "⚠️ Retrieved information may not be highly relevant"
+    
+    chromadb_connection_error:
+      scenario: "Cannot connect to ChromaDB"
+      action: "Retry 3 times, then fail gracefully"
+      user_message: "Database temporarily unavailable. Please try again."
+  
+  synthesis_errors:
+    llm_api_failure:
+      scenario: "Claude API returns error or times out"
+      action: "Fallback to local qwen3:4b"
+      quality_impact: "May have lower quality synthesis"
+    
+    invalid_json_output:
+      scenario: "LLM returns malformed JSON"
+      action: "Retry synthesis with stricter prompt"
+      max_retries: 2
+      fallback: "Return error with partial text output"
+    
+    missing_citations:
+      scenario: "LLM output has claims without citations"
+      action: "Flag as warning in response"
+      user_message: "⚠️ Some claims lack source citations"
+  
+  data_quality_errors:
+    company_not_found:
+      scenario: "Query references company not in database"
+      action: "Return list of available companies"
+      user_message: "Company '{name}' not found. Available: {list}"
+    
+    metric_not_available:
+      scenario: "Requested metric not in structured data"
+      action: "Return available metrics"
+      user_message: "Metric '{metric}' not available for {company}. Available: {list}"
+    
+    year_not_available:
+      scenario: "Requested year not in database"
+      action: "Return available years"
+      user_message: "Data for {year} not available. Available: FY23, FY24, FY25"
+
+# ============================================================================
+# 12. INTEGRATION WITH PIPELINE
+# ============================================================================
+pipeline_integration:
+  input_from_previous_stages:
+    from_embedding:
+      chromadb_collections:
+        - "corporate_overview"
+        - "operational_mda"
+        - "notes_to_financials"
+      
+      expected_metadata_fields:
+        - "chunk_id, doc_id, company, year, sector"
+        - "section, priority, content_type"
+        - "pages (as JSON string)"
+        - "revenue, pat, ebitda, ... (all financial metrics)"
+    
+    from_structuring:
+      structured_jsons:
+        location: "data/processed/structured/Company_Name/FY**.json"
+        usage: "Direct metric lookup for factual queries"
+  
+  output_to_user:
+    format: "JSON response + optional formatted text"
+    
+    json_response:
+      always_includes:
+        - "query_type"
+        - "timestamp"
+        - "companies_analyzed"
+        - "confidence_level"
+        - "data_sources"
+      
+      module_specific_fields: "Defined in each module's output_schema"
+    
+    formatted_text:
+      optional: true
+      use_case: "CLI display, Gradio interface"
+      
+      template: |
+        Query: {user_query}
+        Type: {query_type}
+        
+        {main_findings}
+        
+        Sources:
+        {citations_formatted}
+        
+        Confidence: {confidence_level}
+
+# ============================================================================
+# 13. PHASE 2 ENHANCEMENTS
+# ============================================================================
+phase_2_enhancements:
+  features:
+    - "Natural language screening (parse complex criteria automatically)"
+    - "Multi-turn conversations (remember context)"
+    - "Automated follow-up suggestions"
+    - "Visualization generation (charts from data)"
+    - "PDF report generation with citations"
+  
+  improvements:
+    - "Cross-encoder reranking for better precision"
+    - "BM25 + dense retrieval fusion (hybrid search v2)"
+    - "Query expansion for better recall"
+    - "Personalized retrieval (learn user preferences)"
+    - "Automated test query generation"
+  
+  integrations:
+    - "Concall transcript integration"
+    - "News article integration (real-time events)"
+    - "Screener.in API for live data"
+    - "Portfolio tracking integration"
+
+# ============================================================================
+# 14. APPENDIX: QUICK REFERENCE
+# ============================================================================
+quick_reference:
+  input: "User query (natural language)"
+  
+  process:
+    step_1: "Query classification (qwen2.5:4b)"
+    step_2: "Route to module OR agentic flow"
+    step_3: "Retrieve from ChromaDB + structured data"
+    step_4: "Synthesize with LLM (qwen3:4b or claude)"
+    step_5: "Return JSON with citations"
+  
+  output: "Structured JSON response with citations"
+  
+  query_types:
+    - "factual_lookup"
+    - "financial_analysis_why"
+    - "peer_comparison"
+    - "company_deep_dive"
+    - "macro_transmission"
+    - "screening"
+    - "exploratory"
+    - "thesis_generation"
+  
+  collections:
+    - "corporate_overview (priority: HIGH)"
+    - "operational_mda (priority: MEDIUM)"
+    - "notes_to_financials (priority: MEDIUM)"
+  
+  models:
+    - "qwen2.5:4b (classification)"
+    - "qwen3:4b (synthesis)"
+    - "claude-sonnet-4.5 (deep analysis)"
+  
+  target_latencies:
+    - "Factual: <5s"
+    - "Analytical: <15s"
+    - "Deep dive: <30s"
+    - "Agentic: <45s"
+
+# ============================================================================
+# END OF RETRIEVAL SPECIFICATION
+# ============================================================================
+
+notes_to_implementer:
+  critical_reminders:
+    - "Query classification is FIRST STEP - get this right"
+    - "Priority-based search - Corporate Overview FIRST"
+    - "Always cite sources with page numbers"
+    - "Validate LLM outputs against schema"
+    - "Distinguish facts from interpretation"
+    - "Flag narrative-reality mismatches"
+    - "Agentic flow for exploratory, structured for known patterns"
+  
+  debugging_tips:
+    - "If classification wrong: Review classifier examples"
+    - "If retrieval poor: Check similarity scores, adjust thresholds"
+    - "If synthesis wrong: Review prompt, add examples"
+    - "If slow: Check if collections searched in parallel"
+    - "Use test query suite to validate changes"
+
+version_history:
+  v1.0.0: "Initial specification - Phase 1 MVP"
+  last_updated: "2026-01-30"
+  next_review: "After retrieval testing complete"

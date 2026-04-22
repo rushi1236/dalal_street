@@ -1,0 +1,2169 @@
+{
+  "metadata": {
+    "company": "Titan_Company",
+    "year": "FY22",
+    "section": "operational_mda",
+    "total_chunks": 48,
+    "chunk_date": "2026-03-09T18:34:47.177716"
+  },
+  "chunks": [
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_001",
+      "text": "Titan - FY22\nManagement Discussion & Analysis\n================================================================================",
+      "pages": [],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_002",
+      "text": "--- PAGE 105 ---\n103\n01-60\nCORPORATE\nOVERVIEW\n61-149\nSTATUTORY\nREPORTS\n150-323\nFINANCIAL\nSTATEMENTS\nBoard’s Report | Management Discussion and Analysis\nManagement Discussion and Analysis\nPerformance during the year 2021-22\nThe Company delivered a solid all-round performance in\nthe Financial Year 2021-22 despite the pandemic-related\ndisruptions during parts of the year. The Company’s\nmultiple capabilities ensured a stupendous financial\nperformance despite having less than eleven months of\nnormal operations in the year. Some of the key factors that\nhelped deliver an exceptional sales and financial performance\nfor the year are:\n• The ability to push many levers for growth in the\nJewellery segment and the continued formalisation of\nthe jewellery industry\n• The journey of premiumisation in the Watches &\nWearables segment saw disproportionately good The journey of premiumisation which had started several",
+      "pages": [
+        105
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_003",
+      "text": "the jewellery industry\n• The journey of premiumisation in the Watches &\nWearables segment saw disproportionately good The journey of premiumisation which had started several\nperformance by premium brands like Titan years back continued to give good results as seen in the\ndisproportionately good performance of premium brands\n• Rapid store expansion in the EyeCare segment coupled\nlike Titan; International Brands like Tommy Hilfiger, as also,\nwith launch of innovative products and correct-selling\npremium channels like Titan World and Helios. The W&W\nDivision has improved its market share in Large Format Stores\n• A slew of digital initiatives that helped the Company\nlike Shoppers Stop and Lifestyle in the past year.\nleapfrog in overall digital influence with online selling of\nthe Company’s products picking up in foreign countries\nThe digitisation focus also continued in Financial Year 2021-22",
+      "pages": [
+        105
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_004",
+      "text": "leapfrog in overall digital influence with online selling of\nthe Company’s products picking up in foreign countries\nThe digitisation focus also continued in Financial Year 2021-22\n• The continued deep commitment of all Titanians following the big boost seen during the pandemic. The\nand all retail, distribution and vendor partners and online sales of the W&W Division were at 19% of the total\ntheir employees sales. E-commerce channels – both external marketplace and\nbrand e-commerce, continued to build traction exceptionally\nAs a result of all these, all the businesses exceeded their well, riding on the continued digital wave. The W&W\ntargets and also laid the foundations for a very good Division brands are in the top 5 among the big marketplace\nFinancial Year 2022-23. e-commerce platforms. The omnichannel strategy has now\nbeen firmly established and giving good business results.\nWATCHES & WEARABLES DIVISION",
+      "pages": [
+        105
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_005",
+      "text": "Financial Year 2022-23. e-commerce platforms. The omnichannel strategy has now\nbeen firmly established and giving good business results.\nWATCHES & WEARABLES DIVISION\nThe year 2021-22 saw a creditable performance with a Transformation journeys have been undertaken in the two\n48% growth in net Unit Cost Price terms and 46% in Net main on-ground channels – the Titan World (earlier called\nSales Value terms over Financial Year 2020-21. Despite the World of Titan) and the Multi-Brand Retail channels. The\nexternal challenges created by the two waves of COVID-19 expectations of today’s consumer with respect to brands\nthat impacted consumer sentiment in April/May 2021 and and merchandise available, the look and feel of the stores,\nthen in January 2022, the watches business witnessed a the technological capability, the sales staff capability and\nsmart recovery. As consumption and retail saw a bounce customer experience have risen sharply in the last few",
+      "pages": [
+        105
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_006",
+      "text": "smart recovery. As consumption and retail saw a bounce customer experience have risen sharply in the last few\nback during the festive quarter and during February 2022, years. These higher expectations have made the W&W\nthe Watches & Wearables Division (W&W Division) witnessed Division work with franchisees and multi-brand retailers to\ngood retail growth across on ground and online channels. significantly upgrade the retail experience. Apart from the\nThe employees, especially in the stores and factories, showed renovations, the W&W Division also undertook massive\nremarkable grit and resilience and overall, the team worked in expansions in both Titan World and Helios store chains\na cohesive and agile manner to bring business back. in the last year.",
+      "pages": [
+        105
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_007",
+      "text": "--- PAGE 106 ---\n104 TITAN COMPANY LIMITED Annual Report 2021-22\nBrand Titan has led the way in the W&W Division Wearables\nwith disproportionate traction on the back of design- The category saw significant growth in the year and the\ndifferentiated products and compelling marketing W&W Division launched 3 major products - Titan Smart, Titan\ncampaigns. The highlights were the “Minimals” and Smart Pro and Fastrack Reflex Vox. All three were launched in\n“Mechanicals” launches in the second and third quarter of the second half of the year and have seen superlative market\nthe Financial Year 2021-22. Brand Fastrack came up with an response. Technical features like AMOLED screen and Alexa\nexciting new brand proposition called “You do You” based which are in consumer demand have been incorporated\non the insight that Gen Z consumers want to authentically along with great design and marketing.\nexpress themselves in everything they do. Collections",
+      "pages": [
+        106
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_008",
+      "text": "on the insight that Gen Z consumers want to authentically along with great design and marketing.\nexpress themselves in everything they do. Collections\nlike “Stunners” and “Urban Bounce” have captured their The pipeline of wearable products for the coming few\nimagination and were very successful in the market. In quarters is packed with exciting products from both brands.\nbrand Sonata, the W&W Division saw exciting new products The W&W Division is also planning more products in the\nbased on innovations like Sonata Unveil. Sonata has rapidly exploding hearables or audio accessories space.\nadopted a “Winning in Many India’s” strategy of marketing\ncommunication, focused deeply on states like Tamil Nadu\nand Maharashtra for maximum impact.\nThe manufacturing ecosystem showed resilience and agility\nto respond to changing demands across quarters regarding\ncapacity. At the same time, the Make in India initiative has\ngathered significant momentum in the last year with many",
+      "pages": [
+        106
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_009",
+      "text": "to respond to changing demands across quarters regarding\ncapacity. At the same time, the Make in India initiative has\ngathered significant momentum in the last year with many\ncomponents being indigenised.\nEntry of new brands that can disrupt the market, price cuts by\nexisting and new players to capture market share and delay\nin launch of new products due to the restricted vendor base\nremain some of the key risks, but the W&W Division is well\nequipped to address these if they were to arise.",
+      "pages": [
+        106
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_010",
+      "text": "--- PAGE 107 ---\nManagement Discussion and Analysis 105\n01-60\nCORPORATE\nOVERVIEW\n61-149\nSTATUTORY\nREPORTS\n150-323\nFINANCIAL\nSTATEMENTS\nJEWELLERY DIVISION Rings focus), a “Many Indias” programme to increase state-\nThe Financial Year 2021-22 was a volatile one: disruptions level relevance, renewed thrust on high value studded,\ndue to lockdown on account of the Delta variant in the first while keeping the momentum behind the Gold Exchange,\nquarter, a rapid demand recovery in the second quarter, a Golden Harvest and the “Middle India” network expansion\nmassive surge in sentiment during the festive third quarter effort continuing.\nand another round of disruptions in the fourth quarter on\nThe breakthrough momentum seen in Zoya and Mia by\naccount of the Omicron variant in January 2022 followed\nTanishq brands also looks promising and both are expected\nby a sharp increase in gold prices in second half of February\nto scale greater heights in the next few years.",
+      "pages": [
+        107
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_011",
+      "text": "Tanishq brands also looks promising and both are expected\nby a sharp increase in gold prices in second half of February\nto scale greater heights in the next few years.\nonwards owing to the geopolitical conditions, impacting\nconsumer sentiment.\nCaratLane has sustained a superlative growth in Financial\nYear 2021-22 in the top line and bottom line. The powerful\nAmidst this volatility, the Jewellery Division clocked in a very\nomnichannel approach, very high technology capability,\nhealthy 35% growth over the previous year as well as the\ninnovative product lines and the new-age employee culture\npre-pandemic year making further market share gains in an\nhave combined exceptionally well.\nindustry that is witnessing continued formalisation. Growth\nin the more profitable studded category was significantly\nThe Company continued to give high importance to achieve\nhigher, leading to better gross margins and higher overall\nresponsible sourcing.",
+      "pages": [
+        107
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_012",
+      "text": "in the more profitable studded category was significantly\nThe Company continued to give high importance to achieve\nhigher, leading to better gross margins and higher overall\nresponsible sourcing.\nprofitability. All the engines of growth have been firing\nwell, including the newly developed one of Digital (Online\nInternational Business\ncommerce & omnichannel) and the deeper regionalisation\nThe International Business Jewellery Division followed\nthrust in the recent years. All brands of the Jewellery Division\nthrough on the success of the first Tanishq Dubai store in\nhave seen very handsome growths.\nMeena Bazaar with a second store in Al Barsha. Both stores\nwere very successful, with discerning customers continuing\nThe outlook in the coming year is positive which shall hopefully\nto recommend the excellent products and collections, the\nsee a disruption-free first quarter that has Akshaya Tritiya\nexquisite ambience and the superlative customer experience.",
+      "pages": [
+        107
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_013",
+      "text": "to recommend the excellent products and collections, the\nsee a disruption-free first quarter that has Akshaya Tritiya\nexquisite ambience and the superlative customer experience.\nand a strong wedding season after two years of pandemic\nIn a market that was significantly tourist traffic driven, Tanishq\nled lockdowns. High growths were seen in Golden Harvest\nhas reset customer experience standards. The expansion into enrolments and new buyers have also corroborated this view.\nmore stores in the UAE and the GCC countries will continue.\nThe opportunity for the Jewellery Division during Financial The Jewellery Division through the Company’s subsidiary,\nYear 2022-23 as well as over the medium term is excellent. is also looking forward to opening its first Tanishq store\nApart from the low market share, increasing competitive in the USA during the Financial Year 2022-23. The Indian",
+      "pages": [
+        107
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_014",
+      "text": "Apart from the low market share, increasing competitive in the USA during the Financial Year 2022-23. The Indian\nadvantage and brand preference, the Jewellery Division is diaspora jewellery opportunity is very large to make this a\ncontinuing to push many levers for growth: Multi-pronged meaningful part of the entire international business portfolio\nefforts within the wedding market (a new Engagement in the near future.",
+      "pages": [
+        107
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_015",
+      "text": "--- PAGE 108 ---\n106 TITAN COMPANY LIMITED Annual Report 2021-22\nEYECARE DIVISION\nThe year started with the onset of the second wave of the\npandemic and paralysed the operations to a large extent.\nMany stores were closed across the nation till the end of\nthe first quarter. The momentum picked up significantly at\nthe start of quarter two and thereafter the EyeCare Division\nrose very strongly with a complete transformation. The\ngrowth reached the pre-pandemic levels compared to the\nFinancial Year 2020-21.\nProduct Innovation continued to be the core for the EyeCare\nDivision. Some noteworthy innovations the EyeCare Division\nundertook during the year were as follows:\n• Indigenously designed Smart Wearable “Titan EYEX”\nthrough the Design Excellence Centre which received\ngreat customer reviews\nunder which the EyeCare Division added 180 new stores and\n• Launched “ClearSightZ Lenses” with 8 in 1 features. closed 20, taking the total store count to 760. The EyeCare",
+      "pages": [
+        108
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_016",
+      "text": "great customer reviews\nunder which the EyeCare Division added 180 new stores and\n• Launched “ClearSightZ Lenses” with 8 in 1 features. closed 20, taking the total store count to 760. The EyeCare\nIts key feature of Zero Residual colour makes it unique. Division also opened the first Fastrack prescription EyeCare\nOverall ClearSight range has become a significant part store to address the growing youth segment.\nof our lens portfolio\nThe EyeCare Division’s commitment to “Eyecare” has led it\n• Introduced “GenXT” Lenses made for millennials who to focus on “Correct Selling” – a process of dispensing the\nhave higher exposure to Digital screens and “Office appropriate solution at the right price. This approach aims\nPro” Lenses apt for office usage at allowing the customer to make well-informed purchase\ndecisions, thereby creating a strong price-value equation.\nThe EyeCare Division recorded a growth of 43%, retail grew",
+      "pages": [
+        108
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_017",
+      "text": "decisions, thereby creating a strong price-value equation.\nThe EyeCare Division recorded a growth of 43%, retail grew\nby 27%, distribution channels by 147% and E-Commerce The EyeCare Division supply chain scaled up during the year\nby 48% in the Financial Year 2021-22. This was due to the with Lens production crossing one million for the first time.\nsignificant thrust on expansion through the Ecolite model Frame production too peaked at 4,00,000 units.\nThe opportunity for the EyeCare Division is immense, where\n~40% of the Indian population needs vision correction,\nhowever, only one third have adopted a solution. Lack of\nawareness is a big factor. This provides a great opportunity to\nserve many more new customers.\nAs the world is moving towards normalcy, time and energy is\nbeing spent in areas such as marketing investment to create\nbrand awareness, accelerating store count with an aim to\nreach 1,000 stores by Financial Year 2022-23, continued",
+      "pages": [
+        108
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_018",
+      "text": "being spent in areas such as marketing investment to create\nbrand awareness, accelerating store count with an aim to\nreach 1,000 stores by Financial Year 2022-23, continued\nproduct innovation and scaling up of in-house production\nand indigenisation.",
+      "pages": [
+        108
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_019",
+      "text": "--- PAGE 109 ---\nManagement Discussion and Analysis 107\n01-60\nCORPORATE\nOVERVIEW\n61-149\nSTATUTORY\nREPORTS\n150-323\nFINANCIAL\nSTATEMENTS\nFRAGRANCES & FASHION ACCESSORIES DIVISION The key task for the F&FA Division is to work on developing\nThe Fragrances & Fashion Accessories Division’s (F&FA the market for fine fragrances given the consumer sentiment\nDivision) customer value proposition to offer the most of “looking good and feeling good”, driven by growing\ndesirable fragrances at affordable pricing continues to evoke aspirations of the millions of youth, armed with higher\ngood response from customers. The Fragrance Business disposable income.\nrecovered very well during the last financial year, clocking\nThe current volatile environment created due to COVID-19\na revenue recovery of 83% (vs. Financial Year 2019-20) and\nand, various geopolitical issues which impacted supply chain\na growth of 50% over Financial Year 2020-21. E-commerce",
+      "pages": [
+        109
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_020",
+      "text": "a revenue recovery of 83% (vs. Financial Year 2019-20) and\nand, various geopolitical issues which impacted supply chain\na growth of 50% over Financial Year 2020-21. E-commerce\nis likely to increase the Cost of Goods Sold in the short term.\nsales registered 60% growth on account of shifting consumer\npreferences. While Department stores clocked 81% growth\nWomen’s Bags\nover Financial Year 2020-21, recovery has been 65% over\nFastrack Girls Bags registered a healthy growth trend having\nFinancial Year 2019-20.\nserved 1,00,000+ customers. The brand in this category\nexpanded its footprint across the top three Department\nchains and presence of exclusive lines in two of the\nlargest online platforms. The AW21(Autumn-Winter) and\nSS21(Spring-Summer) collections launched during the year\nwere well received in the market. The “Wear your Attitude”\ncampaign along with the trendy, fashionable designs pitched\nwomen’s bags as a wearable fashion accessory to the target",
+      "pages": [
+        109
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_021",
+      "text": "were well received in the market. The “Wear your Attitude”\ncampaign along with the trendy, fashionable designs pitched\nwomen’s bags as a wearable fashion accessory to the target\naudience highlighting the brand vision.\nThe category is expected to grow at minimum 12% CAGR\nover the next 5 years. The consumer opportunity is very\nlarge as they are under-served in terms of style, design and\npurchase preferences.\nIn this category, ~ 65% of the consumers prefer to buy\norganised brands through online and department stores due\nto availability and options. Fastrack Girls bags also reflected\nthe same trend with good off-takes in online sales and\ndepartment stores.\nSKINN has extended its reach with its “Feel your best”\ncampaign. The approach has been to democratise usage of\nfragrances in India and make them part of everyday dressing\nand grooming rituals. The brand continues to build credibility\nand advocacy through consistent, meaningful associations",
+      "pages": [
+        109
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_022",
+      "text": "fragrances in India and make them part of everyday dressing\nand grooming rituals. The brand continues to build credibility\nand advocacy through consistent, meaningful associations\nwith influencers, celebrities and master perfumers. SKINN\nBrand has led the category by being #1 Rank across\ndepartment chains.\nFine Fragrances continue to remain a big opportunity with\ncategory penetration being in low teens and the category is\nexpected to grow at a minimum of 10% CAGR over next 5\nyears. The Masstige segment in fine fragrances contributes\n25% to overall category in department stores and is expected\nto grow to 1.5 times next year. SKINN brand being the leader\nin this segment is likely to leverage it the most as compared\nto other players.",
+      "pages": [
+        109
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_023",
+      "text": "--- PAGE 110 ---\n108 TITAN COMPANY LIMITED Annual Report 2021-22\nINDIAN DRESS WEAR DIVISION\nSarees comprised around 40% of the women’s ethnic\nwear market. The industry is highly fragmented and\nunorganised with an informal supply chain. Authenticity of\nmaterial and transparency in prices are very weak, despite\nbeing a highly penetrated category. Online play and social\nmedia too are becoming very active for this category with\nsocial commerce gaining ground. Wedding-related purchase\naccounts for ~40% of the business and sarees continue to\nbe a key part of the trousseau. The industry is recovering\nfrom the aftermaths of COVID-19 and is expecting a strong\nwedding season in the year ahead.\nThe Indian Dress Wear Division (IDW Division) took major\nstrides forward in all the areas of its business in the Financial\nYear 2021-22 despite disruptions due to COVID-19 in the first\nand the fourth quarter. Overall Financial Year 2021-22 sales",
+      "pages": [
+        110
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_024",
+      "text": "strides forward in all the areas of its business in the Financial\nYear 2021-22 despite disruptions due to COVID-19 in the first\nand the fourth quarter. Overall Financial Year 2021-22 sales\ngrew by 55%. Taneira is emerging as the brand of choice Taneira debuted on Lakme Fashion Week with its signature\nfor Indian women for ethnic wear. With the best of India collection - “The Fusion Edit” that focused on coming\nunder one roof, the IDW Division brings unique ensembles together of multiple crafts from various parts of the country,\nwith traditional authentic weaves in contemporary form that making every product a true masterpiece. Another key\ncelebrate the diverse textiles and craftsmanship from across campaign was Taneira Essentials – it cued the starting price\nthe country. The carefully curated products with exclusive points across fabrics and saree as a comfortable fashionable\ndesigns cater to all kinds of occasions such as festivals, garment for everyday wear.",
+      "pages": [
+        110
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_025",
+      "text": "designs cater to all kinds of occasions such as festivals, garment for everyday wear.\nweddings and special occasions. The brand also successfully\npiloted new categories in kurta and kurta sets. The brand has With a solid plan for expansion set afoot for Financial\ncreated an intimate yet relaxed browsing experience in the Year 2022-23, the year saw many initiatives to strengthen\nstores providing for an easy and elevated shopping experience. the supply chain. To establish a closer connect with the\nweaving community, the existing sourcing centres at Varanasi,\nDuring the last Financial Year, the IDW Division scaled up its Kanchipuram and Indore were upgraded and Jaipur sourcing\noperations with 6 new stores taking the total footprint to 20 centre was established. The brand has taken up the responsible\nstores. Self-browse retail format continued to be the core of task of transforming weavers’ ecosystem by supporting",
+      "pages": [
+        110
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_026",
+      "text": "stores. Self-browse retail format continued to be the core of task of transforming weavers’ ecosystem by supporting\nthe retail formats enhancing customer experience. Over 54 them with technical expertise and improving their working\nTrunks and Pop-ups were also held across India. conditions. The brand is working with weaving societies and\nmajor weavers to upgrade the weaving facilities by setting up a\nclean factory set up with proper ventilation and other facilities\nin Varanasi and Chapa (Chhattisgarh). This will enable the next\ngeneration of weavers to continue to work in a clean work\natmosphere with dignity and earn respectfully.\nThe risks to the category would emerge from the increasing\ninput costs of raw materials like silk and cotton, traditional\nweaving communities moving to other professions and the\nperception of sarees being seen as a traditional apparel not\npreferred by the youth.\nThe IDW Division will continue to focus on retail expansion",
+      "pages": [
+        110
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_027",
+      "text": "perception of sarees being seen as a traditional apparel not\npreferred by the youth.\nThe IDW Division will continue to focus on retail expansion\nand building same store growth, sharpening its customer\nvalue proposition, expanding reach through its e-commerce\nchannel, building design centricity and modernising artisan\nand weavers’ ecosystems.",
+      "pages": [
+        110
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_028",
+      "text": "--- PAGE 111 ---\nManagement Discussion and Analysis 109\n01-60\nCORPORATE\nOVERVIEW\n61-149\nSTATUTORY\nREPORTS\n150-323\nFINANCIAL\nSTATEMENTS\nDESIGN EXCELLENCE CENTRE processes in place to deal with any incidents. The Company\nThe Design Excellence Centre (DEC) is the design arm of carries out continuous risk review and control upgradation\nthe Company, which caters to the design needs of the entire based on the latest threat intelligence and breach and attack\norganisation across categories – Watches, Jewellery, EyeCare, simulation exercises.\nand Fragrances & Fashion Accessories. At DEC, the focus is\non continuously building Design as a unique and compelling The Company has increased its focus on data protection, data\ndifferentiator in the sustainable growth of the various businesses. privacy and third party risk and has rolled out solutions to\nUser-centred design is one of the key strengths of the DEC which enhance customer data and privacy protection. The Company",
+      "pages": [
+        111
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_029",
+      "text": "User-centred design is one of the key strengths of the DEC which enhance customer data and privacy protection. The Company\nis supported by deriving insights through continuous design has been rated by the external agency BitSight with an\nresearch and understanding fashion trends across categories. Advanced Maturity Score through the year and is in the top\n10 percent of consumer goods industry.\nPEOPLE\nThe Company had 7,263 employees on rolls of which\n1,961 were women as on 31st March 2022 and recruited\n483 new employees. The Company also had an attrition of\n547 employees. Of the total head-count, 3,066 employees\nwere engaged in manufacturing, 3,185 in retail and 1,037\nin corporate and support functions. Of the total base, 130\nemployees are differently abled.\nDiversity in Titan begins right at the top; the Company is\ncurrently at par with some of the best companies to work for\nwomen with 15% gender diversity in its Top Management and",
+      "pages": [
+        111
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_030",
+      "text": "Diversity in Titan begins right at the top; the Company is\ncurrently at par with some of the best companies to work for\nwomen with 15% gender diversity in its Top Management and\n34% gender diversity at the entry levels. While the Company\nis at par at the Entry and Top management levels, the efforts\nThe team is focused on creating differentiated products\nat this point are focused towards increasing the gender\npaying close attention to details and has set a benchmark in\ndiversity at mid-management levels. The Company has also\nthe world of jewellery, watches and eyewear and has been\nbeen successful in maintaining a pay equity for both genders\nwidely influential in defining fashion and introducing new\nacross levels ensuring that it builds an equitable workplace.\nconcepts with milestone collections and signature styles. By\nThe women’s share of high performance and promotions are\nthe amalgamation of creative ideas with in-depth emotional",
+      "pages": [
+        111
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_031",
+      "text": "concepts with milestone collections and signature styles. By\nThe women’s share of high performance and promotions are\nthe amalgamation of creative ideas with in-depth emotional\nvery close to the men’s share in the organisation, with more\ndetailing of the product, the Company has been able to\nnumber of women moving to higher band roles as compared\nproduce a unique experience for the consumers.\nto men in the Financial Year 2020-21.\nWinning the Global Red Dot award for EyeCare design has\nThe Company is committed to embed Diversity, Equity\nbeen one of the key highlights of the year. This prestigious\nand Inclusion across everything, focusing on three core areas -\naward is reserved for the best product in the category. Some\nincreasing gender representation across managerial levels,\nof the very successful collections launched this year across\nstrengthening diversity enabling processes and building a\nbusinesses pushed the boundary of design and brought in",
+      "pages": [
+        111
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_032",
+      "text": "of the very successful collections launched this year across\nstrengthening diversity enabling processes and building a\nbusinesses pushed the boundary of design and brought in\nculture of inclusivity, with an immediate goal to increase the\ndifferentiated looks, techniques and innovation.\nnumber of ‘Women in Retail and Sales’.\nCYBER SECURITY\nCyber Security has become critical with the increased\nadoption of Digital across all businesses of the Company.\nThe Company has been investing in the upgradation of the\nCyber Security resources and infrastructure as part of a multi-\nyear Board monitored program. The Company has adopted\nthe NIST Cyber Security Framework and has deployed tools,\ntechnologies and processes across the Identify, Protect,\nDetect, Respond and Recover spectrum of solutions. A range\nof solutions from state-of-the-art anti-malware EDR solution\nto various intrusion detection and prevention systems protect\nthe Company’s digital assets both in the data centre and",
+      "pages": [
+        111
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_033",
+      "text": "of solutions from state-of-the-art anti-malware EDR solution\nto various intrusion detection and prevention systems protect\nthe Company’s digital assets both in the data centre and\ncloud deployments. A security operations centre monitors\nthe infrastructure round-the-clock with robust response",
+      "pages": [
+        111
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_034",
+      "text": "--- PAGE 112 ---\n110 TITAN COMPANY LIMITED Annual Report 2021-22\nStarting this calendar year, the Company launched a set Employee Relations\nof new inclusive policies – Travel, Non-Metro Posting The Company continues to build on its relations with the\nBenefits, enabling women in the Company to choose the unionised employees with the mantra of trust, transparency\nfastest and safest options for travel and stay for business and togetherness.\ntravels and Parental Support, the objective of which was to\ncreate a gender-neutral policy and give fathers opportunity Voluntary Retirement Scheme 2022\nto actively partner in the journey of parenting and to be\nWith the idea of enabling employees desirous of exploring\ninclusive to all mediums of becoming a parent (Adoption\nalternate interests, pursue entrepreneurship, focus on\nand Surrogacy) for single or married parent or same sex\npersonal health, take care of family or pursue other vocations,",
+      "pages": [
+        112
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_035",
+      "text": "alternate interests, pursue entrepreneurship, focus on\nand Surrogacy) for single or married parent or same sex\npersonal health, take care of family or pursue other vocations,\npartners and truly create a policy that is contemporary and\nVoluntary Retirement Scheme 2022 was announced on\nmeets the needs of today.\n4th March 2022. About 90 employees across the Company\navailed the Scheme.\nOn 8th March, Women’s Day, the Company launched its\nvery first women’s network – NoW (Network of Women).\nRISKS AND OPPORTUNITIES\nThis network is aimed towards providing a platform for\nwomen across cities, businesses and functions, to share While the opportunities are covered in each of the business\nideas, aspirations, experiences, dilemmas and to also help the divisions above, the geopolitical risks and cyber security risks\nCompany create more inclusive, more equitable and more at the Company level and any regulatory changes particularly in",
+      "pages": [
+        112
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_036",
+      "text": "Company create more inclusive, more equitable and more at the Company level and any regulatory changes particularly in\ndiversified teams all around. the jewellery industry are the key risks identified. The Company\nis geared up to face any geopolitical risks that may potentially\nTELL ME 2021 disrupt the supply chain operations of the Company.\nThe Tell Me is a benchmark process through which employees\nget a chance to communicate directly with the Managing Further, since the Company has now expanded in the\nDirector of the Company. Tell Me has a legacy of 15+ years international markets, any local regulatory changes in the\nand has proved to be an honest representation of the Voice respective markets may impact its operations.\nof the Employee.\nThe Company, as part of its risk mitigation measures, has\nThe 2021 version of Tell Me was pivoted to experiment with identified appropriate action points in consultation with the",
+      "pages": [
+        112
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_037",
+      "text": "of the Employee.\nThe Company, as part of its risk mitigation measures, has\nThe 2021 version of Tell Me was pivoted to experiment with identified appropriate action points in consultation with the\na different format of meeting small homogenous cohorts of Risk Management Committee.\nemployees across different locations and businesses of the\nCompany and the Chief People Officer was included as an INTERNAL CONTROL SYSTEMS AND THEIR\nactive listener, along with the Managing Director. ADEQUACY\nDuring the year, the Company has reviewed its Internal\nThe Managing Director and the Chief People Officer met\nFinancial Control (IFC) systems and has continually contributed\n50 groups covering 500+ employees over 70+ hours, across\nto the establishment of a more robust and effective IFC\nthe length and breadth of the Company. The format of the\nframework, prescribed under the ambit of Section 134(5)\nsession was kept simple; it was purely a listening session.",
+      "pages": [
+        112
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_038",
+      "text": "the length and breadth of the Company. The format of the\nframework, prescribed under the ambit of Section 134(5)\nsession was kept simple; it was purely a listening session.\nof Companies Act, 2013. The preparation and presentation\nThe qualitative inputs from the employees have been taken\nof the financial statements is pursuant to the control criteria\ninto cognizance.\ndefined considering the essential components of Internal\nControl – as stated in the “Guidance Note on Audit of Internal\nCapability Building\nFinancial Controls over Financial Reporting” issued by the\nThe Company continued to invest in leadership development\nInstitute of Chartered Accountants of India (ICAI).\nprograms across the 4 tiers namely Top Management\nDevelopment (TMD), Senior Management Development\nThe control criteria ensures the orderly and efficient\n(SMD), Emerging Leaders Program (ELP) and Young Leaders\nconduct of the Company’s business, including adherence\nProgram (YLP). In addition, the Company also introduced",
+      "pages": [
+        112
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_039",
+      "text": "(SMD), Emerging Leaders Program (ELP) and Young Leaders\nconduct of the Company’s business, including adherence\nProgram (YLP). In addition, the Company also introduced\nto its policies, the safeguarding of its assets, prevention and\na new program called Sales Excellence Program (SEP)\ndetection of frauds and errors, accuracy and completeness of\nwhich focussed on building a talent pipeline for sales\nthe accounting records and the timely preparation of reliable\nmanagement roles.\nfinancial information.\nThe Company further strengthened its capability-building\nplatform TitanU with 500+ modules on core engineering Based on the assessment carried out by the Management\ntopics. Several blended developmental journeys through and the evaluation of the results of the assessment, the\nTitanU were launched, which encompass Digital Learning, Board of Directors are of the opinion that the Company has",
+      "pages": [
+        112
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_040",
+      "text": "TitanU were launched, which encompass Digital Learning, Board of Directors are of the opinion that the Company has\nVirtual and Classroom Instructor-led Learning and an adequate Internal Financial Controls system, operating\nproject work. effectively as at 31st March 2022.",
+      "pages": [
+        112
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_041",
+      "text": "--- PAGE 113 ---\nManagement Discussion and Analysis 111\n01-60\nCORPORATE\nOVERVIEW\n61-149\nSTATUTORY\nREPORTS\n150-323\nFINANCIAL\nSTATEMENTS\nThere is an active internal audit function carried out partly appropriate. The Internal Audit department is staffed by\nby the internal resources and the balance activity outsourced qualified and experienced personnel and reports directly to\nto chartered accountant firms. As part of the efforts to the Audit Committee of the Board. The Audit Committee\nevaluate the effectiveness of internal control systems, the regularly reviews the audit findings as well as adequacy and\ninternal audit department reviews control measures on a effectiveness of the internal control measures.\nperiodic basis and recommends improvements, wherever\nSEGMENT WISE PERFORMANCE\n(` in crore)\nSegment Results Year Ended Year Ended\n31st March 2022 31st March 2021\n(Audited) (Audited)\nNet Sales/Income from Operations\nWatches 2,309 1,580\nJewellery 24,313 18,631\nEyeCare 517 375",
+      "pages": [
+        113
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_042",
+      "text": "(` in crore)\nSegment Results Year Ended Year Ended\n31st March 2022 31st March 2021\n(Audited) (Audited)\nNet Sales/Income from Operations\nWatches 2,309 1,580\nJewellery 24,313 18,631\nEyeCare 517 375\nOthers 154 98\nCorporate (Unallocated) 163 99\nTotal 27,456 20,783\n(` in crore)\nSegment Results Year Ended Year Ended\n31st March 2022 31st March 2021\n(Audited) (Audited)\nProfit/(Loss) from segments before finance costs and taxes\nWatches 108 (65)\nJewellery 3,027 1,686\nEyeCare 50 23\nOthers (36) (45)\nTotal 3,149 1,599\nLess: Finance costs 195 181\nCorporate (unallocated) (22) (185)\nProfit before taxes 2,932 1,233\n(` in crore)\nSegment Net Assets Year Ended Year Ended\n31st March 2022 31st March 2021\n(Audited) (Audited)\nWatches 1,351 1,254\nJewellery 4,998 1,516\nEyeCare 194 193\nOthers 117 80\nCorporate (unallocated) 2,713 4,510\nTotal 9,373 7,553\nHOW THE COMPANY FARED\nSome of the key financial indicators are as below:\nFY 2021-22 FY 2020-21 FY 2019-20\nSales to Net fixed assets (No. of times) 25 20 18",
+      "pages": [
+        113
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_043",
+      "text": "Total 9,373 7,553\nHOW THE COMPANY FARED\nSome of the key financial indicators are as below:\nFY 2021-22 FY 2020-21 FY 2019-20\nSales to Net fixed assets (No. of times) 25 20 18\nSales to Debtors (No. of times) 55 71 93\nSales to Inventory (No. of times) 2 3 3\nRetained Earnings - Rupees in crore 6,104 4,279 3,758",
+      "pages": [
+        113
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_044",
+      "text": "--- PAGE 114 ---\n112 TITAN COMPANY LIMITED Annual Report 2021-22\nFY 2021-22 FY 2020-21 FY 2019-20\nReturn on Capital Employed (EBIT) 38% 22% 35%\nReturn on Net Worth 26% 12% 23%\nInterest Coverage Ratio* 1,049 57 143\nCurrent Ratio 2 2 2\nDebt Equity Ratio 0.2 0.2 0.1\nOperating Profit Margin %* 10.8% 6.7% 10.5%\nNet Profit Margin 8.0% 4.3% 7.6%\nSIGNIFICANT CHANGES IN KEY FINANCIAL RATIOS\nDuring the year, following are the key financial ratios of the Company where there was a change of 25% or more as compared\nto the immediate previous financial year\nFY 2021-22 FY 2020-21 % change\nInterest Coverage Ratio 1,049 57 1,740\nOperating Profit Margin 10.8% 6.7% 62\nNet Profit Margin 8.0% 4.3% 86\nCHANGE IN RETURN ON NET WORTH\nThe details of change in Return on Net Worth of the Company as compared to the previous year is given below:\nRatios FY 2021-22 FY 2020-21 % change\nReturn on Net Worth 26% 12% 117",
+      "pages": [
+        114
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_045",
+      "text": "The details of change in Return on Net Worth of the Company as compared to the previous year is given below:\nRatios FY 2021-22 FY 2020-21 % change\nReturn on Net Worth 26% 12% 117\n*Note: The performance of the Divisions were better during Financial Year 2021-22 as compared to Financial Year 2020-21. This was due\nto lower store closures in the Financial Year 2021-22. Hence, this has resulted in an increase in the profit before tax by 138%, which in turn\nimpacted the respective ratios having a variance of more than 25%.\nDISCLOSURE OF ACCOUNTING TREATMENT The Management is approaching the Financial Year 2022-23\nThe financial statements of the Company have been prepared with a new vigour and is confident that it will be able to\nin accordance with the Indian Accounting Standards (Ind-AS) overcome all the challenges that come its way.\nnotified under the Companies (Indian Accounting Standards)\nRules, 2015 and Companies (Indian Accounting Standards) CAUTIONARY STATEMENT",
+      "pages": [
+        114
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_046",
+      "text": "notified under the Companies (Indian Accounting Standards)\nRules, 2015 and Companies (Indian Accounting Standards) CAUTIONARY STATEMENT\n(Amendment) Rules, 2016 read with Section 133 of the Statements in the Management Discussion and Analysis\nCompanies Act, 2013.\ndescribing the Company’s objectives, projections, estimates\nand expectations may be forward-looking statements\nOUTLOOK FOR FINANCIAL YEAR 2022-23\nwithin the meaning of applicable securities laws and\nAt an overall level, the circumstances of Financial Year\nregulations. Actual results could differ materially from those\n2022-23 appear better than Financial Year 2021-22 with\nexpressed or implied. Important factors that could make\nless uncertainty.\na difference to the Company’s operations include, among\n• The return to normalcy of the economic conditions others, economic conditions affecting demand/supply and\nwould bode well for the Company’s customers (the price conditions in the domestic and overseas markets in",
+      "pages": [
+        114
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_047",
+      "text": "would bode well for the Company’s customers (the price conditions in the domestic and overseas markets in\nMiddle Class and the Upper Middle Class) with virtually which it operates, changes in the Government regulations,\nall companies increasing the pace of hiring and giving tax laws and other statutes, any epidemic or pandemic,\nout raises to their employees, with its cascading effects\nnatural calamities over which we do not have any direct/\non other segments of the population\nindirect control.\n• Given the Company operates in the industries having\nRatios given in notes as part of Financials differ from ratios\nlow formalisation, the opportunity for the Jewellery\nDivision in particular is huge considering the increasing given in Discussion & Analysis as the ratios in Financials are\nper capita growth in income in India in the next five years computed purely based on formulas given in the Guidance\nNote issued by the ICAI.\n• The focus of the Company in the international markets is",
+      "pages": [
+        114
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "titan_company_fy22_operational_mda_048",
+      "text": "per capita growth in income in India in the next five years computed purely based on formulas given in the Guidance\nNote issued by the ICAI.\n• The focus of the Company in the international markets is\nexpected to increase the top line considerably The figures in the Management Discussion and Analysis\n• The emerging businesses of the Company have rapid are commentaries by the Businesses and are basis\nplans of expansion and should see increase in the retail business metrics which may differ from the Financials in\nfootprint of the Company the Annual Report.",
+      "pages": [
+        114
+      ],
+      "metadata": {
+        "company": "Titan_Company",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "HIGH",
+        "revenue": 28799.0,
+        "pat": 2173.0,
+        "operating_profit": 3122.0,
+        "total_assets": 21194.0,
+        "total_equity": 9333.0,
+        "total_debt": 4.0,
+        "cfo": 2904.0,
+        "capex": 224.0,
+        "fcf": 2680.0,
+        "roce": 33.44,
+        "roe": 23.28,
+        "operating_margin": 10.84,
+        "pat_margin": 7.55,
+        "ebitda_margin": 12.23,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 28.04,
+        "pat_cagr": 15.37,
+        "trends": {
+          "roce": "↑",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "↓"
+        },
+        "context_flags": [
+          "CFO negative in FY25 (Rs.-541 Cr)"
+        ],
+        "market_cap": 359251.56,
+        "current_price": 4046.6,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    }
+  ]
+}

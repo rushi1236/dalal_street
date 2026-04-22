@@ -1,0 +1,33 @@
+{
+  "train_start": "2015-01-01",
+  "train_end": "2022-12-31",
+  "val_start": "2023-01-01",
+  "val_end": "2023-12-31",
+  "test_start": "2024-01-01",
+  "test_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "holdout_end": "2025-10-17",
+  "train_rows": 28368,
+  "val_rows": 3920,
+  "test_rows": 3936,
+  "holdout_rows": 3184,
+  "assets": [
+    "NSEI",
+    "RELIANCE.NS",
+    "TCS.NS",
+    "INFY.NS",
+    "HDFCBANK.NS",
+    "ICICIBANK.NS",
+    "HINDUNILVR.NS",
+    "AXISBANK.NS",
+    "KOTAKBANK.NS",
+    "SBIN.NS",
+    "BHARTIARTL.NS",
+    "ASIANPAINT.NS",
+    "MARUTI.NS",
+    "TITAN.NS",
+    "LT.NS",
+    "WIPRO.NS"
+  ],
+  "created_at": "2025-12-20T13:09:54.746847"
+}

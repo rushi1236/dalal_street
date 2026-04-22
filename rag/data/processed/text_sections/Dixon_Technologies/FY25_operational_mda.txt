@@ -1,0 +1,752 @@
+Dixon Technologies - FY25
+Management Discussion & Analysis
+================================================================================
+
+
+--- PAGE 89 ---
+Dixon Technologies (India) Limited
+Management Discussion and Analysis
+Global economy1 strong growth, reflecting India’s increasing role in these critical
+global sectors.
+The global economy experienced steady growth of 3.2%
+despite navigating significant challenges, including geopolitical
+India also saw a 26% year-on-year increase in Foreign
+instability, a slowdown in China, and policy uncertainties in major Direct Investment (FDI) inflows, signalling growing investor
+economies. Investor sentiment remained cautious, reflected in confidence.3 The country’s position as the third-largest recipient
+rising bond yields across developed nations, driven by concerns of greenfield investments demonstrates its potential as a hub for
+over inflation, geopolitical tensions, and potential disruptions in technological advancements, particularly in the electronics and
+monetary policies. manufacturing sectors.
+Global inflation continued to ease, with the IMF projecting an
+Outlook
+average of 4.2% in 2024, down from 6.7% in 2023. This decline
+was largely attributed to successful disinflationary efforts in India’s economic outlook remains optimistic, driven by strong
+advanced economies. However, inflationary pressures remained domestic fundamentals and a robust growth trajectory. The
+in select regions, where central banks took a measured approach country is projected to maintain its position as one of the world’s
+to monetary easing. fastest-growing economies, with real GDP growth expected
+between 6.3% and 6.8% for FY 2025-26. This growth is likely to
+be driven by reduced inflation, favourable weather conditions
+Outlook
+boosting agricultural output, and enhanced rural consumer
+The global economic outlook remains cautiously optimistic, with
+spending. Infrastructure spending has grown significantly,
+projected stable growth at 3.3%. Disinflationary trends, driven by
+increasing by 38.8% between FY 2019-20 and FY 2023-24, with
+a cooling labour market and declining oil prices, are expected
+further capital expenditure expected in the latter half of FY 2024-
+to continue, creating a conducive environment for central banks
+25 to stimulate demand and attract private sector investment.4
+to transition toward more expansionary monetary policies.
+Inflation is forecasted to ease to 4.3% by the end of CY2025, India is also poised to benefit from increased foreign direct
+signalling a steady global economic recovery, particularly in investment (FDI), especially as multinational corporations seek
+emerging markets. cost-effective expansion opportunities. Government initiatives
+like the Production-Linked Incentive (PLI) scheme will continue
+While challenges, such as geopolitical tensions and structural
+to benefit Indian manufacturing and export markets. The
+issues in key emerging markets like China, persist, the
+country’s strategic advantage, such as currency depreciation
+overall outlook reflects the potential for growth, supported by
+making exports more competitive and emergence as an
+government initiatives and fiscal consolidation efforts. The US is
+attractive manufacturing destination, is expected to bolster the
+likely to see growth from tax cuts and deregulation, with some
+sector’s growth.
+positive spillover effects globally.
+Global Electronics Industry
+Indian economy2
+The global electronics industry is experiencing a rapid growth,
+India’s economy demonstrated remarkable resilience in FY 2024-
+fuelled by technological advancements and an ever-growing
+25, with GDP growth estimated between 6.5% and 6.7% despite
+demand across various industries. Key drivers include the surge in
+global economic turbulence and geopolitical tensions, India’s
+automation within manufacturing processes, increasing reliance
+economic performance remained strong, supported by robust
+on cutting-edge healthcare technologies and the integration
+rural consumption, driven by favourable agricultural output, while
+of electronics into everyday consumer products and modern
+urban consumption showed signs of plateauing. The services
+vehicles. The sector’s growth is also propelled by innovations in
+sector continued to be a key growth driver.
+artificial intelligence, the Internet of Things (IoT) and the push for
+Manufacturing industry experienced a slowdown however sustainable solutions in energy and transportation.
+manufacturing exports, particularly in high-value industries such
+In 2024, the global electronics market is valued at US$~4 trillion,
+as electronics strengthened India’s position in global value chains.
+However, geopolitical uncertainties and supply chain disruptions, with projections indicating robust growth at a Compound Annual
+have impacted export growth. The electronics industry, particularly Growth Rate (CAGR) of 6.5% over the next four years.5 As
+semiconductor and automotive components, has displayed technology continues to evolve and newer innovations become
+1Source : https://www.imf.org/en/Publications/WEO/Issues/2025/01/17/world-economic-outlook-update-january-2025
+2https://rbidocs.rbi.org.in/rdocs/Bulletin/PDFs/0BULLETIN1902202511121856672D4108BDFC7006125E1CDE.PDF
+3https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/dec/doc20241212470801.pdf
+4https://ddnews.gov.in/en/govt-bullish-on-creating-robust-infra-private-sector-must-reciprocate-too-economic-survey/
+5https://www.researchandmarkets.com/reports/5781043/electrical-electronics-global-market-report
+138 Engineering Excellence Focused on the future
+
+--- PAGE 90 ---
+more pervasive across industries, they are expected to create more opportunities and position electronics as one of the critical
+contributors to the global economy.
+Evolution of EMS Industry
+EMS began in the 1970s with the SMT for PCBs was developed in ODM providers evolved and
+entry of the 1st EMS company, the early 1990s, allowing for faster progressed to the front end of the
+Solectron (Flex) in 1977. assembly of electronics. value chain, involving in product
+Prior to that electronics More complex PCBs were design, assembly, testing, and
+manufacturing and PCB assembly manufactured through this mass manufacturing.
+was done in-house by OEMs. technology benefitting the EMS In established segments such as
+EMS providers were primarily industry manifold. telecommunications and consumer
+engaged in contract manufacturing. electronics, ODMs grew rapidly
+1980 1990-2000 2010-2020
+1980-1990 2000-2010 2020>
+As a result of downsizing by EMS industry witnessed Manufacturers are being
+many OEMs during the economic enormous increase in demand, compelled to produce items in
+recession in the late 1990s, consumer electronics, EDP response to the increase of greener
+the contract manufacturing equipment, and communication electronics devices and the need
+business grew rapidly equipment industries saw for recyclable products .
+EMS providers were able to increased competition.
+enhance and expand their There were major changes in
+production capabilities to meet semiconductor with the usage of
+growing demand. fabless semiconductors.
+Source: Frost & Sullivan
+As technology advances, the size of the components and the circuits usually become smaller. Electronics manufacturing is observing
+substantial traction in the adoption of advanced robots, due to their capability to perform tasks at enhanced precision levels. Artificial
+intelligence is another transformative technology in the EMS segment, primarily changing the way the machines’ function and
+interconnect. Partnerships, mergers, JV Agreements, and other types of strategic initiatives are becoming more and more prevalent
+among the Brands, EMS providers, OEMs, ODMs, and stakeholders as they work to familiarize themselves with the speedy transitions
+in the manufacturing space.
+Corporate
+Overview
+Integrated Annual Report 2024-25
+Statutory
+Reports
+Financial
+Statements
+139
+
+--- PAGE 91 ---
+Dixon Technologies (India) Limited
+Range of services offered by EMS companies globally
+EMS companies can be contracted at different points in the manufacturing process. While large EMS companies have the capability
+to offer an entire range of services starting from design, sourcing components, assembly, and testing (also known as ODM), small and
+mid-size EMS companies offer primarily assembly and testing services (referred as OEMs).
+Product Testing
+Component Sourcing and Fabrication
+Testing the product performance
+Procure components from select
+and identifying defects
+vendors and do fabrication work.
+Prototype Box Assembly
+Prototyping of electronics Housing of PCBA in a
+schematic on a breadboard or Electronic small enclosure
+another platform Manufacturing
+Services
+Product Design System Integration
+Conceptualizing and design of Bringing together the component
+electronic products sub-systems into one system
+After service
+Repair and
+remanufacturing process
+Globally, EMS market is well established, and most service providers have high maturity levels in component fabrication, system
+assembly & testing. In the last few decades, the market has expanded to offer design & development services & after sales services
+such as repair and remanufacture, marketing, & product lifecycle management. Recently, some participants have even started offering
+software solutions due to the increased penetration of digitization in the end markets they serve.
+Key drivers for the growth of Global EMS industry
+Technological advancements and The development of new manufacturing technologies and the emerging end-use sectors,
+acceptance of smart home devices such as the Internet of Things (IoTs), are expected to boost demand for the EMS industry.
+The electric vehicle market will be the most lucrative in the automotive industry over the next
+Greater emphasis on vehicle
+decade. The increased electronic content in each vehicle, energy-related modules and sub-
+electrification
+assemblies, as well as charging infrastructure will require an overall electronic ecosystem.
+Most of the large manufacturing companies are investing heavily in upgrading the technology
+Technological upgrade of facilities
+of their facilities by adopting digitization and industry 4.0 concepts.
+The dependence created by electronics in product development activities across all verticals
+Product development activities will turn out to be a significant driver for EMS, especially in consumer electronics and
+automotive segments where new devices and systems are being developed.
+The COVID-19 pandemic has currently increased the requirement for EMS services. This will
+Accelerated demand post subdue in the mid to long-term once inventory is created. Furthermore, the growing demand
+COVID-19 for wearables and smart medical devices increases the need for smaller, flexible and light-
+weight products in the healthcare business
+Source: B&K Research
+140 Engineering Excellence Focused on the future
+
+--- PAGE 92 ---
+Challenges / market restraints hindering the growth of Global EMS industry
+Presence of market A high number of market participants in all areas results in competitive pricing which reduces
+participants is high market revenue potential.
+Most of the market participants face challenges with respect to the operating margin. In
+Shrinking operating
+the EMS industry, profit margins are relatively low. As component prices are based on an
+margin
+average, the key focus is the labor costs.
+Complex structure and Supply chain delays causing shortage of components are likely to impact the revenue in the
+delay in supply chain short term. Overall, the impact of transformation is very low in the mid and long term.
+Shortened product The EMS sector should be able to handle the rise in demand if it reaches exceptional heights.
+lifecycles and If demand falls, EMS companies must have a strategy in place for the idle raw materials or
+uncertain demand machinery.
+Regulatory Stringent local laws and trade pricing influence the EMS sector, driving OEMs to build in-
+Compliances house manufacturing capabilities.
+There is substantial competition for R&D personnel, qualified technical experts, sales and
+Skilled labour
+marketing professionals and post-sales services providers, and the attrition rate is rising in
+shortage
+the EMS industry.
+Source: B&K Research
+Global EMS Industry The electronics market in India is further projected to increase
+to USD 345.7 Billion in 2027. This remarkable growth has
+The Global EMS market is traditionally comprised of companies
+been driven by a shifting industry landscape, shaped by a
+that manufacture electronic products, predominantly assembling
+combination of regulatory reforms, economic incentives, and
+components on Printed Circuit Boards (PCBs) and box builds
+evolving geopolitical dynamics that have collectively accelerated
+for major brands.
+domestic electronics manufacturing.
+Today brands are seeing more value from EMS companies, leading
+to involvement beyond just manufacturing services to product design
+and developments, testing, after-sales services, such as repair,
+remanufacturing, marketing, and product lifecycle management.
+%
+5
+The global electronic manufacturing services (EMS) market size was 3.
+2
+R
+valued at USD 610 billion in 2024. The market is projected to grow G
+A
+C
+from USD 648 billion in 2025 to USD 1,033 billion by 2032, exhibiting
+a CAGR of 6.9% during the forecast period. (Source https://www.
+fortunebusinessinsights.com/electronic-manufacturing-services-
+ems-market-105519)
+Critical factors driving this growth are increasing disposable income,
+CAGR
+16.3%
+emerging and multiple disruptive technologies, improved acceptability of
+audio and video broadcasting, higher internet penetration, inclination of
+the youth towards next gen technologies, emergence of e-commerce etc.
+Indian Electronics Industry
+India’s electronics industry is witnessing rapid expansion,
+making it one of the fastest-growing sectors in the country. The
+total market size has more than doubled from USD 87 billion in
+2020 to an estimated market size of USD 228 billion in 2025. This Source: Maia Research, CareEdge Research
+reflects a robust CAGR of around 21.2%. Note: E indicates Estimated; P indicates Projected
+8.45
+61YC
+8.66
+71YC
+7.87
+81YC
+3.38
+91YC
+4.78
+02YC
+4.701
+12YC
+3.031
+22YC
+0.251
+32YC
+4.381
+42YC
+4.822
+E52YC
+7.182
+P62YC
+7.543
+P72YC
+Corporate
+Overview
+Integrated Annual Report 2024-25
+Statutory
+Reports
+Financial
+Statements
+141
+
+--- PAGE 93 ---
+Dixon Technologies (India) Limited
+Key Industries in Electronics Sectors and its growth drivers
+Mobile Phones Consumer electronics Industrial electronics Electronic components Auto electronics
+Rising disposable Rising disposable Need for efficient Focus on import Increasing
+income income productivity in industries substitution to electronics content
+and urbanization and urbanization through use of smart drive increased in vehicles such as
+meters, sensors and domestic manufacturing infotainment systems
+automation equipment
+Strategic electronics IT hardware LED lighting Telecom equipment Wearables and
+Demand for Rising disposable Rising disposable Increasing need for Hearables
+navigation systems, income income routers, modems
+Rising disposable
+radars, sonars and urbanization and urbanization and FWA devices
+income
+and satellite-
+and urbanization
+based communication
+but also as a destination for high-quality design work. Many
+Indian EMS industry
+multinational corporations have established or expanded captive
+The global landscape of electronic design and manufacturing is
+centers in India.
+changing significantly, and revised cost structures have shifted
+the attention of multinational companies to India. At present, Indian EMS industry has since then embarked on an upward
+the Indian government is attempting to enhance manufacturing journey. With most of the global mobile phone manufacturers
+capabilities across multiple electronics sectors and to establish and their supply chain partners investing in manufacturing, the
+the missing links to make the Indian electronics sector globally Indian EMS industry is well poised to unlock its true potential in
+competitive. India is positioned not only as a low-cost alternative, the coming years.
+Business Model of Indian EMS companies
+Component
+Manufacturing Logistics
+and Sourcing
+Value Chain
+Functions
+Product Design Manufacturing After-sales service
+and Development
+EMS
+ODM
+The total addressable ESDM market in India was valued at INR 2.65 trn (US$ 36 bn) in FY21 and is expected to grow to INR 9.97 trn
+(US$ 135 bn) in FY26 with a CAGR of 30.3%. Contribution of Indian EMS companies is around 40% with a value of INR 1.07 trn (US$ 14
+bn) in FY21. This is expected to grow at 41.1% CAGR to reach INR 5.98 trn (US$ 81 bn) by FY26. India is positioned as a destination
+for high-quality design work, not only as a low-cost alternative. Many multinational companies have established and expanded captive
+centres in the country. Most brands prefer engaging EMS partners for contract manufacturing, but the ODM model is slowly gaining
+traction in India, where brands collaborate with ODMs on product development. Many EMS players are gradually expanding to provide
+complete design services in addition to contract manufacturing/ original equipment manufacturing.
+142 Engineering Excellence Focused on the future
+
+--- PAGE 94 ---
+EMS addressable market vs contribution of EMS companies
+1,069 5,980
+1,645
+7,973 20,873
+6,711
+2,654 FY21 FY26E
+9,966
+20,133
+4,975
+Indian electronics market Domestic electronics production EMS addressable market
+Values: INR Bn India’s contribution Indian EMS market
+Source: Frost & Sullivan, B&K Research
+Key growth drivers for Indian EMS Industry
+- Factors such as stable growth outlook for the economy, Digital India programme, rising
+Improvement in
+disposable incomes, changing lifestyles, emerging work from home culture, expansion of
+demand and supply
+organized retails to tier 2 and tier 3 cities, improving electricity and internet infrastructure,
+scenario
+and better logistics infrastructure will provide additional impetus to the industry.
+- Simplifying procedures, reduce the burden of additional taxes on start-ups, strengthen
+the IP protection framework to position India as an attractive business destination and is
+Ease of doing also evolving as an innovation driven R&D destination for global companies.
+business in India
+- Indian government has implemented incentives and policies to attract investment,
+enhance exports, and improve the ease of doing business in the country.
+- Rising costs and changing geopolitical dynamics have led OEMs to consider diversifying
+China + 1 Strategy their manufacturing operations, with India being a preferred destination due to its
+infrastructure and cost advantages.
+Atmanirbhar Bharat - Government self-reliant India campaign along with the focus on the CAPEX and R&D
+(Make in India has given a strong push to the domestic marketplace, which is very significant to India’s
+initiative) economic growth.
+- The government of India has launched numerous incentive schemes such as PLI Scheme,
+Government Scheme for Promotion of Manufacturing of Electronic Components and Semiconductors,
+incentives and Modified Electronics Manufacturing Clusters Scheme (EMC 2.0), Merchandise Exports
+scheme from India Scheme (MEIS) leading to manufacturing growth, reduced dependence on the
+imports and promoted the exports.
+- European Telecom and Networking Products dealers Ericsson and Nokia have conveyed
+their intention to increase existing manufacturing operations in India to support their
+Development of
+worldwide supply chain.
+electronics ecosystem
+by global and - Nokia and Ericsson are also going to target the BSNL big ticket 4G contract expansions
+domestic players after the government of India removed some clauses which previously prohibited them
+from participating.
+- India has tightened the quality controls for the electronic products to restrain the rising
+BIS certification import of the cheap electronic items and boost the local manufacturing, requiring
+business to register with the BIS for government clearance.
+- To reduce dependence on imports in the long run, sourcing of electronic components
+Import substitution should be met through local manufacturers with the help of various incentives and
+policies.
+Source: B&K Research
+Corporate
+Overview
+Integrated Annual Report 2024-25
+Statutory
+Reports
+Financial
+Statements
+143
+
+--- PAGE 95 ---
+EMS industry, which traditionally was skewed toward contract
+manufacturing, is now gradually shifting upward the value chain
+and increasingly the players are looking towards more designing
+of the products and giving solutions due to higher margins in the
+ODM, and better stickiness of business as compared to contract
+manufacturing which typically needs high asset turnover as it
+commands lower margins. The industry is also venturing into
+Joint design development (JDM) business wherein the EMS
+players collaborate with brands to design and manufacture the
+products. While the ODM services are on the rise, its share in
+total pie is expected to remain constant in India and increase
+gradually in global mix.
+India’s EMS industry is dominated by Mobile phones, Consumer
+electronics, and Automotive segments which is ~80% of the
+market. However, segments like wearables and hearables,
+Telecom & IT Hardware are likely to witness higher and faster
+growth over the next few years.
+Segment Overview
+Mobile phones
+India has emerged as the second-largest smartphone market in
+the world.6 India Smartphone Market was valued at USD 54.7
+Billion in 2024 and is expected to reach USD 78.9 Billion by 2030
+with a CAGR of 8.2% (Source:https://www.techsciresearch.com/
+report/india-smartphone-market/28424.html).
+%
+%2
+2
+4%
+3%
+4%
+FY23
+62%
+14%
+%9
+Dixon Technologies (India) Limited
+This dynamic industry remains a key contributor to the EMS
+industry, accounting for 62% of the market.
+The mobile phone business delivered exceptional performance
+in FY 2024–25, with revenues reaching ₹INR 28,116 crs, reflecting
+a robust 208% year-on-year growth. We have deepened
+engagements with leading global smartphone brands, reinforcing
+Dixon’s position as a trusted manufacturing partner. To support
+this momentum, we now operate seven mobile manufacturing
+facilities with a combined annual capacity exceeding 60
+million smartphones.
+We continue to maintain a strong order book with existing
+clients and have added new customers, bolstering both
+domestic operations and export potential. During the year, we
+acquired Ismartu India Pvt. Ltd., now a Dixon subsidiary, which
+manufactures smartphones for brands such as Nothing and
+Transsion (Infinix, Tecno, itel), including exports to Africa.
+To further scale operations and enhance technology depth, we
+have entered into a joint venture with Vivo, where Dixon will hold a
+51% stake. PN3 application for FDI approval has been filed, and
+definitive agreements are in advanced stages. Construction of our
+flagship mobile manufacturing facility in Noida (~1.2 million sq.
+ft.) is underway and targeted for completion by Q4 FY 2025–26.
+% 7%
+% 3
+%2
+2
+9%
+4% FY28E
+59%
+14%
+Mobile Phones CEA Automotive IT
+Telecom Lighting Medical Others
+Source: B&K Research
+6https://pib.gov.in/PressReleasePage.aspx?PRID=1920586
+144 Engineering Excellence Focused on the future
+
+--- PAGE 96 ---
+Domestic manufacturing of washing machines in India stood at
+8.9 million units in FY24. (Source- Frost & Sullivan Analysis)
+Our washing machine business continues consistent growing
+performance with an annual revenue of INR 1,366 crs for FY
+Consumer electronics7
+24-25 & continues to scale across both Fully Automatic and
+India television market is projected to witness a CAGR of 8.36%
+Semi-Automatic categories. Fully Automatic Top Load (FATL)
+during the forecast period FY2026-FY2033, growing from USD
+capacities are being expanded at our Tirupati facility to cater to
+11.5 billion in FY2025 to USD 21.8 billion in FY2033F owing to
+the growing order pipeline.
+rising incomes, OTT growth, affordable smart TVs, e-commerce
+discounts, and technology advancements. Growing disposable In Semi-Automatic Washing Machines (SAWM), we have
+incomes and a growing middle class have augmented consumer commenced commercial operations at our new manufacturing
+buying power, which has seen consumers moving from plain facility in Dehradun, which has an annual capacity of 2.5
+TVs to smart, big-screen, and high-end ones such as QLED and million units. As part of our product innovation roadmap, we are
+OLED TVs. The growth in internet penetration has boosted the preparing to launch industry-first SAWM models in 16 kg and
+demand for smart TVs with embedded streaming capabilities. 18 kg capacities.
+Our LED TV business reported revenues of INR 2,896 crore in FY Beyond ODM manufacturing, we have made significant strides in
+2024–25. The global LED TV market continues to face subdued backward integration by establishing an in-house tool room, with
+demand due to structural headwinds and shifting consumer moulds now being developed internally. Additionally, we have
+preferences. Despite these external challenges, we remained initiated development of new product lines, including Front Load
+focused on strengthening our ODM capabilities and expanding Washing Machines and robotic vacuum cleaners, while also
+our customer and product portfolio. exploring expansion into adjacent categories within the home
+appliances segment.
+During the year, we successfully onboarded multiple multinational
+brands and deepened technology partnerships with Amazon
+(Fire TV) and LG (WebOS). These collaborations aim to enhance
+product differentiation through smart platform integration, with
+commercial rollout expected in early FY 2025–26.
+Lighting products
+India’s lamps and lighting sector is undergoing a significant
+transformation as consumers increasingly opt for energy-efficient
+solutions. Rising environmental awareness and a focus on
+energy conservation have driven the adoption of LED and CFL
+Home appliances
+lighting. In 2024, the total lighting market in India reached USD
+Indian washing machines industry has been witnessing
+4.6 billion in 2024, and is expected to grow to USD 7.2 billion by
+sustained and stable growth. Dual income families, growing
+2033, at a compound annual growth rate (CAGR) of 5.1% during
+disposable incomes, and paucity of time have been instrumental
+2025 -2033 (Source:https://www.imarcgroup.com/india-lighting-
+in driving the demand for washing machines. Penetration of
+market.) Urbanisation is contributing to this growth, as more
+washing machines in India is currently 13 - 14% implying high
+cities expand and the middle class seeks stylish and functional
+scope for growth. Increasing appreciation for the value that the
+lighting that enhances interior spaces.
+product delivers, affordable pricing, and innovative products
+has aided the strong growth of washing machines in India. The Within the outdoor lighting segment, we have launched the
+volume market size for domestic sales of washing machines is Professional Product - Flood & Street light series. In a strategic
+9.6 million units for FY24 and it is expected to grow at a CAGR move to enhance cost efficiency and bolster margins, we
+of 7.4% till FY29. In terms of value, the washing machine market operationalized our backward integration facility for extrusions
+is estimated at INR 139.1 billion in FY24 and is projected to grow used in battens, which is expected to enhance cost efficiency
+at a CAGR of 8.0% from FY24 to FY29 to reach INR 204.2 billion. and contribute to margin improvement
+7https://www.marketsandata.com/industry-reports/india-television-market
+Corporate
+Overview
+Integrated Annual Report 2024-25
+Statutory
+Reports
+Financial
+Statements
+145
+
+--- PAGE 97 ---
+Dixon Technologies (India) Limited
+Our 50:50 JV with Signify formerly Philips is expected to To further strengthen our position and move up the value chain,
+commence operations from Q2 FY 25–26. The JV is expected we have entered into a 60:40 joint venture with Inventec, one
+to generate operating leverage, driving greater efficiencies, of the world’s top five PC ODMs. The JV will manufacture a
+cost optimization & long term value creation through synergies, comprehensive range of IT hardware products, including
+expanding into new categories including high end indoor Notebook PCs, Servers, Desktop PCs, and key components
+lighting products, professional lighting along with unlocking such as SSDs, memory modules, and power supplies. A new
+export opportunities. manufacturing facility for the JV has been finalized in Chennai,
+significantly enhancing our capabilities and positioning us as a
+leading player in India’s IT hardware ecosystem.
+Refrigerators
+The Indian refrigerator market is estimated to grow from USD
+5.3 billion in 2025 to USD 7.7 billion by 2030, with a CAGR of Telecom and networking products
+7.6%.8 While the direct cool model remains popular due to its The growing demand for high-speed internet and enhanced
+affordability and lower energy consumption, the frost-free models connectivity, driven by the proliferation of smart devices and
+are gaining traction in urban regions due to their convenience the Internet of Things (IoT), is propelling telecom equipment
+and advanced features. industry forward.
+In its first year of operations, our refrigerator business clocked Our Telecom and Networking Products division is emerging as a
+revenue of INR 694 crs & has achieved a significant milestone key growth pillar for Dixon, with deep potential across domestic
+of capturing approximately 8% of the overall Indian market and export markets. The segment delivered 4x year-on-year
+and 48% of the OEM-addressable market in the Direct Cool revenue growth, supported by increased demand from our
+segment. We have successfully onboarded over 15 customers anchor customer.
+within the year, demonstrating strong market acceptance and
+customer confidence. To cater to this growth, we commenced operations at our new
+facility in Noida, significantly expanding production capacity.
+To support growing demand, we are expanding our Direct Cool We have doubled output for 5G Fixed Wireless Access (FWA)
+production capacity from 1.2 million units per annum to 2 million solutions—both indoor and outdoor—for the Indian market, while
+units by Q3 FY 2025–26. Additionally, we are diversifying our mass production of IPTV devices has also begun.
+cooling product portfolio with planned entries into categories
+such as two-door frost-free refrigerators, side-by-side models, Aligned with our backward integration strategy, we have
+mini bars, deep freezers, and visi coolers. started in-house manufacturing of critical components such as
+mechanicals and adapters. Additional efforts are underway to
+localize more parts, aimed at enhancing cost efficiencies and
+improving margin profile.
+Looking ahead, we are actively exploring expansion into non-
+Customer Premise Equipment (non-CPE) and Low Volume, High
+Laptops & tablets/IT hardware products9
+Mix product categories, including Radio Access Networks,
+The laptop market in India is expected to grow at a CAGR of Ethernet Switches, and Network Transport Equipment—
+6.7% between 2024 and 2032, reaching an estimated value of positioning this vertical as a strategic long-term growth driver.
+around US $10.5 billion by the year 2032.
+We are making significant strides in the fast-growing IT hardware
+segment. Our dedicated manufacturing facility in Chennai has
+commenced mass production with an annual capacity of 2
+million units, currently catering to HP and Asus, with a strong
+order pipeline from Lenovo and Asus.
+8https://www.mordorintelligence.com/industry-reports/india-refrigerator-market
+9https://www.researchandmarkets.com/report/india-laptop-market
+146 Engineering Excellence Focused on the future
+
+--- PAGE 98 ---
+Faster replacement cycle and high demand for emerging
+technologies:
+Electronic products have shorter life cycles as a result of rapid
+technological improvement and newer products with enhanced
+technology. Customers are also replacing their electronics
+Inverter controller system for air-conditioners
+with newer products with constantly changing customer views
+Our 40:60 joint venture with Rexxam, Japan, focused on and expectations.
+manufacturing PCBs for air conditioners, has continued to deliver
+Shift towards e-commerce
+robust performance with healthy return on capital employed
+The proliferation of internet and high smartphone adoption have
+(ROCE). In response to growing demand from our anchor
+led to greater awareness of the latest models of electronics,
+customer, we are now setting up a new manufacturing facility in
+thereby driving the growth of online shopping.
+Chennai to expand capacity and further strengthen our position
+in this high-growth segment. Attractive manufacturing destination
+The global supply chain disruptions, primarily due to the
+pandemic and geopolitical tensions, have led companies to seek
+more diversified and resilient manufacturing bases. India has
+become an attractive alternative to China, especially in terms
+of lower labour costs and a growing skilled workforce. Driven by
+Wearables & hearables government policies like Make in India, Digital India, Skill India
+and Production Linked Initiative (PLI) scheme, India can become
+This segment continues to deliver healthy operating margins
+the next global IT hub benefitting the EMS industry.
+and strong Return on Capital Employed (ROCE). We maintain a
+solid order book in this business and are focused on sustaining Increasing demand for AI-integration & IoT
+profitability & are in discussion to expand product portfolio with The rise in tech adoption, including smart devices, IoT
+addition of new brands with focus also on backward integration (Internet of Things), and electric vehicles, opens new avenues
+& localisation for EMS providers.
+Opportunities Challenges
+Component Manufacturing under PLI Scheme Global competition
+India’s push for component-level manufacturing under the PLI for India faces tough competition from established players like China,
+electronic components opens up large opportunities for Dixon Vietnam, and other Southeast Asian countries, who often have
+better infrastructure and lower production costs. Competitors in to backward integrate into key components such as camera
+countries like China have a strong presence and advantage due
+modules, batteries, mechanical parts, and display module
+to long-standing operations, well-established supplier networks,
+reducing import dependency and improving margin profile. and economies of scale.
+We are significantly foraying into electronics component Supply chain disruptions
+manufacturing as the next major phase of its growth & backward
+The EMS industry relies on complex multi-national supply chains
+integration strategy. The company has already launched a for sourcing and assembly of raw materials and components.
+project for display modules & construction of the manufacturing The components shortage during the pandemic, driven by the
+unit is underway in partnership with HKC, focusing on mobile scarcity of critical minerals, demonstrated the urgent need for
+diversifying and establishing resilient supply chains. Ongoing
+phones and IT hardware products in the first phase, with mass
+geopolitical turbulences continue to pose strong threat of supply
+production expected to commence by end of this fiscal with
+chain disruptions impacting production timelines and costs.
+capacity 2 mn displays/month which will be further enhanced to
+4 mn displays/month in the next phase. Company is also actively Regulatory challenges
+perusing partnership & investment in electronics components EMS providers must navigate regulatory complexities related
+manufacturing such as camera modules & mechanicals. to labour laws, environmental norms and taxation leading to
+project delays, compliance costs and operational hurdles. Indian
+Premiumisation legal framework may not always align with the global standards
+making it difficult for the manufacturers to manoeuvre.
+India has a large population with rising aspirations providing
+for ample headroom for growth and a growing predisposition
+Geo-Political Risks
+towards premiumisation. As technology evolves, there is an
+Global electronics supply chains remain vulnerable to disruptions
+increasing demand for more sophisticated electronics and due to geopolitical tensions (e.g., U.S.-China, Middle East), raw
+components. EMS companies can capitalise on this demand by material shortages, and currency fluctuations, impacting cost
+providing innovative and high-quality features. and continuity.
+Corporate
+Overview
+Integrated Annual Report 2024-25
+Statutory
+Reports
+Financial
+Statements
+147
+
+--- PAGE 99 ---
+Dixon Technologies (India) Limited
+Segment-wise revenue distribution
+4% 2%
+9%
+85%
+Categories Product/Services Revenue (INR crs)
+Consumer Electronics LED TVs, Refrigerator 3,590
+Home Appliances Washing machine 1,366
+Lighting Products LED bulbs, battens, downlighters, etc 861
+Mobile Phones and EMS Feature & smart phones, IT hardware, Telecom, hearables & wearables 33,043
+Financial overview
+Categories FY 24-25 FY 23-24
+Total Income (In crores) 38,880 17,713
+EBITDA (In crores) 1,528 720
+PAT (In crores) (including exceptional items) 1,233 375
+PAT (In crores) (excluding exceptional items) 843 375
+Net Debt Equity Ratio* (0.02) (0.03)
+Interest Coverage Ratio ** 8.1 7.4
+Current Ratio*** 1.0 1.0
+Debtor Days # 60 45
+Inventory Days## 32 29
+Operating Profit Margin### 3.9% 3.9%
+Net Profit Margin^ (including exceptional items) 3.2% 2.1%
+Net Profit Margin^ (excluding exceptional items) 2.2% 2.1%
+Return on Net Worth^^ (excluding exceptional items) 32.5% 25.2%
+Return on Net Worth^^ (including exceptional items) 47.5% 25.2%
+*(Gross Debt- cash & bank balance)/ Total Equity
+** EBIT/Finance Cost
+*** Current Assets/ Current Liabilities
+# Income from operations/Receivables
+## Cost of Goods Sold/Inventory
+### Operating Profit/ income from operation
+^ PAT/Income from operation
+^^ PAT/ Average Shareholder Fund
+148 Engineering Excellence Focused on the future
+
+--- PAGE 100 ---
+Original Design Manufacturer (in percentage) share in revenue
+Years Consumer electronics Lighting products Home appliances
+FY 2025 56% 92% 100%
+FY 2024 34% 92% 100%
+FY 2023 23% 90% 100%
+FY 2022 4% 91% 100%
+FY 2021 5% 90% 100%
+Risk management Human resource
+Dixon Technologies adopts a proactive and structured approach Dixon Technologies has a zero-tolerance policy towards
+to risk management, aligned with its strategic objectives and any form of discrimination or harassment. It provides clear
+operational priorities. The Company has instituted robust guidelines on inappropriate conduct and maintains confidential
+governance mechanisms to identify, assess, and mitigate reporting mechanisms for employees to voice any concerns.
+potential risks across its manufacturing operations, supply Regular awareness programmes and training sessions are
+chain, regulatory compliance, and financial exposures. Regular held to promote an inclusive and supportive environment. The
+risk assessments are conducted at business unit levels and HR Department oversees policy enforcement, with additional
+consolidated at the enterprise level to ensure timely response support from an Internal Committee. Furthermore, Dixon has
+to emerging threats, including global macroeconomic volatility, a dedicated Grievance Redressal Committee alongside a
+technology disruptions, and geopolitical uncertainties. Prevention of Sexual Harassment (POSH) committee to ensure
+Cybersecurity, ESG-related risks, and dependency on key prompt and effective resolution of concerns.
+customers and suppliers are also carefully monitored. By
+integrating risk management into decision-making processes,
+8,890
+Dixon aims to safeguard stakeholder interests, ensure business
+continuity, and sustain long-term value creation.
+Employee count (Permanent & Contractual) (Standlaone Basis)
+For more on Risk management, kindly refer to ‘Risk Management’
+segment of the Integrated report.
+Research and development by the Audit Committee to ensure timely corrective actions.
+These mechanisms collectively support Dixon’s commitment
+The fast-paced electronics industry requires companies to stay
+to governance excellence and reinforce its ability to deliver
+ahead of the curve. In recognition of this dynamic environment,
+consistent, compliant, and value-accretive performance.
+Dixon has made considerable investments in enhancing its
+Research and Development (R&D) capabilities. It has state-
+of-the-art R&D facilities that have been working continuously Cautionary statement
+to innovate technologies that enhance the efficiency and
+The Management Discussion and Analysis (MDA) section
+performance of design and manufacturing processes.
+may include forward-looking statements regarding prospects.
+These statements entail various known and unknown risks and
+Internal control system uncertainties, which could result in material differences between
+actual results and the forward-looking statements. The estimates
+Company has established a comprehensive internal control
+and figures presented in the report are based on certain
+framework designed to ensure the integrity of its financial reporting,
+assumptions made by the Company, considering both internal
+safeguard its assets, and promote operational efficiency across
+and external information currently available. However, these
+all business verticals. The system of internal controls is aligned
+assumptions are subject to change over time due to shifting
+with globally accepted practices and is regularly reviewed and
+underlying factors, potentially leading to adjustments in the
+strengthened to address the evolving scale and complexity of
+estimates. It is important to note that forward-looking statements
+operations. The Company has implemented robust Standard
+reflect the Company’s current intentions, beliefs, or expectations
+Operating Procedures (SOPs), automated workflows, and IT-
+only as of the date of their issuance. The Company is not
+enabled monitoring tools to enhance transparency, compliance,
+obligated to revise or update any forward-looking statements in
+and accountability. Independent internal audits are carried out
+response to new information, future events, or other factors.
+periodically by reputed audit firms and findings are reviewed
+Corporate
+Overview
+Integrated Annual Report 2024-25
+Statutory
+Reports
+Financial
+Statements
+149

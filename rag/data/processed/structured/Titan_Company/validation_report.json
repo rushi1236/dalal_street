@@ -1,0 +1,43 @@
+{
+  "company": "Titan_Company",
+  "validation_timestamp": "2026-02-08T15:03:04.754730",
+  "overall_status": "PASSED_WITH_WARNINGS",
+  "checks": [
+    {
+      "check_name": "file_presence",
+      "status": "PASSED",
+      "message": "All 3 year files present (fy23, fy24, fy25)"
+    },
+    {
+      "check_name": "text_section_quality",
+      "status": "WARNING",
+      "message": "Text sections directory not found: /home/rushi/dalal_street/rag/data/processed/text_sections/Titan_Company"
+    }
+  ],
+  "files_validated": [
+    {
+      "file": "fy23.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "Accounting equation: Assets (4616.00) < Equity (11904.00) - impossible"
+      ]
+    },
+    {
+      "file": "fy24.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "Accounting equation: Assets (5942.00) < Equity (9393.00) - impossible"
+      ]
+    },
+    {
+      "file": "fy25.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "Accounting equation: Assets (6213.00) < Equity (11624.00) - impossible"
+      ]
+    }
+  ]
+}

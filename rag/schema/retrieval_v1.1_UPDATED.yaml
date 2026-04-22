@@ -1,0 +1,920 @@
+# ============================================================================
+# DALAL STREET RAG - RETRIEVAL SPECIFICATION (Phase 1 MVP - Updated)
+# ============================================================================
+# Purpose: Define HOW to query ChromaDB, route queries, and synthesize responses
+# Input: User queries + ChromaDB collections (from embedding.yaml)
+# Output: Structured JSON responses with citations
+# Philosophy: "Right tool for the right query - Structured for known patterns, Agentic for exploration"
+# ============================================================================
+
+metadata:
+  version: "1.1.0-current"
+  created: "2026-01-30"
+  updated: "2026-02-13"
+  phase: "Phase 1 - Implementation"
+  architecture: "Hybrid (Structured Pipeline + Agentic Flow)"
+  
+  current_implementation:
+    companies: 5
+    companies_list: ["Asian_Paints", "Bajaj_Finance", "Dixon_Technologies", "Titan_Company", "Zomato"]
+    chunks_embedded: 1285
+    collections: 2  # corporate_overview, operational_mda
+    modules: 8  # 7 structured + 1 agentic
+    status: "✅ Ready for implementation"
+  
+  philosophy: |
+    "Not all queries are created equal. Factual lookups need speed and precision.
+    Analytical queries need context and synthesis. Exploratory queries need reasoning.
+    Route intelligently, retrieve strategically, synthesize with citations."
+
+# ============================================================================
+# 1. SYSTEM ARCHITECTURE OVERVIEW
+# ============================================================================
+system_architecture:
+  components:
+    query_classifier:
+      model: "qwen3:4b (local, fast)"
+      purpose: "Classify user query into one of 9 types"
+      latency: "~1-2 seconds"
+      status: "✅ Model available locally"
+    
+    routing_engine:
+      purpose: "Route query to structured module OR agentic flow"
+      logic: "Rule-based dispatch based on query type"
+    
+    analysis_modules:
+      count: 8
+      types:
+        - "factual_lookup"
+        - "financial_analysis" 
+        - "peer_comparison"
+        - "company_deep_dive"
+        - "screening"
+        - "decision_making"  # Three-tier graduation system
+        - "tier_analysis"  # NEW - Tier framework analysis
+        - "exploratory"  # Agentic flow
+      execution: "7 structured pipelines + 1 agentic flow"
+      
+      scripts:
+        factual_lookup: "modules/factual_lookup.py"
+        financial_analysis: "modules/financial_analysis.py"
+        peer_comparison: "modules/peer_comparison.py"
+        company_deep_dive: "modules/company_deep_dive.py"
+        screening: "modules/screening.py"
+        decision_making: "modules/decision_making.py"
+        tier_analysis: "modules/tier_analysis.py (TO BE CREATED)"
+        exploratory: "modules/exploratory.py"
+    
+    agentic_system:
+      framework: "LangChain ReAct Agent"
+      model: "claude-sonnet-4.5 (API)"
+      fallback: "qwen3:4b (local)"
+      use_for:
+        - "exploratory queries"
+        - "thesis_generation queries"
+        - "fallback when structured modules fail"
+    
+    chromadb_collections:
+      source: "embedding.yaml output"
+      
+      # CURRENT IMPLEMENTATION (Phase 1 MVP - 5 companies)
+      current:
+        corporate_overview:
+          chunks: 170
+          breakdown: "5 companies × 3 years × ~11 chunks avg"
+          priority: "HIGH"
+          status: "✅ IMPLEMENTED"
+        
+        operational_mda:
+          chunks: 1115
+          breakdown: "5 companies × 3 years × ~74 chunks avg"
+          priority: "MEDIUM"
+          status: "✅ IMPLEMENTED"
+        
+        notes_to_financials:
+          chunks: 0
+          status: "⏸️ PHASE 2 - Not yet implemented"
+          note: "Notes extraction pipeline not built yet"
+      
+      # FUTURE (Phase 2 - 50 more companies)
+      planned_scale:
+        corporate_overview: "~800 chunks (22 companies)"
+        operational_mda: "~1,500 chunks (22 companies)"
+        notes_to_financials: "~1,700 chunks (22 companies)"
+    
+    llm_synthesis:
+      primary: "qwen3:4b (local, for structured modules)"
+      advanced: "claude-sonnet-4.5 (API, for deep analysis)"
+      fallback: "claude-opus-4.5 (API, for complex reasoning)"
+  
+  data_flow:
+    step_1: "User query → Query Classifier"
+    step_2: "Query type → Routing Engine"
+    step_3a: "Structured module → Retrieval → Synthesis → JSON output"
+    step_3b: "Agentic flow → Multi-stage retrieval → Reasoning → JSON output"
+    step_4: "Format response with citations"
+    step_5: "Validate output (schema, citations, quality)"
+
+# ============================================================================
+# 2. QUERY CLASSIFICATION
+# ============================================================================
+query_classification:
+  model: "qwen3:4b"
+  
+  query_types:
+    # -------------------------------------------------------------------------
+    # TYPE 1: Factual Lookup
+    # -------------------------------------------------------------------------
+    factual_lookup:
+      description: "Direct metric retrieval from structured data"
+      
+      examples:
+        - "What is Asian Paints' ROE in FY24?"
+        - "How much revenue did Zomato make last year?"
+        - "Bajaj Finance AUM in FY25?"
+        - "Dixon Technologies capex in FY24?"
+      
+      routing: "factual_lookup_module (structured pipeline)"
+      script: "modules/factual_lookup.py"
+      
+      expected_latency: "<5 seconds"
+      
+      retrieval_strategy: "Direct JSON lookup (NO vector search)"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 2: Financial Analysis
+    # -------------------------------------------------------------------------
+    financial_analysis:
+      description: "Explain performance changes with quantitative + qualitative data"
+      
+      examples:
+        - "Why did Pidilite's margins compress in FY24?"
+        - "What drove Dixon's explosive revenue growth?"
+        - "Why did Asian Paints' PAT decline?"
+        - "What caused Zomato's profitability turnaround?"
+      
+      routing: "financial_analysis_module (structured pipeline)"
+      script: "modules/financial_analysis.py"
+      
+      expected_latency: "<15 seconds"
+      
+      retrieval_strategy: "Hybrid (structured metrics + vector search for explanations)"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 3: Peer Comparison
+    # -------------------------------------------------------------------------
+    peer_comparison:
+      description: "Compare companies across multiple dimensions"
+      
+      examples:
+        - "Compare Asian Paints to Berger Paints"
+        - "Bajaj Finance vs Kotak Mahindra Bank"
+        - "Dixon vs Amber on ROE and growth"
+        - "Titan vs Kalyan Jewellers business models"
+      
+      routing: "peer_comparison_module (structured pipeline)"
+      script: "modules/peer_comparison.py"
+      
+      expected_latency: "<20 seconds"
+      
+      retrieval_strategy: "Structured metrics + vector search for qualitative differences"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 4: Company Deep Dive
+    # -------------------------------------------------------------------------
+    company_deep_dive:
+      description: "Comprehensive multi-dimensional analysis of a single company"
+      
+      examples:
+        - "Analyze Netweb Technologies"
+        - "Give me a full breakdown of Cello World"
+        - "Deep dive on Asian Paints"
+        - "What's the deal with Zomato?"
+      
+      routing: "company_deep_dive_module (structured pipeline)"
+      script: "modules/company_deep_dive.py"
+      
+      expected_latency: "<30 seconds"
+      
+      retrieval_strategy: "All available data sources for target company"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 5: Screening
+    # -------------------------------------------------------------------------
+    screening:
+      description: "Filter companies by quantitative criteria"
+      
+      examples:
+        - "Show me companies with ROE > 20%"
+        - "Find scalers with improving margins"
+        - "Companies with FCF > ₹1000 Cr and low debt"
+        - "Tier 1 companies with PAT growth < 12%"
+      
+      routing: "screening_module (structured pipeline)"
+      script: "modules/screening.py"
+      
+      expected_latency: "<10 seconds"
+      
+      retrieval_strategy: "Metadata filtering only (no vector search)"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 6: Decision Making (Three-Tier Graduation System)
+    # -------------------------------------------------------------------------
+    decision_making:
+      description: "Investment decision-making aligned with three-tier graduation system"
+      
+      purpose: |
+        Help users make investment decisions based on their tier:
+        - Tier 3 (Learners): Focus on learning, small positions, diversification
+        - Tier 2 (Scalers): Proven strategies, moderate concentration
+        - Tier 1 (Compounders): Quality focus, high conviction, concentrated
+      
+      examples:
+        - "Should I invest in Asian Paints as a Tier 3 learner?"
+        - "Is Bajaj Finance appropriate for my risk profile?"
+        - "What's the right position size for Dixon Technologies as a Tier 2 scaler?"
+        - "Help me decide between Titan and Zomato for my tier"
+        - "As a Tier 1 investor, should I add more Asian Paints?"
+      
+      routing: "decision_making_module (structured pipeline)"
+      script: "modules/decision_making.py"
+      
+      expected_latency: "<25 seconds"
+      
+      data_sources:
+        - "tier_classifications/*.json (ROCE, ROE, FCF, tier classification)"
+        - "structured/{company}/fy**.json (financials)"
+        - "ChromaDB collections (qualitative context)"
+        - "User tier profile (input parameter)"
+      
+      retrieval_strategy: "Tier classification data + financial metrics + risk assessment"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 7: Tier Analysis (NEW)
+    # -------------------------------------------------------------------------
+    tier_analysis:
+      description: "Analyze companies through three-tier framework lens"
+      
+      purpose: |
+        Classify and analyze companies for tier-appropriate investing:
+        - Which tier is this company suitable for?
+        - What are tier-appropriate expectations?
+        - Tier-based screening and recommendations
+      
+      examples:
+        - "Which tier is Asian Paints suitable for?"
+        - "Show me Tier 1 compounder quality stocks"
+        - "Is Zomato a Tier 3 learner opportunity?"
+        - "Classify Dixon Technologies in the tier framework"
+        - "What makes Bajaj Finance a good Tier 2 scaler pick?"
+        - "Compare tier suitability: Titan vs Zomato"
+      
+      routing: "tier_analysis_module (structured pipeline)"
+      script: "modules/tier_analysis.py (TO BE CREATED)"
+      
+      expected_latency: "<20 seconds"
+      
+      data_sources:
+        - "tier_classifications/*.json (primary source)"
+        - "structured/{company}/fy**.json (validation)"
+        - "ChromaDB: corporate_overview (qualitative assessment)"
+      
+      retrieval_strategy: |
+        1. Load tier_analysis.json for target company
+        2. Extract ROCE, ROE, FCF trends, tier classification
+        3. Get qualitative context from ChromaDB
+        4. Synthesize tier-appropriate analysis
+    
+    # -------------------------------------------------------------------------
+    # TYPE 8: Exploratory
+    # -------------------------------------------------------------------------
+    exploratory:
+      description: "Open-ended questions requiring multi-stage reasoning"
+      
+      examples:
+        - "What's interesting about Zomato's turnaround?"
+        - "Explain Asian Paints' competitive advantage"
+        - "Tell me about Dixon's growth opportunity"
+        - "How does Titan's omnichannel strategy work?"
+      
+      routing: "agentic_flow (ReAct agent)"
+      script: "modules/exploratory.py"
+      
+      expected_latency: "<45 seconds"
+      
+      retrieval_strategy: "Agent decides dynamically (multi-tool usage)"
+    
+    # -------------------------------------------------------------------------
+    # TYPE 9: Thesis Generation
+    # -------------------------------------------------------------------------
+    thesis_generation:
+      description: "Generate bull/bear cases or multi-perspective analysis"
+      
+      examples:
+        - "Bull and bear case for Asian Paints"
+        - "Investment thesis for Dixon Technologies"
+        - "Pros and cons of investing in Zomato now"
+        - "What could go right and wrong with Bajaj Finance?"
+      
+      routing: "agentic_flow (ReAct agent)"
+      script: "modules/exploratory.py (thesis mode)"
+      
+      expected_latency: "<60 seconds"
+      
+      retrieval_strategy: "Agent-driven multi-perspective analysis"
+  
+  classification_prompt:
+    system: |
+      You are a query classifier for a financial analysis RAG system.
+      Classify the user's query into ONE of these 9 types:
+      
+      1. factual_lookup - Direct metric retrieval
+      2. financial_analysis - Explain performance changes (why questions)
+      3. peer_comparison - Compare companies
+      4. company_deep_dive - Comprehensive company analysis
+      5. screening - Filter by criteria
+      6. decision_making - Investment decisions aligned with three-tier system
+      7. tier_analysis - Tier framework classification and analysis
+      8. exploratory - Open-ended questions
+      9. thesis_generation - Bull/bear cases
+      
+      Return JSON: {"query_type": "<type>", "confidence": <0.0-1.0>, "companies": ["Company1", ...]}
+    
+    model: "qwen3:4b"
+    
+    validation:
+      confidence_threshold: 0.7
+      fallback_type: "exploratory"
+      validation_script: "validate_classification.py"
+
+# ============================================================================
+# 3. VALIDATION POINTS
+# ============================================================================
+validation_points:
+  # -------------------------------------------------------------------------
+  # VALIDATION POINT 1: After Query Classification
+  # -------------------------------------------------------------------------
+  validation_point_1:
+    location: "After query classifier"
+    timing: "Immediate (before routing)"
+    
+    checks:
+      confidence_check:
+        requirement: "Classifier confidence >= 0.7"
+        action_if_fail: "Default to 'exploratory' type"
+      
+      query_type_check:
+        requirement: "Query type is valid enum"
+        valid_types: ["factual_lookup", "financial_analysis", "peer_comparison", "company_deep_dive", "screening", "decision_making", "tier_analysis", "exploratory", "thesis_generation"]
+        action_if_fail: "Re-classify with prompt reinforcement"
+      
+      company_extraction:
+        requirement: "Company names extracted correctly"
+        action_if_fail: "Use fuzzy matching for company name correction"
+    
+    validation_script: "validate_classification.py"
+    
+    output_format:
+      valid: true/false
+      errors: ["List of validation errors"]
+      warnings: ["List of warnings"]
+      corrected_query_type: "exploratory (if fallback triggered)"
+  
+  # -------------------------------------------------------------------------
+  # VALIDATION POINT 2: After Retrieval
+  # -------------------------------------------------------------------------
+  validation_point_2:
+    location: "After ChromaDB/structured data retrieval"
+    timing: "Before synthesis"
+    
+    checks:
+      retrieval_count_check:
+        requirement: "Retrieved chunks count > 0"
+        action_if_fail: "Broaden filters, try different collection"
+        threshold: "Minimum 3 chunks for synthesis"
+      
+      similarity_score_check:
+        requirement: "Similarity scores >= 0.50 (if vector search)"
+        action_if_warn: "Flag low confidence in response"
+        message: "⚠️ Retrieved information may not be highly relevant"
+      
+      metadata_completeness:
+        requirement: "Required metadata fields present"
+        required_fields: ["chunk_id", "company", "year", "pages"]
+        action_if_fail: "Log warning, proceed with available fields"
+      
+      structured_data_check:
+        requirement: "Company data exists in structured files"
+        action_if_fail: "Return error: 'Company not found in database'"
+        available_companies: ["Asian_Paints", "Bajaj_Finance", "Dixon_Technologies", "Titan_Company", "Zomato"]
+    
+    validation_script: "validate_retrieval.py"
+    
+    output_format:
+      valid: true/false
+      chunks_retrieved: <int>
+      avg_similarity: <float>
+      errors: ["List of errors"]
+      warnings: ["List of warnings"]
+  
+  # -------------------------------------------------------------------------
+  # VALIDATION POINT 3: After Synthesis
+  # -------------------------------------------------------------------------
+  validation_point_3:
+    location: "After LLM synthesis"
+    timing: "Before returning to user"
+    
+    checks:
+      json_validity:
+        requirement: "Output is valid JSON"
+        action_if_fail: "Retry synthesis with stricter prompt (max 2 retries)"
+      
+      schema_completeness:
+        requirement: "Required schema fields present"
+        required_fields: ["query_type", "timestamp", "companies_analyzed", "confidence_level"]
+        action_if_fail: "Return error with partial output"
+      
+      citation_presence:
+        requirement: "Citations present and valid"
+        checks:
+          - "Each claim has source attribution"
+          - "Page numbers are integers"
+          - "Company names match input"
+        action_if_fail: "Flag warning: '⚠️ Some claims lack source citations'"
+      
+      page_number_validation:
+        requirement: "Page numbers are valid integers"
+        action_if_fail: "Remove invalid page references"
+      
+      company_name_validation:
+        requirement: "Company names in response match input"
+        action_if_fail: "Correct company names or flag warning"
+    
+    validation_script: "validate_synthesis.py"
+    
+    output_format:
+      valid: true/false
+      schema_valid: true/false
+      citations_valid: true/false
+      errors: ["List of errors"]
+      warnings: ["List of warnings"]
+  
+  # -------------------------------------------------------------------------
+  # VALIDATION POINT 4: End-to-End Pipeline
+  # -------------------------------------------------------------------------
+  validation_point_4:
+    location: "Full pipeline validation"
+    timing: "Periodic (test suite execution)"
+    
+    checks:
+      latency_check:
+        requirement: "Query → Response latency within targets"
+        targets:
+          factual_lookup: "<5 seconds"
+          financial_analysis: "<15 seconds"
+          screening: "<10 seconds"
+          decision_making: "<25 seconds"
+          tier_analysis: "<20 seconds"
+          company_deep_dive: "<30 seconds"
+          exploratory: "<45 seconds"
+          thesis_generation: "<60 seconds"
+      
+      quality_regression:
+        requirement: "No regression in quality metrics"
+        metrics:
+          - "Classification accuracy >= 90%"
+          - "Retrieval precision >= 0.70"
+          - "Citation completeness >= 95%"
+      
+      test_query_coverage:
+        requirement: "All test queries pass"
+        test_suite: "test_all_queries.py"
+        coverage: "At least 5 queries per module"
+    
+    validation_script: "validate_pipeline_e2e.py"
+    
+    output_format:
+      valid: true/false
+      latencies: {query_type: <time_in_seconds>}
+      quality_metrics: {metric: <value>}
+      failed_queries: ["List of failed test queries"]
+
+# ============================================================================
+# 4. DATA SOURCES
+# ============================================================================
+data_sources:
+  # -------------------------------------------------------------------------
+  # STRUCTURED DATA
+  # -------------------------------------------------------------------------
+  structured_data:
+    location: "data/processed/structured/{company_name}/"
+    
+    files_per_company:
+      fy23: "fy23.json"
+      fy24: "fy24.json"
+      fy25: "fy25.json"
+      screener: "screener_financials.json"
+      validation: "validation_report.json"
+    
+    companies:
+      - "Asian_Paints"
+      - "Bajaj_Finance"
+      - "Dixon_Technologies"
+      - "Titan_Company"
+      - "Zomato"
+    
+    fy_json_contents:
+      sections:
+        - "PROFIT_AND_LOSS (Revenue, Expenses, PAT, Margins)"
+        - "BALANCE_SHEET (Assets, Equity, Debt)"
+        - "CASH_FLOW (CFO, Capex, FCF)"
+        - "QUARTERS (Quarterly breakdown)"
+      
+      usage: "Direct JSON access for factual lookup, trend analysis"
+    
+    screener_financials_contents:
+      section: "META"
+      fields:
+        - "Market Capitalization"
+        - "Current Price"
+        - "Face Value"
+        - "Number of shares"
+      
+      usage: "Market data for valuation context"
+    
+    module_usage:
+      factual_lookup: "Direct JSON access for specific metrics"
+      financial_analysis: "Read fy**.json for trend analysis"
+      peer_comparison: "Cross-company metric comparison"
+      decision_making: "Financial health assessment"
+      tier_analysis: "Metric validation against tier classification"
+  
+  # -------------------------------------------------------------------------
+  # TIER CLASSIFICATION DATA
+  # -------------------------------------------------------------------------
+  tier_data:
+    location: "data/processed/tier_classifications/"
+    
+    files:
+      - "Asian_Paints_tier_analysis.json"
+      - "Bajaj_Finance_tier_analysis.json"
+      - "Dixon_Technologies_tier_analysis.json"
+      - "Titan_Company_tier_analysis.json"
+      - "Zomato_tier_analysis.json"
+    
+    contents:
+      metrics:
+        - "ROCE (Return on Capital Employed)"
+        - "ROE (Return on Equity)"
+        - "FCF (Free Cash Flow)"
+        - "Revenue CAGR"
+        - "PAT CAGR"
+      
+      classification:
+        - "suggested_tier (1, 2, or 3)"
+        - "confidence (High, Medium, Low)"
+        - "tier_rationale"
+      
+      context:
+        - "trends (↑/→/↓ for metrics)"
+        - "context_flags (warnings, highlights)"
+    
+    module_usage:
+      screening: "Filter by tier criteria"
+      peer_comparison: "Tier-adjusted comparison"
+      company_deep_dive: "Tier classification context"
+      decision_making: "Tier-appropriate investment decisions"
+      tier_analysis: "Primary data source for tier framework analysis"
+  
+  # -------------------------------------------------------------------------
+  # CHROMADB COLLECTIONS (Vector Search)
+  # -------------------------------------------------------------------------
+  chromadb_collections:
+    location: "data/processed/embeddings/chroma_db/"
+    
+    corporate_overview:
+      chunks: 170
+      companies: 5
+      years: ["FY23", "FY24", "FY25"]
+      priority: "HIGH"
+      content_type: "Strategic explanations, forward guidance"
+      
+      usage:
+        - "Search FIRST for 'why' questions"
+        - "Strategic context for decisions"
+        - "Qualitative analysis"
+      
+      retrieval_params:
+        n_results: 5
+        similarity_threshold: 0.60
+    
+    operational_mda:
+      chunks: 1115
+      companies: 5
+      years: ["FY23", "FY24", "FY25"]
+      priority: "MEDIUM"
+      content_type: "Operational facts, market analysis"
+      
+      usage:
+        - "Search SECOND if corporate_overview insufficient"
+        - "Detailed operational context"
+        - "Market dynamics"
+      
+      retrieval_params:
+        n_results: 10
+        similarity_threshold: 0.65
+    
+    notes_to_financials:
+      status: "⏸️ PHASE 2"
+      note: "Not yet implemented - notes extraction pipeline needed"
+
+# ============================================================================
+# 5. MODULE SPECIFICATIONS
+# ============================================================================
+
+# Each module is detailed in sections 6-13 of the original spec
+# Key updates applied:
+# - financial_analysis_why → financial_analysis
+# - Added decision_making module
+# - Added tier_analysis module
+# - Removed macro_transmission module
+# - Updated data source paths to actual structure
+
+# [Sections 6-13 would contain detailed module specs - keeping structure from original
+#  but with above updates applied. For brevity, showing structure here.]
+
+module_specifications:
+  # Module details include:
+  # - Input schema
+  # - Retrieval strategy
+  # - Synthesis prompt
+  # - Output schema
+  # - Example queries
+  # - Validation checks
+  
+  modules:
+    - factual_lookup  # Section 6
+    - financial_analysis  # Section 7 (renamed)
+    - peer_comparison  # Section 8
+    - company_deep_dive  # Section 9
+    - screening  # Section 10
+    - decision_making  # Section 11 (NEW)
+    - tier_analysis  # Section 12 (NEW)
+    - exploratory  # Section 13 (agentic)
+
+# ============================================================================
+# 6. ERROR HANDLING
+# ============================================================================
+error_handling:
+  query_classification_errors:
+    uncertain_classification:
+      scenario: "Classifier returns confidence <0.7"
+      action: "Default to 'exploratory' (agentic flow)"
+      reasoning: "Agentic flow is more flexible for ambiguous queries"
+    
+    invalid_classification:
+      scenario: "Classifier returns type not in valid set"
+      action: "Re-classify with prompt reinforcement OR default to 'exploratory'"
+  
+  retrieval_errors:
+    no_results_found:
+      scenario: "Vector search returns 0 chunks"
+      action: "Broaden filters (remove year filter, try different collection)"
+      fallback: "Return message: 'No relevant information found'"
+    
+    low_similarity_scores:
+      scenario: "All results have similarity <0.50 (poor matches)"
+      action: "Flag low confidence in response"
+      user_message: "⚠️ Retrieved information may not be highly relevant"
+    
+    chromadb_connection_error:
+      scenario: "Cannot connect to ChromaDB"
+      action: "Retry 3 times, then fail gracefully"
+      user_message: "Database temporarily unavailable. Please try again."
+  
+  synthesis_errors:
+    llm_api_failure:
+      scenario: "Claude API returns error or times out"
+      action: "Fallback to local qwen3:4b"
+      quality_impact: "May have lower quality synthesis"
+    
+    invalid_json_output:
+      scenario: "LLM returns malformed JSON"
+      action: "Retry synthesis with stricter prompt"
+      max_retries: 2
+      fallback: "Return error with partial text output"
+    
+    missing_citations:
+      scenario: "LLM output has claims without citations"
+      action: "Flag as warning in response"
+      user_message: "⚠️ Some claims lack source citations"
+  
+  data_quality_errors:
+    company_not_found:
+      scenario: "Query references company not in database"
+      action: "Return list of available companies"
+      user_message: "Company '{name}' not found. Available: Asian_Paints, Bajaj_Finance, Dixon_Technologies, Titan_Company, Zomato"
+    
+    metric_not_available:
+      scenario: "Requested metric not in structured data"
+      action: "Return available metrics"
+      user_message: "Metric '{metric}' not available for {company}. Available: Revenue, PAT, ROCE, ROE, etc."
+    
+    year_not_available:
+      scenario: "Requested year not in database"
+      action: "Return available years"
+      user_message: "Data for {year} not available. Available: FY23, FY24, FY25"
+
+# ============================================================================
+# 7. INTEGRATION WITH PIPELINE
+# ============================================================================
+pipeline_integration:
+  input_from_previous_stages:
+    from_embedding:
+      chromadb_collections:
+        - "corporate_overview (170 chunks) ✅"
+        - "operational_mda (1,115 chunks) ✅"
+        - "notes_to_financials (Phase 2) ⏸️"
+      
+      expected_metadata_fields:
+        - "chunk_id, doc_id, company, year, sector"
+        - "section, priority, content_type"
+        - "pages (as comma-separated string)"
+        - "revenue, pat, roce, roe, ... (all financial metrics)"
+    
+    from_structuring:
+      structured_jsons:
+        location: "data/processed/structured/{company_name}/"
+        files:
+          - "fy23.json"
+          - "fy24.json"
+          - "fy25.json"
+          - "screener_financials.json"
+        usage: "Direct metric lookup for factual queries"
+      
+      tier_jsons:
+        location: "data/processed/tier_classifications/"
+        files:
+          - "{Company}_tier_analysis.json (5 files)"
+        usage: "Tier framework analysis, decision making"
+  
+  output_to_user:
+    format: "JSON response + optional formatted text"
+    
+    json_response:
+      always_includes:
+        - "query_type"
+        - "timestamp"
+        - "companies_analyzed"
+        - "confidence_level"
+        - "data_sources"
+      
+      module_specific_fields: "Defined in each module's output_schema"
+    
+    formatted_text:
+      optional: true
+      use_case: "CLI display, Gradio interface"
+      
+      template: |
+        Query: {user_query}
+        Type: {query_type}
+        
+        {main_findings}
+        
+        Sources:
+        {citations_formatted}
+        
+        Confidence: {confidence_level}
+
+# ============================================================================
+# 8. PHASE 2 ENHANCEMENTS
+# ============================================================================
+phase_2_enhancements:
+  features:
+    - "Natural language screening (parse complex criteria automatically)"
+    - "Multi-turn conversations (remember context)"
+    - "Automated follow-up suggestions"
+    - "Visualization generation (charts from data)"
+    - "PDF report generation with citations"
+    - "Notes to financials extraction and embedding"
+    - "Expand to 22 companies (from current 5)"
+  
+  improvements:
+    - "Cross-encoder reranking for better precision"
+    - "BM25 + dense retrieval fusion (hybrid search v2)"
+    - "Query expansion for better recall"
+    - "Personalized retrieval (learn user preferences)"
+    - "Automated test query generation"
+  
+  integrations:
+    - "Concall transcript integration"
+    - "News article integration (real-time events)"
+    - "Screener.in API for live data"
+    - "Portfolio tracking integration"
+    - "Macro data integration (when available)"
+
+# ============================================================================
+# 9. QUICK REFERENCE
+# ============================================================================
+quick_reference:
+  input: "User query (natural language)"
+  
+  process:
+    step_1: "Query classification (qwen3:4b)"
+    step_2: "Route to module OR agentic flow"
+    step_3: "Retrieve from ChromaDB + structured data"
+    step_4: "Synthesize with LLM (qwen3:4b or claude)"
+    step_5: "Validate output (schema, citations, quality)"
+    step_6: "Return JSON with citations"
+  
+  output: "Structured JSON response with citations"
+  
+  query_types:
+    - "factual_lookup"
+    - "financial_analysis"
+    - "peer_comparison"
+    - "company_deep_dive"
+    - "screening"
+    - "decision_making"
+    - "tier_analysis"
+    - "exploratory"
+    - "thesis_generation"
+  
+  collections:
+    - "corporate_overview (170 chunks, priority: HIGH)"
+    - "operational_mda (1,115 chunks, priority: MEDIUM)"
+    - "notes_to_financials (Phase 2)"
+  
+  models:
+    - "qwen3:4b (classification & synthesis)"
+    - "nomic-embed-text (query embeddings)"
+    - "claude-sonnet-4.5 (deep analysis, optional)"
+  
+  companies:
+    - "Asian_Paints"
+    - "Bajaj_Finance"
+    - "Dixon_Technologies"
+    - "Titan_Company"
+    - "Zomato"
+  
+  target_latencies:
+    - "Factual: <5s"
+    - "Financial analysis: <15s"
+    - "Screening: <10s"
+    - "Decision making: <25s"
+    - "Tier analysis: <20s"
+    - "Company deep dive: <30s"
+    - "Exploratory: <45s"
+    - "Thesis generation: <60s"
+
+# ============================================================================
+# END OF RETRIEVAL SPECIFICATION (UPDATED)
+# ============================================================================
+
+notes_to_implementer:
+  critical_reminders:
+    - "Query classification is FIRST STEP - get this right"
+    - "Priority-based search - Corporate Overview FIRST"
+    - "Always cite sources with page numbers"
+    - "Validate at 4 points: classification, retrieval, synthesis, e2e"
+    - "Use qwen3:4b for classification and synthesis (local, fast)"
+    - "Generate query embeddings with Ollama (same model as storage)"
+    - "Distinguish facts from interpretation"
+    - "Agentic flow for exploratory, structured for known patterns"
+  
+  debugging_tips:
+    - "If classification wrong: Review classifier examples, check confidence"
+    - "If retrieval poor: Check similarity scores, adjust thresholds"
+    - "If synthesis wrong: Review prompt, add examples"
+    - "If slow: Check if collections searched in parallel"
+    - "Use validation scripts at each point"
+    - "Test with test_all_queries.py suite"
+  
+  validation_scripts:
+    - "validate_classification.py - After query classification"
+    - "validate_retrieval.py - After data retrieval"
+    - "validate_synthesis.py - After LLM synthesis"
+    - "validate_pipeline_e2e.py - Full pipeline testing"
+
+version_history:
+  v1.0.0:
+    date: "2026-01-30"
+    description: "Initial specification - Phase 1 plan"
+  
+  v1.1.0:
+    date: "2026-02-13"
+    description: "Updated with Phase 1 implementation reality"
+    changes:
+      - "Model: qwen3:4b (confirmed available locally)"
+      - "Removed: macro_impact query type (no macro data)"
+      - "Removed: debug_exploratory (validation script only)"
+      - "Added: decision_making module (three-tier system)"
+      - "Added: tier_analysis module (tier framework)"
+      - "Added: 4 validation points throughout pipeline"
+      - "Renamed: financial_analysis_why → financial_analysis"
+      - "Updated: Data source paths to actual structure"
+      - "Updated: ChromaDB collections to reality (170, 1,115)"
+      - "Updated: Module count 6 → 8 (7 structured + 1 agentic)"
+      - "Updated: Query types 8 → 9"
+  
+  next_review: "After retrieval implementation and testing"

@@ -1,0 +1,776 @@
+Dixon Technologies - FY24
+Management Discussion & Analysis
+================================================================================
+
+
+--- PAGE 136 ---
+Management Discussion and Analysis
+Global Electronics Industry
+The global electronics industry includes electronic products,
+electronic design, electronic components and electronic
+manufacturing services. The electronics industry is one of the
+largest and fastest growing industries in the world as these
+products continue to significantly impact and shape our lifestyles
+even in today’s digital age. With the digital acceleration caused by
+the COVID-19 pandemic, the world is more connected than ever
+before. Therefore, the demand for electronic devices is expected
+to grow steadily and will continue to be a significant economic
+driver around the world.
+The global electronics industry was valued at USD 2,288 billion
+in 2020 and grew to USD 2,494 billion in 2021. As per Frost &
+Sullivan analysis, the industry is expected to grow at a CAGR of
+4.9% to reach USD 3,168 billion by CY2026. Some of the critical
+factors driving this growth are increasing disposable income,
+improved acceptability of audio and video broadcasting, higher
+broadband penetration, inclination of the youth towards next
+gen technologies, emergence of e-commerce, rising demand
+from rural markets especially for washing machines and mobile
+phones, etc.
+851,2
+7102
+YC
+662,2
+8102
+YC
+863,2
+9102
+YC
+882,2
+0202
+YC
+494,2
+1202
+YC
+916,2
+E2202
+YC
+367,2
+E3202
+YC
+109,2
+E4202
+YC
+130,3
+E5202
+YC
+861,3
+E6202
+YC
+Overall Electronics industry, global, value in USD billion,
+growth in %, CY2017-CY2026E
+CAGR (CY 2017-CY 2021): 3.7%
+CAGR(CY 2021-CY 2026E): 4.9%
+Note : E refers to Estimate
+Source : Frost & Sullivan
+Global EMS industry
+Global electronics industry shifting from in-house to EMS
+players
+Electronics manufacturing is divided into two categories: products
+manufactured in-house by OEMs and products manufactured by
+EMS companies. Currently, in-house electronics manufacturers
+account for about 65% of the total electronics industry, and their
+contribution is significant. In recent years, the participation of EMS
+players has increased significantly, making the job of OEMs easier.
+The CAGR of in-house and EMS manufacturing is expected to be
+4.6% and 5.4%, respectively.
+Indian Electronics Industry - Historical Trends &
+outlook
+India's aim to become a USD 5 trillion economy by FY 2025-26
+hinges significantly on ramping up its electronics manufacturing
+industry to USD 300 bn, a substantial leap from its current standing
+at USD 100 bn. With an ambitious target of exporting 40% of
+this production to global markets the government has shifted its
+088
+1202
+YC
+829
+E
+2202
+YC
+489
+E
+3202
+YC
+830,1
+E
+4202
+YC
+090,1
+E
+5202
+YC
+541,1
+E
+6202
+YC
+Dixon Technologies (India) Limited
+Global EMS industry market size, value in USD billion,
+CY2021
+CAGR
+5.4%
+Source: Frost & Sullivan
+approach from import substitution under the Phased Manufacturing
+Program to a 'Make In India for the World' strategy, embodied by
+the Production Linked Incentive scheme. This strategic pivot aims
+to position India as a premier global destination for electronics
+manufacturing. Embracing this forward-looking perspective
+promises to revolutionise India's manufacturing landscape,
+prioritising competitiveness, scalability, and export capacity.
+182 Crafting a Sustainable Pathway to Progress
+
+--- PAGE 137 ---
+With the ever-increasing use of electronics in one’s day-to-day (2) shorter electronic product lifecycle due to rapid technological
+life, the electronics industry has been one of the fastest growing advancement
+industries, especially in India. While the global electronics industry (3) increased localisation of components making things more
+is expected to grow at a 5% CAGR to USD 3.2 Tn over CY21- 26E, affordable and cost competitive
+India’s electronics industry is expected to grow at 22% CAGR to H
+(4) changing geopolitical landscape (China+1)
+28.8 Tn over FY23 - 28E, led by:
+(5) industry 4.0, system automation
+(1) strong local consumption given low penetration levels, rising
+(6) government policy initiatives to incentivise local manufacturing.
+disposable income and changing lifestyles
+6.4
+71YF
+6.5
+81YF
+6.6
+91YF
+9.6
+02YF
+3.7
+12YF
+0.9
+22YF
+9.01
+32YF
+7.21
+E42YF
+3.51
+E52YF
+0.91
+E62YF
+5.32
+E72YF
+8.82
+E82YF
+2.3
+71YF
+9.3
+81YF
+6.4
+91YF
+3.5
+02YF
+5.5
+12YF
+4.6
+22YF
+4.8
+32YF
+3.01
+E42YF
+0.31
+E52YF
+9.61
+E62YF
+7.12
+E72YF
+7.72
+E82YF
+Corporate Overview
+Statutory Reports
+Financial Statements
+Total Electronics market, value in INR trn, India, FY17-FY28E Domestic production to grow at 27% CAGR
+Indian Electronics Market (INR trn) Electronics Production (INR trn)
+CAGR CAGR
+22% 27%
+CAGR CAGR
+16% 18%
+Source: HSIE Research Source: HSIE Research
+In FY23, India produced electronics products worth H 8.4 trillion, contributing 3.1% to the nominal GDP. With the government encouraging
+local manufacturing to increase competitiveness on both the import and export sides, the Indian electronics manufacturing industry is
+expected to grow at a CAGR of 27% to reach H 28 trillion during FY23-28E.
+$30 OVER #2
+Bn 2X
+Fiscal incentive for increase in domestic production largest mobile
+ESDM & Allied Sectors of electronics in last 6 Years manufacturer & internet
+uses in the world
+USD4.43 $155 100%
+Bn Tn FDI
+FDI Inflows in Electronics Indian Electronics Allowed in Electronics
+Industry during Market Industry sectors
+Apr 2000 - Sep 2023
+Source: MeitY, EY, MOAMC Internal, MOIE
+Annual Report 2023-24 183
+
+--- PAGE 138 ---
+Indian EMS Market
+India’s H 2 Tn ESDM market is expected to see an accelerated CAGR of 34% to reach H 9 Tn by FY 28, given a strong consumer
+economy with increasing demand for consumer and industrial electronics. Moreover, there is greater emphasis on domestic production
+of electronics from the government in its bid to become self-reliant. Favourable policy initiatives in recent years, along with the changing
+global manufacturing environment have made India a preferred destination for electronics manufacturing investments.
+Growth drivers for the EMS industry
+Growth drivers
+for EMS Industry
+Lead Cost
+time Competitive
+ness
+Export Competitive
+focus Exports
+China 1 Import
+Strategy Substitution
+Supply Enhancing
+chain local
+realignment value- add
+China+1 Strategy Development of electronics ecosystem by
+global and domestic players
+Component manufacturing / Import substitution
+lead time
+Supply chain realignment Local value addition
+rof
+srotcaf
+gnivird
+gniwollof
+ehT
+ssenisuB
+SME
+naidnI
+India to be the fastest growing EMS market
+India EMS Market (J bn)
+Source: HSIE Research
+Government
+incentives and
+schemes
+Source: Frost & Sullivan
+835
+71YF
+986
+81YF
+968
+91YF
+460,1
+02YF
+271.1
+12YF
+354,1
+22YF
+190,2
+32YF
+837.2
+E42YF
+266,3
+E52YF
+620,5
+E62YF
+758,6
+E72YF
+900,9
+E82YF
+Dixon Technologies (India) Limited
+CAGR
+34%
+CAGR
+25%
+Global Electronics System Design & Manufacturing China dominates the global EMS market with a 47% share in
+India calendar year 2021 due to (1) operational cost advantages, (2)
+7% availability of a large number of highly qualified employees, (3)
+India
+2% infrastructure and logistics advantages, and (4) proximity to the
+ROW
+largest end-user base across all end-use industries. However,
+33%
+ROW post-COVID-19, many global electronics manufacturers are
+35%
+considering a China+1 strategy and are therefore looking
+China
+for alternative production locations for exports. While China
+47%
+will continue to hold the largest share, this shift creates huge
+China
+investment potential for countries such as Vietnam, India, and
+44%
+USA USA the Philippines. As the Indian government focuses on enhancing
+16%
+14% India's global competitiveness in electronics manufacturing
+through various policy support measures, India's share in the
+Market Size CY21 (USD 880bn) Market Size CY26E (USD 1,145bn
+global EMS market is expected to increase from 2% in calendar
+year 2021 to 7% in calendar year 2026.
+Source: Frost & Sullivan
+184 Crafting a Sustainable Pathway to Progress
+
+--- PAGE 139 ---
+Segment overview
+Mobile phones
+The Indian mobile phone market consists of both feature phones
+and smartphones. India is one of the fastest-growing smartphone
+markets in the world which is expected to grow at 14% CAGR
+over FY22-26. However, the feature phone segment is expected
+to remain stagnant during this period.
+Mobile phones accounted for nearly two-thirds of the EMS business
+in India. Constant innovation coupled with better availability,
+declining prices, and increased customers spending are driving
+an increase in mobile phone penetration in India. Additionally,
+mobile phone penetration has increased further because of the
+proliferation of mobile data networks, a widespread distribution
+network, and support from e-commerce. Over the past few years,
+the government has imposed several duties on import of mobile
+phones, which drove the increase in assembling these phones
+in India. This move made locally manufactured devices less
+expensive than imported ones, encouraging even international
+brands to manufacture in India. India has evolved from a net
+importer of mobile phones to a net exporter.
+Through the years, domestic value addition in mobile phones
+has improved as well. From ~10- 15% in 2017, it improved to 15-
+20% in 2022. The government, through the PLI scheme, expects
+to drive this up to 35-40%. Meanwhile, components like camera
+modules, battery packs, housing, charger, USB cable, and PCBA
+are sourced locally; this has helped mobile manufacturing in India
+transition from semi-knocked-down (SKD) to completely-knocked-
+down (CKD) level, courtesy the Phased Manufacturing Program
+(PMP). Budget FY24 reduced customs duties on the import of
+certain parts and inputs like camera lens to increase local value
+addition in manufacturing mobile phones.
+Mobile phone units manufactured in India (mn units)
+052
+731
+311
+71YF
+203
+571
+721
+81YF
+613
+171
+541
+91YF
+472
+121
+351
+02YF
+462
+901
+551
+12YF
+552
+59
+061
+22YF
+013
+601
+402
+E32YF
+043
+701
+332
+E42YF
+673
+801
+862
+E52YF
+714
+901
+803
+E62YF
+As a result, India’s import of smartphones has practically become
+negligible which is a testament to the growing manufacturing/
+assembly capability in the country. Moreover, the mobile exports
+business continues to see robust momentum with exports having
+grown by 100% and crossing J 900 bn for FY23.
+India mobile phones Exports (mn units)
+Smart Phones Feature Phones Total
+Source: Axis Capital
+1.01
+51YF
+1.2
+61YF
+0.2
+71YF
+2.2
+81YF
+7.71
+91YF
+1.44
+02YF
+3.52
+12YF
+7.43
+22YF
+0.94
+32YF
+Corporate Overview
+Statutory Reports
+Financial Statements
+Source: Axis Capital
+Revenues for the segment for FY 23-24 was J 10,919 crs with an
+operating profit of H 355 crs.
+Mobile Segment is the highest growth vertical for Dixon with
+PLI Scheme acting as a catalyst. Post Approval under the PLI
+Scheme, we have started manufacturing for global players for
+both Domestic & Export Market.
+In FY 23-24, the Company touched a significant milestone of
+manufacturing 15 Mn Smart Phones & 38 Mn Feature Phones. We
+have now created an annual capacity of 50 mn smart phones & 40
+mn Feature phones and have a healthy order book in FY 24-25 with
+almost all brands manufacturing with us in Android Ecosystem.
+We will be continuing to make incremental investments towards
+meeting the increased order book of our customers including
+technological upgradation.
+In line with our strategy to deepen the level of manufacturing, we
+have finalised technology partner for manufacturing of display
+module & will start manufacturing by start of FY 25-26. We are also
+looking to get into Precision components, mechanicals, various
+other modules, die cut, connectors, cables which are in various
+stages of discussion with partners. All these will help us in acquiring
+the technical bandwidth and create a moat in the business and also
+leverage for the proposed component PLI Scheme.
+Annual Report 2023-24 185
+
+--- PAGE 140 ---
+Consumer electronics
+India’s total television market of 22.6 Mn units (FY23) is dominated
+by LED TV which consists of 87% of total industry volumes.
+Televisions amongst all other consumer electronics have one
+of the highest penetration levels within the country at 65%+.
+With decreasing manufacturing costs and increasing consumer
+affordability, LED TV volumes are likely to grow at a CAGR of
+10-12% over the coming years. With the rapid growth of OTT,
+availability of high-definition content and high-speed broadband,
+consumers are increasingly preferring Smart TVs
+Almost all LED TVs are assembled within the country, led by EMS
+players (70%+ share).
+LED TV volumes to grow at C.10-12% CAGR
+LED TV (mn units)
+8
+71YF
+11
+91YF
+31
+12YF
+02
+32YF
+22
+E42YF
+52
+E52YF
+82
+E62YF
+23
+E72YF
+53
+E82YF
+continued focus on backward integration strategy to deepen the
+level of manufacturing in India
+A state-of-the-art R&D center has also been established in Noida
+for the development of superior products and services in the
+segment. We are also exploring partnerships for manufacturing of
+Industrial, Institutional & Automotive Displays.
+Home appliances
+The home appliances segment in India has seen a consistent
+increase in sales volume led by increasing affordability, rising
+aspiration of consumers, focus on energy-efficient products
+and increasing digital penetration. In addition to this, the low
+penetration of washing machines (13-14%) enough headroom for
+growth in the medium-long term for both these categories.
+The washing machine market is dominated by semi automatic
+systems with a 55%+ share and the balance is fully-automatic
+Front Load & Top Load.
+The washing machine industry has strong manufacturing
+capabilities with a low dependence on imports.
+Washing machine market breakup (by volume)
+15%
+56% 29%
+Source: HSIE Research
+Manufacturing dominated by EMS players
+Semi- automatic Fully automatic Top load
+Manufacturing Mix - FY23
+Fully automatic front load
+27% Source: BNP Paribas Exane Estimates
+FY23 Washing Machine Volume to grow at 13% CAGR
+73% WM (mn units)
+In-house EMS
+Source: HSIE Research
+Revenues for the segment FY 23-24 stood at H 4,148 crs with an
+operating profit of H 141 crs.
+With an annual capacity of 6.5 mn units, we are one the largest
+LED TV manufacturers in India. During the year, company started
+manufacturing Interactive Flat Panel Display & Digital Signages
+Solutions from 65 to 100 inches & our first ODM based Google
+TV Solutions from 32 inches to 85 inches were rolled out. We
+have also started manufacturing LED TV’s with “Tizen” Operating
+system under partnership with Samsung.
+We have already started injection moulding shop for TV, invested
+in SMT line for LED Bars & also exploring more local value
+addition in certain components which are imported in line with our
+Source: HSIE Research
+6
+71YF
+7
+91YF
+7
+12YF
+9
+32YF
+01
+E42YF
+11
+E52YF
+31
+E62YF
+41
+E72YF
+61
+E82YF
+Dixon Technologies (India) Limited
+186 Crafting a Sustainable Pathway to Progress
+
+--- PAGE 141 ---
+The Company under this segment achieved revenue of H 1,205 India- LED Lighting marking (J bn)
+crores with an operating profit of H 131 crs
+Dixon has one of the largest portfolios of 250+ odd models (6kg to
+14kg) with capacity of 2.4 mn p.a. in Semi-Automatic Category &
+140+ models (6.5 kg to 11 kg) with capacity of 0.6 Mn p.a. in Fully
+Automatic Category. Our new state-of-the-art facility in Dehradun
+got operational in FY 23-24 & our industrial footprint are BIS &
+NABL certified which strengthens our competency & reliability.
+We are backwardly integrated for plastic moulding and sheet
+metal stamping. In addition to this, to cut down imports from
+China, we have developed our own Tool Room for in-house Mould
+Manufacturing. The entire revenue is ODM-driven with our own
+R&D Lab & we are increasingly making more R&D investment to
+meet changing consumer and industry preference.
+The focus remains on introducing more designs with new features
+in both the categories of semi and fully automatic. Also, we are
+actively working to acquire more clients, especially for the fully
+automatic washing machine segment.
+Lighting products
+The Indian LED lighting industry has witnessed remarkable growth
+in recent years, driven by factors such as government initiatives
+promoting energy efficiency and increasing consumer awareness
+about sustainable lighting solutions. The industry is witnessing
+robust growth in both consumer and professional LED luminaires
+segments. As the market continues to grow and technological
+advancements continue, LED lighting is anticipated to become
+even more prevalent across diverse sectors, contributing to a
+more energy-efficient future for the country.
+As per Frost & Sullivan, India’s LED lighting market was estimated
+at H 217 bn in FY23, with leading players being Signify, Crompton,
+and Havells. Although volumes have grown over the past few
+years, the drop in pricing has offset this, leading to sluggish growth
+in this vertical. India’s imports and exports of LED lighting are
+almost negligible, although, like other electronics manufacturing,
+dependence on component imports is high. To change this, the
+government has introduced the PLI scheme for LED components,
+expected to drive backward-integration initiatives by LED lighting
+manufacturers, thereby improving domestic value addition.
+While B2C demand continues to remain soft, there is sustained
+momentum in the B2C segment. Moreover, the price drop which
+happened due to the migration of technology now seems to have
+bottomed out.
+631
+91YF
+191
+02YF
+481
+12YF
+891
+22YF
+712
+E32YF
+462
+E42YF
+492
+E52YF
+833
+E62YF
+Source: Frost & Sullivan, Axis Capital
+The segment reported a revenue of H 787 crores for the year with
+an operating profit of H 59 crs.
+Dixon is one of India’s largest ODM players in lighting solutions
+offering 2000+ variants of LED bulbs. With a capacity of
+manufacturing 200 mn LED lamps annually. In addition to lamps,
+LED batten capacity stands at 40 mn units while downlighters
+stand at 20 mn units.
+We launched Professional Light Series, Rope & Strip Lights in FY
+23-24 & are further increasing the basket by expanding into DoB
+range of Flood lights and Streetlights along with diversifying our
+product basket to high value & premium products in FY 24-25.
+We have started Injection Moulding for Ceiling lights & Extrusion for
+Battens is planned in FY 24-25 to achieve better cost optimisation
+& acquiring competitive strength.
+Refrigerators
+Refrigerators volume to grow at 12% CAGR
+12
+Source: HSIE Research
+71YF 91YF 12YF 32YF E42YF E52YF E62YF E72YF E82YF
+Corporate Overview
+Statutory Reports
+Financial Statements
+Refrigerator (mn units)
+30 27
+24
+25 22
+19
+20 17
+15
+15
+15 12
+10
+5
+0
+Annual Report 2023-24 187
+
+--- PAGE 142 ---
+Dixon Technologies (India) Limited
+Direct cool refrigerators dominate the market with a 60% share our Noida facility has now scaled up to cater their requirements.
+given their lower cost and ease of maintenance. However, frost- The Company is actively engaged in mass production for Telecom
+free refrigerators should grow at a faster rate due to their energy- GPON-ONT, which includes advanced WiFi-5 & WiFi-6 routers, as
+rating capabilities and improved cooling efficiency. Refrigerators well as Android set-top boxes, 5G FWA (Fixed Wireless Access),
+have a household penetration level of 33% which implies enough serving major market players and a leading mobile service
+headroom for growth in the medium-long term for both these provider. These projects are being undertaken in partnership with
+categories. globally recognised Original Design Manufacturers (ODMs).
+The Company has successfully started manufacturing in its new Further, we have set up our own tool room and have started
+facility in Greater Noida with a capacity of 1.2 Mn direct cool manufacturing Chargers & Adapters captively.
+refrigerators annually, catering to almost 10% of India’s market
+With the growing size of the order book, we have added a new
+needs for units ranging from 190 to 235 litres, inclusive of various
+facility in Noida which indicates a promising future for the segment,
+models and star ratings.
+indicating its potential for sustained growth and expansion.
+We have backward integrated many production processes & will
+be further investing towards injection moulding & we have already Inverter controller systems for Air-conditioners
+started working on further expanding the product portfolio in The JV achieved revenue of H 362 crs in FY 23-24.
+FY 24-25.
+With a strong order book, healthy margins & strong ROCE, the
+Laptops and Tablets/IT hardware products
+40:60 JV with Japanese company Rexxam to manufacture Inverter
+controller boards for Air conditioners looks promising.
+Dixon has been approved as a beneficiary under the IT Hardware
+Production Linked Incentive (PLI) 2.0 scheme through its
+Wearables and Hearables
+subsidiary, gadget, committing to an investment of H 250 crs
+under Hybrid Category. In addition to our existing Customer base, As per IDC, India recorded shipment of ~100 mn units in CY22,
+we have already finalised contracts with 2 new global brands +47% YoY. This can be split into ~69% share of earwear (69 mn
+for manufacturing of Notebooks & Tablets. Mass Production for units), and the remainder share of smartwatches (30 mn units)
+Tablets has started & Notebooks will most likely start getting and wrist bands (0.6 mn units). This market is dominated by local
+manufactured by end of Q3 of next fiscal year. We are setting players such as boAt, Noise, Fire Bolt, OPPO, etc.
+up a dedicated 3.0 Lacs sq ft. plant for IT Hardware products in
+Chennai. Additionally, we also feel confident to manufacture for 2 The segment under partnership with ‘boAt’ achieved revenues of H
+other large global brands and will start manufacturing for them by 747 crores, delivering strong operating and superior ROCE & order
+FY 25-26. book in this vertical looks healthy. Company has also backwardly
+integrated for in-house Printed Circuit Board Assembly (PCBA).
+Telecom and networking products
+The revenue under the segment was H 685 crores for
+FY 2023-24. With strong order books from the existing customers,
+Segment-wise revenue distribution
+Categories Product/Services
+Consumer Electronics LED TVs, AC PCB, Refrigerator
+Home Appliances Washing machine
+Lighting Products LED bulbs, battens, downlighters, etc
+Mobile Phones and EMS Feature and smart phones, IT Hardware, Telecom Products, Hearables & Wearables
+Security Systems CCTV camera and digital video recorders (DVRs)
+4% 4%
+23%
+35%
+Revenue Revenue
+(%) FY24 7% (%) FY23
+43%
+62% 4%
+9%
+9%
+188 Crafting a Sustainable Pathway to Progress
+
+--- PAGE 143 ---
+Corporate Overview
+Statutory Reports
+Financial Statements
+Financial overview
+Particulars FY 23-24 FY 22-23
+Total Income (In Crore) 17,713 12,198
+EBITDA (In Crores) 720 518
+PAT (In Crores) 375 255
+Net Debt Equity Ratio* (0.03) (0.05)
+Interest Coverage Ratio ** 7.5 6.6
+Current Ratio*** 1.0 1.1
+Debtor Turnover Days # 45 48
+Inventory Turnover Days## 29 27
+Operating Profit Margin### 3.9% 4.2%
+Net Profit Margin^ 2.1% 2.1%
+Return on Net Worth^^ 25.2% 22.4%
+* (Long-term borrowing + short-term borrowing + current maturities less current investment, cash and bank balance)/ Total Equity
+** EBIT/Finance Cost
+*** Current Assets/ Current Liabilities
+# Average receivables/income from operations X 365 days
+## Average Inventory/income from operations X 365 days
+### Operating Profit/ income from operation
+^ PAT/Income from operation
+^^ Net Profit/ Average Shareholder Fund
+ODM (In percentage) share in revenue
+Years Consumer electronics Lighting products Home appliances
+FY 2024 34% 92% 100%
+FY 2023 23% 90% 100%
+FY 2022 4% 91% 100%
+FY 2021 5% 90% 100%
+FY 2020 6% 87% 100%
+Research and development Internal control system
+Dixon R&D focuses on developing the electronics hardware
+The Company maintains a robust internal control system tailored
+design, component engineering and optics design. It also offers
+to its operational scale, ensuring effectiveness and reliability. It
+design refinement and verification to its customers. The R&D centre
+strictly adheres to local statutory requirements to ensure orderly
+in Noida is equipped with the cutting edge technology. To further
+and efficient business conduct, safeguarding assets, detecting
+enhance our R&D capabilities in Consumer Electronics vertical, a
+and preventing frauds and errors and maintaining the adequacy
+state-of-the-art R&D center for display devices has also been set
+and completeness of accounting records. The timely preparation
+up in Noida for superior product developments in televisions and
+of reliable financial information is a priority. The efficacy of these
+in IFPDs as well as Digital signages. The Company’s R&D team
+internal checks and control systems is verified through internal
+is tasked with developing procedures, measures and solutions
+audits and assessments conducted by statutory auditors.
+to increase the production efficiency of products. Improving
+efficiency is a continuous process that if carried out in an efficient Human resource
+manner aids in cost savings.
+The Company places utmost importance on its people, recognising
+them as its most valuable asset. With a policy aimed at assembling
+Risk management
+exceptional talent into strong teams, the Company continually
+For Risk management, kindly refer to Risk Management segment strives to enhance its capabilities in acquiring and retaining the
+of the Integrated report. necessary talent to support a diverse range of products across
+various regions. Embracing a meritocratic, open, and transparent
+Annual Report 2023-24 189
+
+--- PAGE 144 ---
+Dixon Technologies (India) Limited
+culture, the Company fosters a conducive work environment for its Cautionary statement
+employees, promoting collaboration and growth. Some of the key
+aspects of the Human Resource in the Company are as under: The Management Discussion and Analysis (MDA) section may
+include forward-looking statements regarding future prospects.
+A) Enhanced Employee Engagement These statements entail various known and unknown risks and
+uncertainties, which could result in material differences between
+B) High Performance Culture
+actual results and the forward-looking statements. Moreover,
+C) Friendly Work Environment unforeseen events such as the emergence of a global pandemic
+like COVID-19 can introduce additional risks to the Company
+D) Industrial Relations
+and its operating environment, which are unpredictable and
+E) Diversity and Inclusions continuously evolving. The estimates and figures presented
+in the report are based on certain assumptions made by the
+F) Continuous Learning & Development
+Company, considering both internal and external information
+G) Employee Health and Safety
+currently available. However, these assumptions are subject to
+For more information kindly refer the Human Resources segment change over time due to shifting underlying factors, potentially
+of the Integrated Report. leading to adjustments in the estimates. It is important to note
+that forward-looking statements reflect the Company’s current
+Outlook intentions, beliefs, or expectations only as of the date of their
+issuance. The Company is not obligated to revise or update
+For outlook kindly refer to the Director’s Report. Corporate
+any forward-looking statements in response to new information,
+Overview Statutory Reports Financial Statements.
+future events, or other factors.
+190 Crafting a Sustainable Pathway to Progress

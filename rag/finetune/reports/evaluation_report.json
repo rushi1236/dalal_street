@@ -1,0 +1,405 @@
+{
+  "factual": {
+    "total": 11,
+    "passed": 8,
+    "failed": 3,
+    "accuracy_pct": 72.7,
+    "results": [
+      {
+        "company": "Asian_Paints",
+        "metric": "roce",
+        "fy": "fy25",
+        "expected": 24.0,
+        "actual": 23.9769,
+        "raw_actual": 23.9769,
+        "tolerance": 2.0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Pidilite",
+        "metric": "pat_margin",
+        "fy": "fy25",
+        "expected": 15.8,
+        "actual": 15.8005,
+        "raw_actual": 15.8005,
+        "tolerance": 1.0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Zomato",
+        "metric": "revenue_cagr_3y",
+        "fy": "fy25",
+        "expected": 69.0,
+        "actual": 69.0197,
+        "raw_actual": 69.0197,
+        "tolerance": 5.0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Dixon_Technologies",
+        "metric": "roce",
+        "fy": "fy25",
+        "expected": 47.0,
+        "actual": 41.5042,
+        "raw_actual": 41.5042,
+        "tolerance": 5.0,
+        "pass": false,
+        "error": null
+      },
+      {
+        "company": "Titan_Company",
+        "metric": "roce",
+        "fy": "fy25",
+        "expected": 36.9,
+        "actual": 36.9463,
+        "raw_actual": 36.9463,
+        "tolerance": 2.0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Berger_Paints",
+        "metric": "roce",
+        "fy": "fy25",
+        "expected": 24.2,
+        "actual": 24.167,
+        "raw_actual": 24.167,
+        "tolerance": 2.0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Marico",
+        "metric": "roe",
+        "fy": "fy25",
+        "expected": 38.2,
+        "actual": 38.1857,
+        "raw_actual": 38.1857,
+        "tolerance": 2.0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Kalyan_Jewellers",
+        "metric": "revenue_cagr_3y",
+        "fy": "fy25",
+        "expected": 32.3,
+        "actual": 32.2897,
+        "raw_actual": 32.2897,
+        "tolerance": 3.0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "HDFC_Bank",
+        "metric": "pat_margin",
+        "fy": "fy25",
+        "expected": 26.0,
+        "actual": 21.0461,
+        "raw_actual": 21.0461,
+        "tolerance": 3.0,
+        "pass": false,
+        "error": null
+      },
+      {
+        "company": "Bajaj_Finance",
+        "metric": "pat_margin",
+        "fy": "fy25",
+        "expected": 29.9,
+        "actual": 27.4338,
+        "raw_actual": 27.4338,
+        "tolerance": 2.0,
+        "pass": false,
+        "error": null
+      },
+      {
+        "company": "Polycab",
+        "metric": "roce",
+        "fy": "fy25",
+        "expected": 28.6,
+        "actual": 28.6191,
+        "raw_actual": 28.6191,
+        "tolerance": 2.0,
+        "pass": true,
+        "error": null
+      }
+    ]
+  },
+  "tier": {
+    "total": 11,
+    "correct": 11,
+    "accuracy_pct": 100.0,
+    "results": [
+      {
+        "company": "Asian_Paints",
+        "expected": 1,
+        "predicted": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Berger_Paints",
+        "expected": 1,
+        "predicted": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Marico",
+        "expected": 1,
+        "predicted": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Pidilite",
+        "expected": 1,
+        "predicted": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Polycab",
+        "expected": 1,
+        "predicted": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Titan_Company",
+        "expected": 1,
+        "predicted": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Bajaj_Finance",
+        "expected": 1,
+        "predicted": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "HDFC_Bank",
+        "expected": 1,
+        "predicted": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Kalyan_Jewellers",
+        "expected": 2,
+        "predicted": 2,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Dixon_Technologies",
+        "expected": 2,
+        "predicted": 2,
+        "pass": true,
+        "error": null
+      },
+      {
+        "company": "Zomato",
+        "expected": 3,
+        "predicted": 3,
+        "pass": true,
+        "error": null
+      }
+    ]
+  },
+  "citation": {
+    "total_queries": 8,
+    "cited": 8,
+    "citation_rate_pct": 100.0,
+    "confidence_distribution": {
+      "HIGH": 0,
+      "MEDIUM": 8,
+      "LOW": 0
+    },
+    "avg_response_time_seconds": 136.85,
+    "results": [
+      {
+        "query": "Why did Asian Paints margins compress in FY25?",
+        "module": "financial_analysis",
+        "cited": true,
+        "confidence": "MEDIUM",
+        "response_time_s": 130.188,
+        "answer_snippet": "Asian Paints's PAT margin compressed from 15.7% in FY24 [Source: Asian Paints FY25 Corporate_Overview] to 10.9% in FY25 [Source: Asian Paints FY25 Cor",
+        "error": null
+      },
+      {
+        "query": "What drove Kalyan Jewellers revenue growth?",
+        "module": "financial_analysis",
+        "cited": true,
+        "confidence": "MEDIUM",
+        "response_time_s": 145.879,
+        "answer_snippet": "Kalyan Jewellers's revenue growth was driven by sustained growth in footfalls and showroom expansion across geographies [Source: Kalyan Jewellers FY25",
+        "error": null
+      },
+      {
+        "query": "Which tier is Asian Paints?",
+        "module": "tier_analysis",
+        "cited": true,
+        "confidence": "MEDIUM",
+        "response_time_s": 110.649,
+        "answer_snippet": "Asian Paints is currently classified as Tier 1 with MEDIUM confidence. [Source: Asian Paints FY25 Operational_MDA] The tier file notes ROCE >= 18% for",
+        "error": null
+      },
+      {
+        "query": "Is Zomato a Tier 3 scaler?",
+        "module": "tier_analysis",
+        "cited": true,
+        "confidence": "MEDIUM",
+        "response_time_s": 119.361,
+        "answer_snippet": "Zomato is currently classified as Tier 3 with MEDIUM confidence after FY25 operational milestone data became available. [Source: Zomato FY25 Operation",
+        "error": null
+      },
+      {
+        "query": "Should I invest in Polycab?",
+        "module": "decision_making",
+        "cited": true,
+        "confidence": "MEDIUM",
+        "response_time_s": 138.437,
+        "answer_snippet": "Polycab is currently classified as Tier 1 with MEDIUM confidence, and the active recommendation remains HOLD. [Source: Polycab FY25 Operational_MDA] T",
+        "error": null
+      },
+      {
+        "query": "Is Titan Company a hold or watch?",
+        "module": "decision_making",
+        "cited": true,
+        "confidence": "MEDIUM",
+        "response_time_s": 122.772,
+        "answer_snippet": "Titan Company is currently classified as Tier 1 (HIGH confidence) after FY25. The active review trigger is CFO negative in FY25 (Rs.-541 Cr), but the ",
+        "error": null
+      },
+      {
+        "query": "Compare Asian Paints vs Berger Paints ROCE",
+        "module": "peer_comparison",
+        "cited": true,
+        "confidence": "MEDIUM",
+        "response_time_s": 93.01,
+        "answer_snippet": "Asian Paints leads on PAT margin and FCF, while Berger Paints has an advantage on ROCE and revenue CAGR when viewed through the lens of their FY25 per",
+        "error": null
+      },
+      {
+        "query": "Pidilite vs Marico capital efficiency",
+        "module": "peer_comparison",
+        "cited": true,
+        "confidence": "MEDIUM",
+        "response_time_s": 234.503,
+        "answer_snippet": "Pidilite and Marico have different strengths and weaknesses across various metrics. Pidilite leads on PAT margin, Revenue CAGR 3Y, and FCF [Source: Pi",
+        "error": null
+      }
+    ]
+  },
+  "peer": {
+    "total": 5,
+    "passed": 5,
+    "pass_rate_pct": 100.0,
+    "llm_synthesis_rate_pct": 100.0,
+    "results": [
+      {
+        "query": "Compare Asian Paints vs Berger Paints ROCE",
+        "both_companies_mentioned": true,
+        "cited": true,
+        "has_metric": true,
+        "llm_succeeded": true,
+        "length": 2725,
+        "answer_snippet": "Asian Paints and Berger Paints have different strengths across various metrics. Asian Paints leads on PAT Margin and FCF, while Berger Paints excels i",
+        "pass": true,
+        "error": null
+      },
+      {
+        "query": "Titan vs Kalyan Jewellers revenue growth",
+        "both_companies_mentioned": true,
+        "cited": true,
+        "has_metric": true,
+        "llm_succeeded": true,
+        "length": 2470,
+        "answer_snippet": "Titan Company leads Kalyan Jewellers on ROCE (36.9463 vs 20.8869) and ROE (28.7078 vs 14.8806), but Kalyan Jewellers has higher revenue CAGR (32.2897 ",
+        "pass": true,
+        "error": null
+      },
+      {
+        "query": "Pidilite vs Marico capital efficiency",
+        "both_companies_mentioned": true,
+        "cited": true,
+        "has_metric": true,
+        "llm_succeeded": true,
+        "length": 966,
+        "answer_snippet": "Pidilite and Marico have different strengths and weaknesses across various metrics. Pidilite leads on PAT margin, Revenue CAGR 3Y, and FCF [Source: Pi",
+        "pass": true,
+        "error": null
+      },
+      {
+        "query": "Dixon vs Polycab PAT margins",
+        "both_companies_mentioned": true,
+        "cited": true,
+        "has_metric": true,
+        "llm_succeeded": true,
+        "length": 3375,
+        "answer_snippet": "The comparison of PAT margin across Dixon Technologies and Polycab shows that Polycab leads on this metric by 6.1953 percentage points after FY25. [So",
+        "pass": true,
+        "error": null
+      },
+      {
+        "query": "Bajaj Finance vs HDFC Bank asset quality",
+        "both_companies_mentioned": true,
+        "cited": true,
+        "has_metric": true,
+        "llm_succeeded": true,
+        "length": 2443,
+        "answer_snippet": "Bajaj Finance and HDFC Bank have different strengths and weaknesses on key metrics. Bajaj Finance leads on ROE (16.9598% vs 13.6669%) and PAT margin (",
+        "pass": true,
+        "error": null
+      }
+    ]
+  },
+  "timing": {
+    "results": [
+      {
+        "module": "factual_lookup",
+        "query": "What is Asian Paints ROCE in FY25?",
+        "time_seconds": 0.036,
+        "error": null
+      },
+      {
+        "module": "screening",
+        "query": "Companies with ROCE above 18%",
+        "time_seconds": 0.303,
+        "error": null
+      },
+      {
+        "module": "tier_analysis",
+        "query": "Which tier is Pidilite?",
+        "time_seconds": 190.336,
+        "error": null
+      },
+      {
+        "module": "financial_analysis",
+        "query": "Why did Marico margins change in FY25?",
+        "time_seconds": 154.243,
+        "error": null
+      },
+      {
+        "module": "decision_making",
+        "query": "Should I invest in Berger Paints?",
+        "time_seconds": 151.07,
+        "error": null
+      },
+      {
+        "module": "peer_comparison",
+        "query": "Compare Polycab vs Dixon Technologies",
+        "time_seconds": 69.002,
+        "error": null
+      }
+    ],
+    "grounding_layer_avg_s": 0.169,
+    "reasoning_layer_avg_s": 141.163
+  }
+}

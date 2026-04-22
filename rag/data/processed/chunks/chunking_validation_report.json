@@ -1,0 +1,227 @@
+{
+  "validation_date": "2026-03-09T18:34:47.214947",
+  "statistics": {
+    "company_years_processed": 44,
+    "company_years_failed": 0,
+    "section_files_created": 80,
+    "section_files_failed": 0,
+    "total_chunks": 4115,
+    "chunks_by_section": {
+      "corporate_overview": 486,
+      "operational_mda": 3629
+    },
+    "chunks_by_company": {
+      "Asian_Paints": 302,
+      "Bajaj_Finance": 604,
+      "Berger_Paints": 563,
+      "Dixon_Technologies": 255,
+      "HDFC_Bank": 923,
+      "Kalyan_Jewellers": 195,
+      "Marico": 389,
+      "Pidilite": 145,
+      "Polycab": 417,
+      "Titan_Company": 249,
+      "Zomato": 73
+    },
+    "years_processed": {
+      "FY22": 11,
+      "FY23": 11,
+      "FY24": 11,
+      "FY25": 11
+    },
+    "issues": []
+  },
+  "inputs_discovered": {
+    "Asian_Paints": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Bajaj_Finance": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Berger_Paints": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Dixon_Technologies": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "HDFC_Bank": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Kalyan_Jewellers": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Marico": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Pidilite": {
+      "FY22": [
+        "operational_mda"
+      ],
+      "FY23": [
+        "operational_mda"
+      ],
+      "FY24": [
+        "operational_mda"
+      ],
+      "FY25": [
+        "operational_mda"
+      ]
+    },
+    "Polycab": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Titan_Company": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Zomato": {
+      "FY22": [
+        "operational_mda"
+      ],
+      "FY23": [
+        "operational_mda"
+      ],
+      "FY24": [
+        "operational_mda"
+      ],
+      "FY25": [
+        "operational_mda"
+      ]
+    }
+  },
+  "validation_status": "PASSED"
+}

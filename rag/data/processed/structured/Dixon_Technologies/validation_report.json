@@ -1,0 +1,44 @@
+{
+  "company": "Dixon_Technologies",
+  "validation_timestamp": "2026-02-08T15:03:04.748788",
+  "overall_status": "PASSED_WITH_WARNINGS",
+  "checks": [
+    {
+      "check_name": "file_presence",
+      "status": "PASSED",
+      "message": "All 3 year files present (fy23, fy24, fy25)"
+    },
+    {
+      "check_name": "text_section_quality",
+      "status": "PASSED",
+      "message": "All text sections meet quality thresholds"
+    }
+  ],
+  "files_validated": [
+    {
+      "file": "fy23.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "revenue=1219201.00 outside range [100, 1000000]"
+      ]
+    },
+    {
+      "file": "fy24.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "revenue=1769090.00 outside range [100, 1000000]"
+      ]
+    },
+    {
+      "file": "fy25.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "revenue=3886010.00 outside range [100, 1000000]",
+        "pat=123258.00 outside range [-10000, 100000]"
+      ]
+    }
+  ]
+}

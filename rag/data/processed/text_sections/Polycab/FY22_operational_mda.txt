@@ -1,0 +1,530 @@
+Polycab - FY22
+Management Discussion & Analysis
+================================================================================
+
+
+--- PAGE 46 ---
+Introduction Polycab Year under Our approach to Governance Value created for Statutory Financial
+at a Glance Review Value Creation and Ethics Stakeholders Reports Statements
+Management Discussion and Analysis
+Economy review Inflation Trend
+Three‑month moving average; annualised percent change
+Global economy
+The global economy witnessed erratic trends during the past Advanced Economies
+one year. Economic activity bounced back sharply in 2021, post
+8
+the first COVID‑19 wave, supported by pent‑up demand and
+unprecedented policy support. However, two successive waves
+6
+of COVID‑19, persistent labour market challenges and continuing
+bottlenecks in global supply chains that have led to inflationary
+4
+pressures, have subdued the prospects of a broad‑based
+economic recovery. The latter part of the financial year also 2
+witnessed significant rise in geopolitical tensions followed by
+sweeping sanctions and logistical challenges. 0
+The International Monetary Fund (IMF) has slashed its global
+‑2
+growth outlook for the calendar year 2022 to 3.6% from 4.4% 2017 2018 2019 2020 2021
+considering the commodity price volatility and disruption of
+Emerging Market and Developing Economies
+supply chains which the war in Ukraine has worsened. The threat
+from new COVID‑19 variants, supply side pressures, rising inflation 12
+and the geopolitical situation will continue to weigh on economic
+10
+recovery in the near term. However, given that a large part of the
+world population is now vaccinated, and societies have learnt 8
+to deal with the new normal with safety protocols in place, it
+6
+is unlikely that the global economy will face the setback it saw
+in 2020. Concerted efforts across countries to deal with the 4
+fallout of the pandemic, ease supply chain bottlenecks, promote
+2
+equitable growth and tackle the climate emergency could pave
+the way for greater economic stability. 0
+2017 2018 2019 2020 2021
+Global growth forecast (%) Consumer price index Core consumer price index
+Actual Projections
+Particulars Source: Haver Analytics and IMF staff calculation
+2021 2022 2023
+World Output 6.1 3.6 3.6 grid, boosted copper demand and led to critically low levels of
+Advanced Economies 5.2 3.3 2.4 refined copper inventories globally. Copper prices increased from
+United States 5.7 3.7 2.3
+~$9,000/MT in March 2021 to ~$10,200/MT in March 2022, with
+Eurozone 5.3 2.8 2.3
+high interim volatility.
+Japan 1.6 2.4 2.3
+United Kingdom 7.4 3.7 1.2 Aluminium prices reached a 13‑year high, crossing $3,200/MT in
+Other Advanced Economies 5.0 3.1 3.0 January 2022 and moving closer to $4,000/MT within a short span
+Emerging Market and Developing 6.8 3.8 4.4 of time. This was largely caused by a demand‑supply mismatch
+Economies as demand soared across sectors and geographies, supply chain
+China 8.1 4.4 5.1
+hiccups led by geopolitical tensions and policy actions in China.
+India 8.9 8.2 6.9
+Aluminium prices increased from ~$2,200/MT in March 2021 to
+Source: International Monetary Fund (IMF) ~$3,500/MT in March 2022, clocking a near 60% inflation on an
+annual basis.
+Commodities
+The financial year saw inflationary raw material prices, with the PVC compounds, used as an insulating material for wires and
+prices of key commodities used in the manufacture of wires, cables, also witnessed over 35% inflation led by rising crude oil
+cables and electrical goods going up by as much as 20‑70% prices, while steel prices were range bound but volatile in FY22.
+on an average. This was largely led by supply chain disruptions, Depreciation of the Indian rupee as against the US dollar also
+recovering demand following the pandemic, various government contributed to domestic inflation.
+policies and the growth of the clean energy ecosystem. While the metal prices are likely to remain elevated in the near
+Copper prices were elevated on account of lower production and term, the company is proactively passing on the inflation to
+supply from key copper mining countries, particularly in South customers through calibrated price hikes. During the year we also
+America. This, coupled with the global push towards electric set up an augmented hedging back office which adds more layers
+vehicles, renewable energy infrastructure and investments in the to our risk mitigation framework.
+87
+Integrated Annual Report 2021-22
+
+--- PAGE 47 ---
+Average LME Copper ($/mt) in Q1FY22 but saw a sequential increase as the second wave of dealer portal, which also enhanced customer experience.
+subsided. Governments’ focus on infrastructure, revival of the Sharp surge in input costs was mitigated by calibrated pricing
+real estate sector, good demand visibility across various end actions, improved product mix and cost optimisation initiatives.
+user industries led to an improved demand environment for the Segmental operating profit at `10,405 million was up by 15%
+sector. The IIP Index for infrastructure stood at 153 in February YoY, while segmental operating margin at 9.7% was lower by 222
+2022 vis à vis 140 in February 2021. However, sharp inflation and bps YoY.
+volatility in key raw materials proved to be major headwinds for
+the sector during the year. Organised players continued to gain Domestic cables
+disproportionately due to increased consumer awareness and
+Overall, the Domestic Cables business witnessed healthy
+pandemic‑led disruptions faced by smaller players.
+FY18 FY19 FY20 FY21 FY22 growth, barring a few segments where the demand is driven by
+government spends. Well‑calibrated lockdowns in the second and
+Source: https://www.westmetall.com/ (simple average of monthly prices)] Performance review third waves of pandemic limited the impact on infra‑activities,
+which augured well for business as well as trade sentiment.
+Indian economy Wires & Cables segment
+Private sector‑driven demand remained buoyant throughout
+In India, FY22 began with the second wave of COVID‑19 leading National Statistical Office’s Second Advance Estimates (% Wires & Cables revenue grew strongly by 41% YoY to `107 billion, the year as most of the industries continued with their Capex
+change of Indian GDP over fiscal years)
+to limited lockdowns and restricted mobility. However, the accounting for 88% of the total sales in FY22. Improving demand and procurement plans on account of the good demand visibility
+impact on the economy was not as severe as during the first visibility for various end usage sectors such as real estate, and improving utilisation rates. This led to faster growth for
+wave. Construction activities continued for the better part of Q1 infrastructure, renewable energy and manufacturing coupled institutional business than the distribution business, especially in
+and industrial activity picked up as cases subsided. Consumer with government’s stimulus packages and structural reforms led the second half of the year as large projects picked up pace.
+sentiment remained positive and the economy saw a steady uptick to progressive improvement in the demand scenario. Although
+However, profitability in this segment remained subdued as
+from Q2FY22 onwards. Macro indicators such as GST collections, unprecedented volatility in key input costs and disruptions
+the Company made a tactical shift in near‑term strategy by
+E‑way bills and Index for Industrial Production (IIP) remained caused by two successive waves of COVID‑19 created headwinds,
+becoming more competitive, which helped it capture market
+buoyant. The Core Industries Index data stood at 170 in March Polycab’s strong focus on execution and reinforcement of its
+share aggressively in select lines of this business. As the business
+2022 vs 151 in March 2021. A healthy demand environment led core strengths through investments in distribution expansion,
+environment continues to improve, Polycab aims to significantly
+to higher capacity utilisation across most sectors. This, coupled R&D, digitalisation among others, resulted in a healthy double
+outpace the industry by building a deeper connect with end
+with improved profitability and stronger balance sheet for most digit volume growth in the Wires & Cables segment as well as
+users and customers. This will be done by augmenting demand
+companies, led to an uptick in private capex investments. gains in market share. The Company made significant strides
+generation initiatives such as building a specialised KAM and
+Industry review towards improving the availability of its products and decreasing
+Furthermore, supply‑side reforms, simplification of processes, business development arm, improving service through data
+go‑to‑market time through systematic production planning
+removal of legacy issues like retrospective taxation, and policies Wires & Cables Industry analytics and the CRM platform, and increasing visibility and
+based on data‑driven forecasting and increasing adoption
+such as the Production‑linked Incentive (PLI) scheme have control of secondary sales.
+The domestic wires & cables market, estimated at about
+created the right investment climate. Boosted by government
+`600‑650 billion, makes up approximately 40‑45% of the Indian
+incentives, the real estate sector has seen strong revival. The year
+electrical industry. Generally, wires consist of a single conductor
+also saw a strong push across the sunrise sectors such as digital
+while cables involve one or more conductors that are used for the
+finance, electronics manufacturing, electric vehicles, renewable
+transmission of electricity, data or signals.
+energy, data centres, digital connectivity amongst others. The
+RBI’s accommodative policy stance during the year helped the Power cables are used for the transmission and distribution of
+economic recovery. The government’s strong emphasis on electricity from power generating plants to sub‑stations and
+domestic manufacturing through the mission of Aatmanirbhar then on to end‑user segments, such as residential, commercial
+Bharat and the infrastructure push through a massive 35% and industrial units. Control and instrumentation cables are
+higher Capex outlay, announced in the FY23 Union Budget, are used in electrical power systems or any associated process
+expected to drive economic growth in the near to medium term. control systems, telecom cables are used for the transmission
+We believe India’s immense consumption potential, underlined of voice and data, optical fibre cables used to for high‑speed
+by its favourable demographics, rising incomes, urbanisation, and data connection, and a host of other types of cables are used
+technological advancements ensure long‑term structural growth. for consumer appliances, and in automotive, railways, mining,
+etc. Major users of power cables are the power sector (central,
+While the Indian economy has remained relatively insulated
+state and private electricity utilities) and sectors such as
+from the direct repercussions of the recent geopolitical tensions,
+petrochemicals, mining, steel, non‑ferrous, shipbuilding, cement,
+rising inflationary pressures remain a key risk to broader growth
+railway, and defence.
+in the coming year. The IMF has projected a “fairly robust”
+growth of 8.2% for India in 2022, making it the fastest‑growing Building wires are used for electrical wiring of residential and
+major economy in the world. We continue to believe that commercial buildings and typically categorised into Flame
+companies with strong values and purpose, solid fundamentals, Retardant, Fire Retardant (FR), Flame Retardant Low Smoke
+robust governance practices and innovation capabilities can (FRLS), and Halogen Free Flame Retardant (HFFR) categories.
+leverage the favourable economic environment to create
+The domestic wires & cables industry is estimated to have grown
+long‑term competitive advantages as well as greater value for
+by 20‑25% in FY22, primarily driven by inflation‑led higher
+all stakeholders.
+realisations. Infrastructure and construction activities were slow
+525,6 500,6 961,6
+FY20 FY21 FY22
+746,8
+196,9
+2.4
+3.7‑
+9.8
+Average LME Aluminium ($/mt)
+FY18 FY19 FY20 FY21 FY22
+Source: https://www.westmetall.com/ (simple average of monthly prices)]
+Source: Ministry of Statistics and Programme Implementation (MOSPI)
+011,2
+297,1 207,1
+341,2
+967,2
+Introduction Polycab Year under Our approach to Governance Value created for Statutory Financial
+at a Glance Review Value Creation and Ethics Stakeholders Reports Statements
+88 89
+Polycab India Limited Integrated Annual Report 2021-22
+
+--- PAGE 48 ---
+Introduction Polycab Year under Our approach to Governance Value created for Statutory Financial
+at a Glance Review Value Creation and Ethics Stakeholders Reports Statements
+Cable exports also became the first in India to obtain the TUV Certification for Domestic wires
+The Company’s exports business grew 24% YoY. Excluding a Charging Cables for use in the EV charging stations as per the The Wires business achieved nearly 50% growth in FY22 and • More than every fourth counters in India
+large customer from the base and current period, Polycab’s latest international standards. The Automotive division witnessed made up about half the overall Wires & Cables segment. While sell Polycab products as per 3rd party
+normalised exports portfolio grew by ~54% YoY, contributing some sluggishness due to the global semiconductor chip shortage flexibles (low duty cables) grew faster than housing wires in research agencies
+6.9% to the overall revenue as against 6.2% in FY21. Growth in faced by the sector. However, Polycab has developed several new FY22, on a two‑year basis, the growth was broad‑based across
+exports was broad‑based across most geographies with the products for both passenger and commercial vehicles. these subcategories. Flexibles, which have applications in • Nearly 50% consumers actively
+Americas, Asia and the CIS region seeing strong traction. Despite machines, consumer appliances, data centres amongst other participate in the purchase journey
+the significant logistics challenges and raw material inflation, Polycab is the first company in India things, saw good demand from various end user industries. The compared to ~20‑25%, five years back
+the export momentum improved in the latter half of the year as government’s Emergency Credit Guarantee Scheme for MSME
+to obtain International Railway
+restrictions eased. sector, which is aimed at alleviating their financial stress and
+Industry Standard (IRIS) certification facilitate business expansion, also led to healthy traction for
+Oil & Gas and renewables are two key sectors which have seen flexibles. Reorganisation of the sales team to optimise service five years back. The Company also notes that despite the
+strong uptick in new project activity globally. While the former for the Halol Plant. levels across geographies together with leveraging of data sharp rise in the cost of wires, most developers, contractors
+is on the rise primarily driven by the sharp increase in crude oil through the CRM platform augured well for this business. and other stakeholders continue to prefer branded products,
+prices, renewable projects are increasing as many countries are Telecom business (Optical fibre cables & accessories) suggesting higher levels of consumer awareness. Consistent
+aggressively focusing on transitioning to clean energy and taking Polycab’s telecom business revenue has doubled during the year, Demand for housing wires was supported by the strong real and sustainable marketing investments to improve brand
+up solar and green hydrogen projects. The global trend of supply although on a softer base. While FY22 was challenging on account estate demand, though repeated lockdowns, and sharp inflation recognition and recall are thus paramount. Polycab has thus
+chain diversification has also favourably helped the Company. of the lingering stress in the Indian telecom sector and delays partly impacted consumer sentiment. Trade sentiment and adopted a multipronged approach to build consumer awareness
+Polycab’s initiatives to obtain global quality certifications, in government projects due to the pandemic, the Company is primary sales were also temporarily affected by high volatility by conducting product education drives, webinars and meets
+customer approvals, strengthening its distribution network, witnessing promising signs of demand revival. Rising number of in copper prices during the year. Despite these challenges, for influencers, builders, and trade partners. Fresh campaigns
+geographical expansion and shortening the go‑to‑market time mobile devices, increasing adoption of Fibre‑to‑the‑Home (FTTH) focus on distribution and portfolio expansion, premiumisation, were launched during key sporting events on OTT platforms
+have helped it become the largest exporter of wires and cables connectivity and a surge in data centres along with the impending building robust visibility on secondary and tertiary performance as well as television and other mass media. These initiatives
+in India. 5G transition are poised to propel demand for optical fibre cables helped the Company to significantly outpace the industry. are intended to enable decision‑makers to have a better
+and other equipment in India over the coming years. During the year, the Company fortified its housing wires product understanding of the importance of purchasing higher quality
+24% portfolio to play across price brackets and address consumer and safer wires.
+During the year, the Company extended its end‑to‑end passive
+needs more effectively. On the top of the pyramid, the Company
+networking solutions and accessories, marking its foray into
+y‑o‑y growth in relaunched Polycab Green Wire with a new product proposition Other Wires & Cables update
+the `25 billion market. Towards the year end, the Company was
+the export business on‑boarded by Tamil Nadu FibreNet Corporation Ltd. (TANFINET) which highlights the benefit of 5‑in‑1 GreenShield Technology. As a part of Project Leap, the Company aims to build an
+as a Master System Integrator to implement the BharatNet New collateral and in‑shop material were developed and agile organisation with the right structure, right team and
+Special purpose cables Phase‑II project. As part of the project, Polycab will be providing deployed in the market, which led to multi‑fold sales growth right capabilities. Taking this initiative further, the Company
+The Special Purpose Cables business offers technically end‑to‑end connectivity with high‑speed bandwidth using during the year. The core Polycab Lead Free range of premium undertook a significant step to unlock synergies in the wires &
+superior Electron Beam Cross‑Linked Cables (EBXL), which optical fibre cables in 3,095 Gram Panchayats in 75 blocks across wires, which are lead‑free and RoHS certified, continues to cables segment. During the year, two key verticals – Heavy Duty
+are predominantly used in applications that are critical for 9 districts of the state, at a cost of `5.09 billion under the Master do well. Cables and Low Duty Cables (or B2B wires) – were integrated
+the safety of installations and human life. These cables can Service Agreement. The revenue of this project will be accrued as To ensure accessibility of quality wires to every Indian home at to unlock latent value through cross selling opportunities and
+operate in extreme environmental conditions and their design per execution timelines over the next few years. a competitive price, Polycab launched Etira, a new brand with operational efficiencies. Given the significant distribution and
+life expectancy is 25+ years. The e‑Beam curing process is the tagline, ‘Suraksha se Samjhauta Nahin’. This new offering geographical overlap, this initiative will materially improve
+eco‑friendly, causing zero environmental pollution. Leveraging will also help the Company improve its competitiveness in customer servicing as most of their B2B wires and cables
+in‑house R&D and its cutting‑edge manufacturing capabilities, the economy range while enabling penetration into emerging requirements will henceforth be addressed by a single point of
+Polycab has made significant inroads into sectors such as defence, markets with the right product offering. On an average, house contact. Combined portfolio selling will drive faster business
+railways and electric vehicles, which have led to over 2.4x sales in wires constitute ~40% of the expense incurred on electrical growth. Optimisation of team structure and joint back‑office
+FY22 compared to last year. goods. As the cost of house wires increases, consumers’ operations will enable faster roll out of go‑to‑market
+Polycab is the proud supplier of cables to INS Vikramaditya cost awareness is rapidly increasing. The Company’s internal initiatives while establishing a leaner cost base. The Company
+(India’s biggest war ship), INS Vikrant (India’s first Indigenously market studies suggest that nearly 50% consumers actively will streamline the marketing and influencer management
+built aircraft carrier), diving support vessels, frigates, cargo ships participate in the purchase journey compared to about 20‑25%, platforms to increase efficacy.
+among others. The Company is also a leading supplier to public as Polycab Power Cable Test Laboratory at Halol was accredited
+well as private defence equipment manufacturers. by the National Accreditation Board for Testing and Calibration
+Laboratories (NABL). It is perhaps the only private laboratory in
+During the year, business in the Rail division also saw good
+India with the capability of 4,000+ tests covering a multitude
+traction. Polycab is the first company in India to obtain
+of national and international standards. It is also the first
+International Railway Industry Standard (IRIS) certification
+laboratory capable of testing a single cable length from
+for the Halol Plant. After obtaining the Automotive Research
+50 metre to a maximum up to 4 km. The test certificate issued
+Association of India (ARAI) test certificates for ISO 19642 cables
+by this lab would be accepted worldwide as per agreement
+for electric vehicle (EV) applications, Polycab received several
+with NABL.
+orders and commenced supply. During the year, the Company
+90 91
+Polycab India Limited Integrated Annual Report 2021-22
+
+--- PAGE 49 ---
+Introduction Polycab Year under Our approach to Governance Value created for Statutory Financial
+at a Glance Review Value Creation and Ethics Stakeholders Reports Statements
+Wires & Cables: Business outlook Fast‑Moving Electrical Goods (FMEG) of the adverse operating leverage and input cost pressures,
+The Company remains optimistic of the medium to long‑term industry which have been partly offset by pricing actions, cost‑saving During FY22, the Company launched over
+potential of the Wires & Cables industry, given its diverse initiatives and premiumisation. The Company is committed 30 new models of fans and appliances across
+utility and a conducive economic environment. Structural FMEG are consumer electrical goods sold through various to achieving 12% annualised EBITDA margin in this business the Premium, Economy, BLDC, and other
+reforms implemented in the past such as GST, the Insolvency channels such as retail outlets and e‑commerce platforms by FY26. categories, with a focus on covering the entire
+and include products such as fans, lights, luminaires, switches,
+and Bankruptcy Code (IBC), labour laws, Corporate Tax price spectrum.
+switchgears, pumps, conduits, fittings and so on. Structural
+rate, Real Estate Regulatory Authority (RERA) among other ` 12,544 million
+drivers such as demography, consumer behaviour, technology
+such measures have helped build an attractive investment
+and rising disposable incomes have catapulted the growth of
+case for India. With pressure created by the pandemic now FMEG revenue
+the organised FMEG sector in India. Meanwhile, the unorganised
+dissipating, infrastructure spend is likely to pick following the Lighting and Luminaires
+market, which makes up 10‑40% across categories, has been on
+35% increase in Capex outlay, which is expected to create a a steady decline. Fans and Appliances The Lighting and Luminaires industry is estimated to have grown in
+virtuous investment cycle. high single digits in FY22, largely led by price hikes. Post the initial
+T d d rih e i ss ie m ntr gm a ib n ca u adn t p ou c aref csa n , ic tt ist yru e w usr ti i,n t is lng ie se r as sve ts iic oc int e no gd , r h t , t hw eh earh o l Pi tc u h Lh g Iy h si s t c r ao haun c et te mh i ooo enrf a i sP o seo n wdl ty ehdc leea l ab abl s’ aes t crk hs ke e a oy n p f d u sh F T s t chhr aM a eo td eE p w geG s a o mi i nn n riio d enmmu sg as re ot n er n f flyy t t e lu hw a cm eri tt g es n i e en de cs s Q mots a1 ne i dtw dd e ‑ a s wd s s ibe a n a uc v gfe t e lf en ie om t c df p pt it ger r h ii d oc tev e tb pe o‑ y ad d dt n r ph odiv re ueoe bc mgn ll r eo ig e c s dr s .u o s iM grw ie v io te t o sh gl tf y r i pr on we r w F i ot ta tY h d hi2 l u , 2 c. t T b r d ee sh y oa t e m9 al i%F bs ea a ls in tY sti i hos o c Y ena f d n s ain . d n g TF rA ih n oYp e d w2 p uy2 tl e s h,i a ta l prn a r y arc w g tae tae ss esl tm y r p h n la eae sr r d p ak t ni ae b c dnt y u, d l tia an eet rfl sm la tya eb i ct c do i ho c u ta on ht l n‑ l e` ed t 1 i rnr n3 oi g1 uv b ie eb n un di g sl l th tfi no ooig en r dh s , t i seg sh r rr e ue pw t h s T s ph chi rc eao ec l sw u eu e ip n nuns o cpg ed r s dg u tt ia s hre no t r t r oino s ib ug e t u g dgh t h re m io o c p nw a ra o,rt kn i sh me sd ‑p t pe cr cm ro aoos ti vnc ep et, ge i t n s och eut re rs ye v i sfn pio ctd oer ou r t tlss h e fht oe vr r le y in in olr e ske e a ac a xr no s pt d v o l ae a i nm nrr g se ce ied r od e npg aiu .lr s a Ta m eyd h e mu et re a s a trl r rml eky n e. dt
+for ‘Make in India’. helped by pent‑up demand and strong momentum in the real and agility of the Company’s response to adverse business is likely to continue as disposable incomes increase and customer
+The housing sector, another key demand centre, is upbeat estate sector. However, sharp inflation in key inputs, which was conditions. The economic slowdown induced by the second preference shifts towards high quality, reliable products.
+with lower financing rates coupled with increased income and partly passed on to end consumers through price hikes, shifted wave of the pandemic severely impacted the peak season of
+improving affordability. There is also an ongoing structural the price brackets in many categories, thereby hindering the fan sales in April‑June, which usually accounts for 50‑60% of The Company’s Lighting and Luminaires business grew much
+shift in the real estate market, where consumers are seeking improved consumer sentiment and limiting volume growth. the annual business. ahead of the industry, led by its expanding reach in newer towns,
+amenities such as gyms, gardens, smart home automation Large, organised players continued to outpace smaller players The share of unorganised players continued to decline steadily enhanced penetration in existing major cities, premiumisation
+etc. This is increasing the potential market opportunity for on account of branding and greater ability to tackle disruptions as consumers move towards products that guarantee quality initiatives and the leveraging of cross‑selling opportunities
+wires and cables meaningfully. effectively. Premiumisation trends sustained on the back of and reliability. Rising levels of disposable income and the through product expansion. The Company also added several
+Sunrise segments such as EVs, renewable energy, data innovations and growing consumer aspirations. willingness to spend are also driving this shift. n ste rw at s eu gp ice fr o d cis ut sr i ob nu t ho igrs h, vw ah luic eh cc ao tn et gr oib ru iet se ld ik t eo pg ar no ew lt sh h. aP so ll eyc da tb o’ s o ver
+centres, digital connectivity, defence among others will also Another notable trend is the increasing consumer preference 60% YoY growth in this portfolio.
+provide new levers for growth in the years to come. FMEG segment for energy‑efficient products. Led by the government,
+In FY22, the Company launched a unique Hybrid Technology
+Global trends of diversification and derisking of supply chains FMEG revenue stood at `12,544 million, as against awareness drives by companies and trade groups, the demand LED Bulb, which results in lower cost and better quality, thereby
+coupled with geopolitical tensions and evolving tariffs are `10,341 million in FY21, posting a 21% YoY growth in sales led for energy‑saving Brushless Direct Current (BLDC) motor reducing consumer rejections. Going forward, the Company will be
+also opening up new business opportunities. Our initiatives to by strategic interventions, distribution expansion as well as fans. This segment is expected to comprise ~30% of the total leveraging this technology for the other lighting products as well.
+invest in cutting‑edge manufacturing and R&D capabilities an improving demand environment. Over the past five years, market over the medium term. Polycab also enhanced its panels and Chip‑On‑Board (COB) lights
+will enable the Company to compete with the largest players the business has clocked 30% CAGR and accrued healthy The Company’s Appliances business, which largely includes portfolio to address the growing home lighting requirements in
+globally and augment its exports business significantly. market share gains across most categories, while enduring water heaters, saw strong growth during the year led by the premium segment. The business is in process of augmenting
+Polycab aims to be among the top 10 wires & cables stiff competition all through and pandemic‑led disruptions product portfolio revamp coupled with strengthening of the distributor management system and implementing salesforce
+companies globally over the medium term. in the past two years. The business contributed 10% to the dealer networks. Multiple new product launches are being automation to enhance market execution.
+consolidated Company top‑line. Segmental operating profit
+With the right product portfolio, strong inherent capabilities, decreased to `196 million, with a 1.6% margin largely on account planned by Polycab for the coming year and are at various
+and robust reach, Polycab is well‑positioned to leverage all stages of development. Switches and Switchgears
+the tailwinds and reinforce its market position further. Its During FY22, the Company launched over 30 new models of The Switchgear business continued the healthy growth trajectory
+multi‑year transformation program, Project Leap, is helping fans and appliances across the Premium, Economy, BLDC, post the strategic interventions of the previous year. This
+it create long‑term sustainable advantages for its business and other categories, with a focus on covering the entire price business registered over 50% YoY growth compared to ~30% YoY
+while enhancing the potential for profitable growth (See spectrum. Going forward, the market for premium fans is likely industry growth. Higher focus on distribution expansion, with the
+Project Leap section for more details). to outpace economy fans, with the former’s share growing doubling of retail reach, along with new product launches like
+While the Company understands that the growing inflation by ~3x over the medium term. Accordingly, the Company RCCB, MCB etc. were key drivers of growth. Product availability
+could potentially impact demand, it is convinced that aims to pivot its portfolio towards higher margin products also improved significantly with the implementation of localised
+evolving consumer preferences towards high quality, safe and while supporting with substantial investments in brand manufacturing initiatives. Going ahead, the Company intends to
+innovative products give it unique advantage. The tightening building activities. expand aggressively in the industrial segment as well as emerging
+India clusters.
+regulatory environment along with growing consumer The Company is implementing sales automation initiatives
+consciousness about environmental well‑being will also to increase the productivity of the sales force. Field sales The Switches business posted a decline in FY22 due to
+create new growth avenues, even in the hinterlands. operations are being fully automated along with the internal supply issues. The Company has taken definitive steps
+automation and streamlining of distributor operations. to overcome these challenges by initiating the process of
+Polycab aims to create an integrated ecosystem capable of manufacturing switches in‑house. The new state‑of‑the‑art,
+analytics‑based suggestions.
+92 93
+Polycab India Limited Integrated Annual Report 2021-22
+
+--- PAGE 50 ---
+Introduction Polycab Year under Our approach to Governance Value created for Statutory Financial
+at a Glance Review Value Creation and Ethics Stakeholders Reports Statements
+Other FMEG categories Post successful pilot projects in select rural markets, greater emphasis on a higher component of wires & cables
+Polycab’s Other FMEG business primarily comprises pumps and the Company took several initiatives to build the right supply in project value, optimal return of capital and acceptable
+solar products, and is in a relatively nascent stage. infrastructure, portfolio and team to leverage the immense risk levels. The annual sustainable operating margin in this
+demand potential of semi‑urban and rural India. It created a business is expected to be in high single digit over the middle to
+The Solar business, which offers on‑grid inverters, solar panels focused business vertical called ‘Emerging India’, with the aim long term.
+and solar DC cables, saw strong traction during the year, posting of building presence in towns with up to 2 lakh population. The
+over 50% YoY growth led by product portfolio expansion which, in distribution architecture has been designed following detailed Internal Control Systems and Adequacy
+turn, also increased the target addressable market. The Company mapping and evaluation of these high potential geographies.
+remains upbeat about the strong potential for this business, given The product portfolio is being calibrated to address specific The Company maintains a robust framework of internal controls
+the increased push towards renewable energy. This business also needs of consumers while offering innovative products at that are in accordance with the nature and size of the business.
+offers an opportunity to cross‑sell other products like solar wires relevant price points. The Company’s new sub brand, Etira, will This framework addresses the evolving risk complexities and
+& cables. play a pivotal role in capturing share in these markets. underpins the Company’s strong corporate culture and good
+governance. The Internal Audit plan is approved by Audit
+Growth in the pumps business was subdued in FY22 on account The Company has also stepped on the pedal when it comes Committee at the beginning of every year. The conduct of
+of lockdowns, aggressive price competition and inflation. to building presence in new age emerging channels such as internal audit is oriented towards the review of internal controls
+The eastern and the southern markets continued the healthy e‑commerce, modern trade, canteen department stores, and risks in the Company’s operations and covers factories,
+momentum led by new product launches in the domestic, among others. Over 600 Polycab products are available on all warehouses and centrally controlled businesses and functions.
+domestic open well and V4 segments. The pricing strategy was leading e‑commerce portals such as Amazon, Flipkart, JioMart
+finetuned to improve profitability. During the year, the business and Moglix. The Company expects these online channels to While these controls are aligned with the requirements of the
+team was further augmented with senior as well as junior contribute about 10% of sales in specific large categories in Companies Act, 2013, and the globally accepted framework
+level hirings. FMEG in the coming years. issued by the Committee of Sponsoring Organisations (COSO)
+substantially automated, facility in Daman will help it of the Treadway Commission, they are also regularly tested
+improve product availability, drive innovation and reduce Polycab remains committed to its growth strategy under by statutory and internal auditors for their effectiveness.
+FMEG: Business outlook
+go‑to‑market time, and thus improve the Company’s market Project Leap, which will enable it to grow disproportionately The framework is a combination of entity‑level controls,
+presence significantly. Following the successful strategic The FMEG industry is likely to grow in high single digits over the vis à vis the industry. Its aim is to clock 2x market growth with which include enterprise risk management, legal compliance
+intervention in switchgears last year, the Company’s intends medium term led by rising disposable incomes, evolving consumer 12% EBITDA margins over the medium term. framework, internal audit and anti‑fraud mechanisms such
+to integrate the Switches business with Lighting in the current preferences, technology progression and premiumisation. Within as the Ethics Framework, Code of Conduct, Vigil Mechanism
+year. This will enable aggressive distribution expansion, the broader market, large, organised players are likely to grow at Copper & Whistle Blower Policy and so on, process level controls,
+enhance customer experience and optimise the sales force. a much faster pace on the back of increased consumer awareness, information technology‑based controls, period‑end financial
+Th accessories portfolio also saw strong growth during product availability, government regulations and the volatile During the year, the Company divested its 100% stake in reporting and closing controls. The Company has clearly defined
+the year. business environment. Ryker Base Pvt. Ltd. Consequent to this transaction, the policies, Standard Operating Procedures (SOP), Financial &
+Copper segment was withdrawn in line with Indian Accounting Operation RAPID (Delegation of Authority) and organisational
+Standards. All Ryker business income has been reported as structure for its business functions to ensure a smooth conduct
+Conduits & Fittings Looking ahead, the Company has set itself an income from discontinued operations in P&L. of its business. Technologies are leveraged in processes
+Conduits & Fittings are products used to route and aggressive target of being among the top 5 players in standardisation, automation and their controls. An extensive
+Other Categories
+protect electrical wiring in houses and other building select large categories in FMEG over the medium term. risk‑based process of internal audits and management reviews
+structures. Made from the highest grade of waterproof Its growth strategy is built on four key pillars The Other segment, which largely represents the Company’s provides assurance to the Board with respect to the adequacy
+and fire‑resistant polymers, these products are crucial for EPC business and subsidiaries, clocked `2,943 million in and efficacy of internal controls.
+Right product portfolio: Build comprehensive
+protecting electrical wires and ensuring greater safety for 1 revenue, growing by 20% YoY with construction activities
+product portfolio across price points Internal audit reports are reviewed by the Audit Committee
+every electrical circuit. These products are low‑ticket items picking pace. Segment EBIT stood at `438 million, registering a
+and functionalities every quarter. Furthermore, the Audit Committee also monitors
+and are generally installed inside the wall. Hence quality 12% YoY growth and 15% margin. The segment accounted for
+management actions stemming from internal audit reviews.
+consciousness amongst customers is relatively low. This, R ight go‑to‑market: Target aggressive market 2.5% of total sales for the year under review.
+2 The Company is mindful of the fact that all internal control
+along with low barriers to entry, makes Conduits & Fittings expansion with increased retail outlet reach,
+frameworks have inherent limitations. Therefore, it conducts
+a highly fragmented market, with nearly 30‑40% of it being dealer incentivising programs and digital led Other: Outlook
+regular audits and review processes to ensure that such
+unorganised. The Company’s Conduits & Fittings business sales execution Engineering‑Procurement‑Construction (EPC) is a strategic systems are strengthened on an ongoing basis with improved
+posted strong growth during the year led by cross‑selling, Right brand architecture: Build a suite of business, which aims to leverage the Company’s wire & cables effectiveness. The Company’s management has evaluated
+expansion in reach and quality awareness campaigns. The 3 sharply positioned brands and invest to occupy manufacturing ability, improve its management and execution the operative effectiveness of these controls and noted no
+business contributed in double digits to the overall FMEG premium segments skills to tap emerging opportunities in the power and digital significant deficiencies or material weaknesses that might
+portfolio. Considering the large potential addressable market infrastructure space. Having said that, the Company remains impact the financial statements as of March 31, 2022.
+as well as consolidation opportunity, the Company will 4 Right influencer program: Create a structured watchful of the inherent challenges of this business and aims
+continue to invest in distribution and improve the availability influencer management program which to maintain a prudent approach in choosing projects with
+of its products across India. empowers the influencers while building
+long‑term deep relationships.
+94 95
+Polycab India Limited Integrated Annual Report 2021-22
+
+--- PAGE 51 ---
+Introduction Polycab Year under Our approach to Governance Value created for Statutory Financial
+at a Glance Review Value Creation and Ethics Stakeholders Reports Statements
+Financial Review: FY22 vs FY21
+Consolidated Balance Sheet Investments ‑ Current 8 Share capital (i) The Securities premium balance increased by `237
+The Group has invested surplus funds of `7,641 million in The paid‑up share capital of the Company as at 31 March million due to fresh issue of equity shares employees
+1 Property, plant and equipment (PPE) and intangible liquid mutual funds as on 31 Mar 2022. 2022 was `1,494 million (31 March 2021 ‑ `1,491 million) under ESOP scheme.
+assets comprising 14,94,43,040 Equity shares of face value `10 (ii) The general reserve balance increased by `1 million
+(i) Total additions to PPE and Intangibles were `2,673 each. During the year, the Company has further issued and stood at `614 million. This is due to transfer from
+3 Other financial assets
+million mainly on account of 3,24,226 shares to employees under ESOP. ESOP outstanding to general reserve giving effect to
+(a) Acquisition of Silvan (`217 million) Total other financial assets (non‑current and current) forfeiture of vested shares.
+decreased by `284 million to `590 as on 31 March 2022 on
+(b) Plant and machinery ‑ debottlenecking and account of reduction in investment in fixed deposits having 9 Other Equity (iii) ESOP outstanding increased by `57 million due
+expansion at Halol, Roorkee and Nashik plant original maturity more than 12 months by `453 million. This is Other equity comprises of reserves and surplus and other to Company recorded `168 million of stock based
+(`1,358 million) partly offset by increase in fair value of Embedded derivative comprehensive income. Total other equity increased by compensation in relation to its ESOP plans and the
+amounting to `205 million. `7,895 million in FY22 and stood at `53,943 million. adjustment for exercise of stock options `110 million.
+(c) Building expansion at Halol (`631 million)
+Reserves and surplus included in the other equity includes (iv) Retained earnings balance increased by `8,857 million
+(d) Freehold land, Electrical installation, and office 4 Other assets: retained earnings, securities premium, general reserve and due to Profit for the year of `9,098 million and cash
+equipment’s (`71 million, `2,140 million, and `122 other reserves comprising ESOP outstanding account, share dividend payout of `1,492 million.
+Total other assets increased by `2,870 million to `4,853
+million respectively). application money pending allotment and foreign currency
+million as on 31 March 2022 mainly due increase in advances (v) Foreign currency translation reserve decreased by `12.2
+(ii) Capital work in progress (CWIP) stood at `3,754 million given to vendors. translation reserve. million on account of conversion of foreign subsidiary
+as at 31 March 2022 of which main projects are largely financials from their functional currency to reporting
+attributed to expansion of Cable and Wire and FMEG currency of the Company.
+5 Inventories
+manufacturing capacities. Further, other projects
+include new office premise acquired in Mumbai. Inventory as at 31 March 2022 was `21,996 million compared
+to `19,879 million as at 31 March 2021. Our inventory days 10 Borrowings
+(iii) Right of Use assets: Addition during the year was `194
+derived from consolidated financial statements was 85 days (` million)
+million on account of application of Ind AS 116 w.e.f.
+in FY22 against 111 days in FY21. Non‑Current Current Total
+January 1, 2020. Under Ind AS 116, the Group capitalises % Change
+FY22 FY21 FY22 FY21 FY22 FY21
+the operating leases with corresponding lease liability.
+Borrowing 30 1,037 802 1,450 831 2,487 ‑67%
+The said capitalised right‑of‑use asset is amortised. 6 Trade receivables:
+(iv) The Company has provided adequate depreciation and Trade receivables (non‑current and current) as at 31 March (i) Decrease in non‑current and current borrowing is mainly due to Ryker divestment.
+amortisation in accordance with the useful lives of the 2022 stood at `13,763 million against `15,641 million as at 31
+assets determined in compliance with the requirements March 2021, decrease by `1,878 million. 11 Other financial liability 13 Trade payables
+of the Companies Act, 2013. In certain class of assets,
+(i) Non‑current trade receivables Other financial liabilities (non‑current and current) Total balance as at 31 March 2022 was `12,175 million as
+the group uses different useful life than those
+decreased by `621 million to `686 million as on 31 March compared to balance of `13,480 million as at 31 March 2021,
+prescribed in schedule II of Companies Act, 2013. N on‑current trade receivables stood at `799 million as
+2022, mainly on account of decrease in derivative liability by decrease by `1,305 million, mainly due to lower creditors
+at 31 March 2022 largely comprising of retention money
+`838 million, partially set off against increase in creditors for other than acceptance.
+held by government customers pertaining to ongoing
+2 Investments in Joint Ventures capital expenditure of `202 million
+EPC projects.
+(i) Techno Electromech Private Limited 14 Provisions:
+I n 2017, the Company entered into a 50:50 strategic (ii) Current trade receivables 12 Other Liability Total balance as at 31 March 2022 was `518 million as
+joint venture with Techno Electromech Private Limited C urrent trade receivables decreased by `1,394 million Other liability primarily consists of advance from customer, compared to balance of `487 million as at 31 March 2021,
+and invested `118.2 million. TEPL, a manufacturer to `12,964 million as at 31 March 2022. Our receivable other statutory dues, deferred liability, contract liability, was increased by `31 million mainly due to increased in
+based in Vadodara, Gujarat, for manufacturing LED days derived from consolidated financial statements refund liability and deferred government grant. compensated absences by `41 million and decrease in
+lighting and luminaires. During the year, the Company was 39 days in FY22 against 60 days in FY21, benefited Gratuity provision by `11 million. The Parent Company in
+did not infuse any additional capital. on account of higher channel finance sales. Total other liabilities (non‑current and current) decreased by India provides gratuity benefits for its employees wherein
+`180 million mainly on account of
+the plan is funded with the fund balance kept with Life
+(ii) Ryker Base Private Ltd (i) Decrease in deferred government grant liability by `98 Insurance Corporation of India. The liability for gratuity and
+7 Cash and cash equivalent and other bank balances
+D uring the year, the Group entered into agreement with million mainly on account of Ryker divestment. compensated absences is based on the valuation from the
+Renuka Investments and Finance Limited (a wholly‑ Cash and cash equivalents and other bank balance independent actuary.
+owned subsidiary of Hindalco Industries Limited) for aggregated to `4,071 million as at 31 March 2022. The (ii) Increase in other Statutory dues by `172 million mainly
+divesting 100% stake of Ryker Base Private Limited at surplus funds are parked in fixed deposits. on account of higher GST liability due to better revenue.
+15 Deferred tax liability
+a consideration of `1,778.92 million (including TDS of (iii) Decrease in contract liability by `370 million on account
+`1.78 million). of recognition of contract revenue and increase in Deferred tax liability decreased to `272 million from
+refund liability by `142 million. `418 million, decrease by `146 million mainly due to
+Ryker divestment.
+96 97
+Polycab India Limited Integrated Annual Report 2021-22
+
+--- PAGE 52 ---
+Introduction Polycab Year under Our approach to Governance Value created for Statutory Financial
+at a Glance Review Value Creation and Ethics Stakeholders Reports Statements
+Consolidated Results (P&L) Consolidated Cash Flow
+1 Revenue from operations 4 Employee Benefit Expenses FY22 FY21 Change
+Revenue from operations increased by 39% to `1,22,038 The employment expenses increased by `529 million to Net Cash inflow from operations 5,116 12,524 (7,408)
+million in FY 22 from `87,922 million in FY 21. Our segment `4,066 million from `3,537 million, an increased of 15%. As a Net Cash used in investing activities (4,270) (10,121) 5,851
+Net cash used in financing activities (2,007) (1,748) (259)
+wise growth is as below: percentage to revenue, employee cost was 3.33% in FY 22 as
+Net increase / (decrease) in cash and cash equivalents (1,160) 656 (1,816)
+compared to 4.02% in FY 21.
+(in ` million)
+Revenue The Company instituted ESOP Plan 2018, ESOP Performance 1 Net Cash inflow from operations
+Segment Revenue* Growth
+FY22 FY21 Scheme, and ESOP Privilege Scheme for issuance of stock Decrease in net cash inflow from operations is mainly on account of:
+Wires & Cables 1,06,302 74,570 43% options to eligible employees of the Company in 2018. The
+Fast Moving Electrical Goods 12,502 10,335 21% compensation cost recognized for these ESOP schemes was a) Increase in inventory
+(FMEG)
+`161 million for FY 2022 and `110 million for FY 2021 which b) Advance given to creditors for material sourcing
+Revenue from construction 1,888 1,890 0%
+was included in the employee benefit expenses.
+contracts
+c) Ryker divestment
+Others 1,128 542 108%
+Export incentive and 218 585 ‑63% 5 Finance cost:
+government grant 2 Net Cash used in investing activities
+Finance cost largely includes interest cost, bank charges and
+Total 1,22,038 87,922 39%
+foreign exchange gains/(losses) on borrowings. Net Cash used in investing activities in FY 22 was `4,270 million mainly due to procurement of office building, surplus funds are
+parked in mutual funds and fixed deposit, and Ryker divestment inflow.
+2 Other Income: Our finance costs decreased by `75 million to `352 million in
+FY 2022 primarily due to lower borrowings.”
+Our other income primarily comprises of interest income, 3 Net cash used in financing activities
+income from investment in mutual funds, fair valuation of
+Net cash used in financing activities in FY21 was `2,007 million, mainly on account of :
+financial instruments, exchange difference and others. Our 6 Depreciation and amortization expense
+other income decreased by `294 million to `899 million Depreciation and amortization expense increased to `2,015 a) Reduction in borrowing due to Ryker divestment.
+mainly attributed due to: million in FY 2022 compared to `1,762 million in FY 2021, b) Payment of dividend of `1,492 million
+(a) Decrease in Exchange gain by `252 increase of `254 million largely due to additions on account
+of additions in plant and machinery.
+(b) Decrease in Interest income by `88 million Details of significant changes in key financial ratios
+(c) Increase in gain on mutual fund by `61 million. 7 Other expenses FY22 FY21 Change Remark
+Debtors Turnover 9.4 6.1 53.7% Higher channel finance revenue improved trade receivables turnover ratio
+(d) Decrease in fair valuation of financial instruments Other expenses increased by `2,560 million to `10,663 Inventory Turnover 5.5 4.4 25.4% Growth in revenue and inventory optimisation improved inventory
+by `25 million, in FY 22 there was a loss reported in million in FY 2022 from `8,102 million in FY 2021. As a turnover ratio
+other expenses. percentage to revenue, other expenses were 8.74% in Interest Coverage Ratio 39.4 26.2 50.4% Improvement largely on account of gain on sale of Ryker
+FY 2022 as compared to 9.22% in FY 2021. Current Ratio 3.0 2.4 24.6% Improvement largely on account of gain on sale of Ryker
+Debt Equity Ratio 0.01 0.05 ‑71.3% Improvement largely on account of gain on sale of Ryker
+3 Raw material cost of goods sold Increase was largely on account of :
+Operating margin (EBITDA / Net Sales) 10.3% 12.6% ‑2.3% No Significant Changes
+Our raw materials costs of goods sold (COGS) including (a) Increased in sub‑contracting expenses by `451 Net Profit margin (PAT / Net Sales) 6.9% 9.6% ‑2.6% Net Profit ratio was lower on account of input cost pressure partly mitigated
+packing material, consists following line items in million due to Ryker divestment where by tolling cost by calibrated price hikes
+the financials increased which was earlier eliminated in consolidation. Return on Equity 15.2% 17.6% ‑2.5% No Significant Changes
+(a) Cost of materials consumed (b) Increase in power and fuel by `279 million; freight
+and forwarding expense by `783 million in line with
+(b) Purchases of traded goods.
+increased in revenue
+(c) Changes in inventories of finished goods, traded goods
+and work‑in‑progress
+(c) Increase in advertising and sales promotion spends
+(d) Project bought outs and other costs by `140 million due to reorganisation of marketing
+strategy .
+Raw materials costs of goods sold increased by 3.4% to
+`94,657 million in FY22. COGS as a percentage of sales (d) Increase in consultancy expense and travel expenses
+increased from 74.1% in FY 21 to 77.6% in FY 22 mainly due to by `388 million
+raw material inflation
+98 99
+Polycab India Limited Integrated Annual Report 2021-22

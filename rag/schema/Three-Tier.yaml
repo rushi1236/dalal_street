@@ -1,0 +1,397 @@
+# Three-Tier Stock Graduation System - Phase 1.5
+
+## Executive Summary
+
+A pragmatic framework for classifying Indian equity stocks into three tiers based on
+business maturity, profitability, and capital efficiency. Built for RAG-assisted
+fundamental analysis with 4-year historical data (FY22–FY25).
+
+**Design Philosophy:** Simple, defensible thresholds with context flags for edge cases.
+The system prioritizes **information surfacing over automated decisions**.
+
+**Phase 1.5 Company Universe (11 stocks, 4 sectors):**
+
+| Company | Expected Tier | Sector |
+|---------|---------------|--------|
+| Asian_Paints | Tier 1 | Branded Consumer |
+| Berger_Paints | Tier 1 | Branded Consumer |
+| Marico | Tier 1 | Branded Consumer |
+| Pidilite | Tier 1 | Branded Consumer / Specialty Chemicals |
+| Polycab | Tier 1 | Electricals / Manufacturing |
+| Titan_Company | Tier 1 | Luxury Retail |
+| Bajaj_Finance | Tier 1/Watch | Financial Services (NBFC) |
+| HDFC_Bank | Tier 1/Watch | Financial Services (Bank) |
+| Kalyan_Jewellers | Tier 2 | Retail / Jewellery |
+| Dixon_Technologies | Tier 2 | Electronics Manufacturing |
+| Zomato | Tier 3 | Technology Platform |
+
+---
+
+## Tier Definitions
+
+### Tier 1 — Compounders (Forever Stocks)
+**Investment Horizon:** 10+ years (hold indefinitely)
+**Capital Allocation:** Generate high returns, return cash to shareholders
+**Business Stage:** Mature, proven moat
+
+**Characteristics:**
+- Consistent high ROCE (typically 20%+)
+- Strong free cash flow generation
+- Predictable earnings with limited volatility
+- Capital-light or efficient capital deployment
+- Sustainable competitive advantages
+
+**Phase 1.5 Examples:**
+- Asian_Paints — dominant paint brand, ROCE 24–32%, FY25 under review due to PAT decline
+- Berger_Paints — #2 paint player, consistent ROCE 22–26%, steady compounder
+- Marico — FMCG compounder, asset-light, high ROCE, Parachute + Saffola moat
+- Pidilite — near-monopoly in adhesives (Fevicol), ROCE 28%+, pricing power
+- Polycab — cables & wires leader, ROCE improving post-capex cycle
+- Titan_Company — luxury retail compounder, working capital cycles managed well
+- Bajaj_Finance — NBFC compounder, ROE 20%+, credit cost management key
+- HDFC_Bank — largest private bank, consistent ROA/ROE, asset quality flag in FY24
+
+---
+
+### Tier 2 — Growth Stocks (Medium-Term Holds)
+**Investment Horizon:** 3-7 years
+**Capital Allocation:** Reinvest aggressively for market expansion
+**Business Stage:** Profitable growth phase
+
+**Characteristics:**
+- Strong revenue growth (25%+ CAGR)
+- Operating profitability achieved
+- ROCE emerging but may be depressed by growth capex
+- Positive or breakeven cash flow from operations
+- Path to Tier 1 visible
+
+**Phase 1.5 Examples:**
+- Kalyan_Jewellers — fast-growing jewellery retailer, revenue CAGR 30%+, ROCE emerging
+- Dixon_Technologies — electronics manufacturing, revenue CAGR 40%+, capex-heavy phase,
+  ROCE depressed but improving, graduation candidate if ROCE sustains >18%
+
+---
+
+### Tier 3 — Scalers / Newbies (Short-Term Bets)
+**Investment Horizon:** 1-3 years (high risk/reward)
+**Capital Allocation:** Burn cash to build scale/network effects
+**Business Stage:** Proving business model viability
+
+**Characteristics:**
+- Very high revenue growth (40%+ CAGR)
+- Loss-making or minimal profitability
+- Negative free cash flow (acceptable if unit economics improving)
+- ROCE/ROE not meaningful yet
+- Binary outcomes (graduate to Tier 2 or fail)
+
+**Phase 1.5 Examples:**
+- Zomato — food delivery platform, GOV CAGR 60%+, crossed adjusted EBITDA breakeven
+  in FY25, graduation candidate to Tier 2 if operating profit sustains
+
+---
+
+## Classification Rules
+
+### Tier 1 Requirements (ALL must be met)
+
+| Metric | Threshold | Notes |
+|--------|-----------|-------|
+| **ROCE** | ≥ 18% for 2+ of last 3 years | Capital efficiency floor |
+| **ROE** | ≥ 15% for 2+ of last 3 years | Shareholder value creation |
+| **PAT CAGR (3Y)** | ≥ 12% | Compounding proof |
+| **FCF** | Positive in 2 of last 3 years | Real cash generation |
+| **Revenue Trend** | Stable or growing | Business sustainability |
+
+**Context Flags (Require Manual Review):**
+- ROCE 15–18% IF capex >5% of revenue → expansion cycle, not structural decline
+- FCF negative 1 year IF working capital buildup documented → timing issue
+- Margin compression >2pp IF industry-wide → raw material cycle, not moat erosion
+- For NBFCs (Bajaj_Finance, HDFC_Bank): use ROE ≥15% as primary screen,
+  ROCE not directly applicable; NIM trend and GNPA ratio replace FCF check
+
+---
+
+### Tier 2 Requirements (ALL must be met)
+
+| Metric | Threshold | Notes |
+|--------|-----------|-------|
+| **Revenue CAGR (3Y)** | ≥ 25% | Growth proof |
+| **Operating Profit** | Positive for 2+ years | Unit economics work |
+| **PAT** | Positive in 2 of 3 years | Path to profitability clear |
+| **CFO** | Positive or improving trend | Cash sustainability |
+| **ROCE** | ≥ 12% OR improving trend | Capital not being destroyed |
+
+**Context Flags:**
+- ROCE <12% IF high capex phase AND management guidance shows recovery
+- CFO negative IF inventory/receivables buildout for expansion
+- PAT negative 1 year IF one-time exceptional item
+
+**Phase 1.5 Tier 2 Notes:**
+- Kalyan_Jewellers: gold inventory working capital inflates balance sheet,
+  use asset-light metrics carefully; franchise expansion model drives ROCE improvement
+- Dixon_Technologies: PAT anomaly in FY23 (-97%) due to one-time item,
+  use FY24/FY25 trend for classification
+
+---
+
+### Tier 3 Classification (Relaxed Rules)
+
+| Metric | Threshold | Notes |
+|--------|-----------|-------|
+| **Revenue CAGR (3Y)** | ≥ 40% | Hyper-growth validation |
+| **Gross Margin Trend** | Stable or improving | Unit economics improving |
+| **Cash Burn Rate** | Slowing or stable | Not in death spiral |
+| **Management Commentary** | Clear path to profitability | Business model credibility |
+
+**Red Flags (Immediate Exit):**
+- Revenue growth declining while losses accelerating
+- Gross margins deteriorating despite scale
+- Frequent equity dilution for survival
+- No clear profitability timeline
+
+**Phase 1.5 Tier 3 Notes:**
+- Zomato: GOV (Gross Order Value) is the primary growth metric, not revenue
+  Revenue CAGR understates actual business scale growth
+  Adjusted EBITDA turned positive in FY25 — key graduation signal
+
+---
+
+## Graduation Pathways
+
+### Tier 3 → Tier 2 Graduation
+
+**Trigger Conditions:**
+1. Operating profit positive for 2 consecutive years
+2. CFO positive or shows clear improving trend
+3. Gross margins stabilize (variance <2pp across years)
+4. Revenue CAGR sustains >25%
+
+**Phase 1.5 Candidates:**
+- Zomato: adjusted EBITDA breakeven in FY25, GOV growing 60%+,
+  watch for 2 consecutive years of operating profit
+
+---
+
+### Tier 2 → Tier 1 Graduation
+
+**Trigger Conditions:**
+1. ROCE crosses 18% and sustains for 2 years
+2. FCF positive in 2 of last 3 years
+3. PAT CAGR >12% established
+4. Business demonstrates moat (pricing power, brand, network effects)
+
+**Phase 1.5 Candidates:**
+- Dixon_Technologies: ROCE recovering post-capex cycle, needs to sustain >18% for 2 years
+- Kalyan_Jewellers: ROCE emerging as franchise model scales, watch FY26/FY27
+
+---
+
+## Demotion Rules
+
+### Tier 1 → Tier 2 Demotion
+
+**Automatic Triggers:**
+- ROCE falls below 15% for 2 consecutive years
+- PAT declines >30% in 1 year without clear recovery
+- FCF negative for 2 consecutive years
+- Margin compression >5pp without cyclical justification
+
+**Review Triggers (Manual Judgment):**
+- ROCE 15–18% for 1 year (could be cyclical)
+- CFO negative 1 year (could be working capital timing)
+- Revenue decline <10% (could be industry-wide)
+
+**Phase 1.5 Demotion Flags:**
+- Asian_Paints FY25: PAT declined 33.2% (>30% threshold → automatic trigger),
+  revenue declined 4.7%, margin compressed 4.6pp → REVIEW status
+  Cyclical justification exists (industry-wide raw material pressure) → not automatic demotion
+- HDFC_Bank FY24: GNPA ratio elevated, NIM under pressure → WATCH
+- Bajaj_Finance FY24: credit cost spike → REVIEW, recovery in FY25 needed
+
+---
+
+### Tier 2 → Tier 3 Demotion
+
+**Automatic Triggers:**
+- Return to sustained losses (PAT negative 2 consecutive years)
+- Revenue CAGR drops below 15%
+- CFO worsening trend (more negative each year)
+- Operating margins deteriorating despite scale
+
+---
+
+## NBFC / Banking Sector Adjustments
+
+Standard ROCE/FCF thresholds do not apply to leveraged financial businesses.
+For Bajaj_Finance and HDFC_Bank, use these replacements:
+
+| Standard Metric | NBFC/Bank Replacement | Threshold |
+|-----------------|----------------------|-----------|
+| ROCE ≥ 18% | ROE ≥ 15% | Primary screen |
+| FCF positive 2/3 years | GNPA ratio stable/declining | < 2% preferred |
+| PAT CAGR ≥ 12% | NIM stable or expanding | > 3% for banks |
+| Operating margin | Pre-provision operating profit growth | > 15% YoY |
+| Debt/Equity | Capital Adequacy Ratio (CAR) | > 15% |
+
+---
+
+## RAG System Role - Phase 1.5
+
+### Two-Layer Architecture
+
+**Grounding Layer (deterministic, no LLM):**
+- factual_lookup.py — fetch any metric from structured JSON, calculate derived metrics
+- screening.py — filter all 11 companies by any criterion
+
+**Reasoning Layer (ChromaDB + fine-tuned model):**
+- tier_analysis.py — enforce tier framework, explain WHY with citations
+- financial_analysis.py — explain metric changes with annual report evidence
+- decision_making.py — BUY/HOLD/WATCH/AVOID grounded in tier framework
+- peer_comparison.py — side-by-side comparison with cited synthesis
+
+### What ChromaDB Contains
+
+**corporate_overview collection (486 chunks, 9 companies):**
+Contains: Chairman/MD message, strategic initiatives, business expansion plans,
+forward guidance. This is THE WHY — company-specific explanations.
+Note: Pidilite and Zomato do NOT have corporate_overview chunks.
+
+**operational_mda collection (3629 chunks, all 11 companies):**
+Contains: Operational review, performance discussion, segment results,
+management commentary on numbers. This is THE WHAT + context.
+
+**Citation format for all LLM outputs:**
+`[Source: CompanyName FY## SectionName]`
+Example: `[Source: Asian_Paints FY25 Operational_MDA]`
+
+---
+
+## Success Metrics - Phase 1.5 Validation
+
+**What Defines Success:**
+
+1. **Tier Assignments Match Intuition (80%+ agreement across all 11)**
+   - Asian_Paints, Berger_Paints, Marico, Pidilite, Polycab, Titan_Company → Tier 1 ✓
+   - Bajaj_Finance, HDFC_Bank → Tier 1 with Watch flags ✓
+   - Dixon_Technologies, Kalyan_Jewellers → Tier 2 ✓
+   - Zomato → Tier 3 ✓
+
+2. **Context Flags Surface Real Issues**
+   - Asian_Paints FY25: PAT decline >30% flagged ✓
+   - Dixon_Technologies FY23: PAT anomaly flagged, not penalized ✓
+   - Zomato: graduation signal detected in FY25 ✓
+   - HDFC_Bank: NPA flag surfaced ✓
+
+3. **Peer Comparison Works (Phase 1.5 primary improvement)**
+   - AP vs Berger → meaningful ROCE/margin comparison ✓
+   - Titan vs Kalyan → tier gap explained ✓
+   - Bajaj vs HDFC → NBFC vs Bank comparison ✓
+
+4. **Citation Rate on Reasoning Layer ≥ 80%**
+   - Every LLM response has at least one [Source: ...] citation
+
+5. **122/122 unit tests passing**
+
+---
+
+## Interview Talking Points - Phase 1.5
+
+**If Asked: "Why 11 companies?"**
+> "Phase 1 validated the core logic on 5 stocks. Phase 1.5 expands to 11 to stress-test
+the framework across more sectors — jewellery (Kalyan), FMCG (Marico), specialty chemicals
+(Pidilite), electricals (Polycab), banking (HDFC Bank). Each sector has different capital
+allocation models that expose different edge cases in the tier framework."
+
+**If Asked: "What changed from Phase 1 to Phase 1.5?"**
+> "Three things: 1) Fine-tuned a Llama-3.2-3B model on 1,800 domain-specific Q&A pairs
+generated from the same annual reports that feed the RAG pipeline — this fixed LOW confidence
+on peer comparisons. 2) Expanded from 5 to 11 companies. 3) Redesigned the module
+architecture into a clean two-layer system — deterministic grounding layer for facts,
+generative reasoning layer for interpretation."
+
+**If Asked: "How does the fine-tuning help?"**
+> "The base model had no knowledge of Indian equity terminology — ROCE, tier frameworks,
+demotion triggers. After fine-tuning on our domain data, it learned to cite sources in
+the exact format our validator expects, to reference tier thresholds by number, and to
+produce structured peer comparisons. Citation rate on peer comparison queries went from
+near zero to consistent."
+
+**If Asked: "What are the known limitations?"**
+> "Three main ones: 1) NBFC/banking metrics are different from manufacturing — we use
+ROE as a proxy for ROCE which is a simplification. 2) 4-year data window — 5 years
+would give stronger CAGR confidence. 3) No sector-specific thresholds — ROCE 18%
+disadvantages capital-intensive sectors like electricals. All three are Phase 2 items."
+
+**If Asked: "What happens in edge cases?"**
+> "The framework surfaces context, not decisions. When metrics are borderline — like Dixon's
+ROCE depressed by a capex cycle — the system flags it, retrieves relevant MD&A commentary,
+and presents it for human review. The confidence score drops to MEDIUM or LOW. Automation
+handles retrieval; the analyst makes the final call."
+
+---
+
+## Known Limitations - Phase 1.5
+
+1. **NBFC/Bank threshold approximation** — ROE used as ROCE proxy, not ideal
+2. **4-year data window** — 5 years preferred for production CAGR confidence
+3. **No sector-specific thresholds** — ROCE 18% uniform across all sectors
+4. **Dixon FY23 PAT anomaly** — -97% PAT is data artifact, handled by flag not demotion
+5. **Pidilite/Zomato missing corporate_overview** — operational_mda only, slightly less WHY context
+6. **Decimal precision in some JSON values** — minor units issue, logged, deferred to Phase 2
+
+---
+
+## Phase 2 Roadmap
+
+1. Extend to 5-year data window (FY21–FY25)
+2. Sector-specific tier thresholds (manufacturing 15%, retail 18%, asset-light 22%)
+3. tier_analysis.py becomes central orchestrator
+4. Expand to 30 companies across 8–10 sectors
+5. Peer cluster awareness (paint sector, jewellery sector, NBFC sector)
+6. Cyclical adjustment logic (3-year rolling averages)
+7. Incremental ROIC tracking to validate capex quality
+
+---
+
+## Appendix: Quick Reference
+
+### Tier 1 Checklist
+- [ ] ROCE ≥18% (2+ of last 3 years)
+- [ ] ROE ≥15% (2+ of last 3 years)
+- [ ] PAT CAGR ≥12% (3 years)
+- [ ] FCF positive (2 of 3 years)
+- [ ] Revenue stable or growing
+
+### Tier 2 Checklist
+- [ ] Revenue CAGR ≥25% (3 years)
+- [ ] Operating profit positive (2+ years)
+- [ ] PAT positive (2 of 3 years)
+- [ ] CFO positive or improving
+- [ ] ROCE ≥12% or improving
+
+### Tier 3 Checklist
+- [ ] Revenue CAGR ≥40% (3 years)
+- [ ] Gross margin stable/improving
+- [ ] Cash burn slowing
+- [ ] Clear profitability path
+
+### Demotion Automatic Triggers (Tier 1 → Tier 2)
+- ROCE < 15% for 2 consecutive years
+- PAT decline > 30% in 1 year
+- FCF negative 2 consecutive years
+- Margin compression > 5pp
+
+### Context Flags to Always Check
+- Capex >5% revenue? → Review expansion quality
+- CFO negative? → Check working capital changes
+- Margin compression >2pp? → Check if industry-wide
+- ROCE decline >10pp? → Check business model shift
+- For NBFCs: GNPA rising? → Credit quality flag
+
+---
+
+**Document Version:** Phase 1.5
+**Last Updated:** March 2026
+**Company Universe:** 11 companies, FY22–FY25
+**Test Status:** 122/122 unit tests passing
+**Model:** dalal-street-llm (Llama-3.2-3B + QLoRA fine-tuned)

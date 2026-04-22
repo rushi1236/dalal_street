@@ -1,0 +1,9 @@
+arch
+lightgbm
+matplotlib
+numpy
+pandas
+python-dateutil
+scikit-learn
+tqdm
+yfinance

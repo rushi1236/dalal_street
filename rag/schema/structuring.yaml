@@ -1,0 +1,1707 @@
+# ============================================================================
+# DALAL STREET RAG - STRUCTURING SPECIFICATION (Phase 1 MVP)
+# ============================================================================
+# Purpose: Define HOW to extract, parse, and structure data from annual reports
+# Scope: PDF extraction → Structured JSON with validation
+# Output: data/processed/structured/Company_Name/FY**.json
+# ============================================================================
+
+metadata:
+  version: "1.0.0-mvp"
+  created: "2026-01-30"
+  phase: "Phase 1 - Foundation"
+  input_scope: "66 annual reports (22 companies × 3 years: FY23, FY24, FY25)"
+  philosophy: |
+    "Config-driven extraction beats regex pattern matching.
+    Multi-year extraction from single PDF is mandatory.
+    Validation is proactive, not reactive.
+    Extract what matters, reject what doesn't."
+
+# ============================================================================
+# 1. INPUT SPECIFICATION
+# ============================================================================
+input_files:
+  location: "data/raw/annual_reports/"
+  
+  file_naming_convention:
+    pattern: "{company_identifier}_AR_{year_pattern}.pdf"
+    examples:
+      - "Asian_Paints_AR_2024-25.pdf"
+      - "bajaj_finance_AR_2023_24.pdf"
+      - "Titan_AR_2022_23.pdf"
+    
+    year_patterns:
+      - "2024-25"  # Hyphen separator
+      - "2024_25"  # Underscore separator
+      - "202425"   # No separator
+    
+    extraction_logic: |
+      Extract FY from filename using regex: 20(\d{2})[_-]?(\d{2})
+      Convert to standard format: FY{last_two_digits}
+      Example: "2024-25" → "FY25", "2023_24" → "FY24"
+  
+  total_files: 66
+  companies: 22
+  years_per_company: 3
+  
+  file_validation:
+    required_checks:
+      - "File exists and is readable"
+      - "File size > 1MB (too small = incomplete)"
+      - "PDF is not password-protected"
+      - "PDF has extractable text (not scanned-only)"
+    
+    on_validation_failure:
+      action: "Log error, skip file, continue pipeline"
+      output: "extraction_log.json with failure details"
+
+# ============================================================================
+# 2. COMPANY MASTER DATA (Reference for Extraction)
+# ============================================================================
+company_master:
+  source: "utils/company_master.py"
+  
+  schema:
+    company_name: "str (canonical name)"
+    sector: "str (Paints, NBFC, Food Delivery, etc.)"
+    expected_tier: "int (1, 2, or 3)"
+    filename_patterns: "List[str] (for PDF matching)"
+    has_chairman_letter: "bool"
+    multi_segment: "bool (e.g., Titan has Jewellery, Watches, Eyewear)"
+    segments: "Optional[List[str]]"
+    special_handling: "Optional[str] (flags like 'high_growth_scaler')"
+  
+  usage:
+    in_pdf_parser: "Match PDF filename to company, get metadata"
+    in_tier_classifier: "Use expected_tier for validation"
+    in_analysis: "Use sector for peer comparison"
+  
+  validation:
+    - "All 22 companies present"
+    - "No duplicate company names"
+    - "All filename patterns unique"
+
+# ============================================================================
+# 3. SECTION EXTRACTION RULES
+# ============================================================================
+section_extraction:
+  method: "config_driven"
+  rationale: |
+    Manual page range configuration (100% reliable) beats
+    regex pattern matching (60-70% reliable for Indian ARs).
+    Trade-off: Manual effort upfront vs runtime failures.
+  
+  config_location: "src/structuring/section_page_ranges.py"
+  
+  config_schema:
+    structure: |
+      SECTION_PAGE_RANGES = {
+        "Asian_Paints_AR_2024-25.pdf": {
+          "corporate_overview": (15, 18),
+          "mda": (22, 29),
+          "financial_statements": (222, 272)
+        },
+        # ... for all 66 PDFs
+      }
+  
+  sections_to_extract:
+    # -------------------------------------------------------------------------
+    # SECTION 1: Corporate Overview (PRIORITY: HIGH)
+    # -------------------------------------------------------------------------
+    corporate_overview:
+      description: "WHY - Company-specific explanations and forward guidance"
+      priority: "HIGH"
+      
+      typical_content:
+        - "Chairman's Message / MD's Message"
+        - "Strategic Initiatives"
+        - "Business Expansion Plans"
+        - "Corporate Strategy Overview"
+        - "Performance Highlights (qualitative)"
+      
+      extraction_method: "Full text with page tracking"
+      
+      output_format:
+        text: "str (complete text with page markers)"
+        pages: "List[int] (exact page numbers)"
+        section_name: "str (e.g., 'Chairman's Message')"
+      
+      quality_checks:
+        min_length: 5000  # characters
+        min_pages: 2
+        check_content: "Must mention company name and FY year"
+      
+      special_cases:
+        zomato: "No chairman's letter - extract 'Letter to Shareholders' instead"
+        multi_section: "If Corporate Overview spans multiple subsections, extract all"
+    
+    # -------------------------------------------------------------------------
+    # SECTION 2: Management Discussion & Analysis (PRIORITY: MEDIUM)
+    # -------------------------------------------------------------------------
+    mda:
+      description: "WHAT - Operational review, performance facts"
+      priority: "MEDIUM"
+      
+      extraction_strategy: "SELECTIVE - Skip macro, extract operational only"
+      
+      skip_subsections:
+        patterns:
+          - "(?i)global\\s+economy"
+          - "(?i)industry\\s+outlook"
+          - "(?i)market\\s+size\\s+projections?"
+          - "(?i)therapeutic\\s+area\\s+trends?"
+          - "(?i)(?:generic\\s+)?risk\\s+factors"
+          - "(?i)economic\\s+environment"
+          - "(?i)macro\\s*economic"
+        
+        rationale: |
+          These subsections contain Type A info (industry facts) which:
+          - Are not company-specific
+          - Add noise to RAG retrieval
+          - Dilute signal from operational content
+      
+      extract_subsections:
+        targets:
+          - "FY[0-9]{2} Performance Review"
+          - "Operational Review"
+          - "Business Performance"
+          - "Segment-wise Performance"
+          - "Key Operational Metrics"
+        
+        extraction_method: "Full text with page tracking per subsection"
+      
+      output_format:
+        subsections: |
+          List[{
+            "text": str,
+            "pages": List[int],
+            "subsection_name": str
+          }]
+      
+      quality_checks:
+        min_length: 10000  # characters
+        min_pages: 5
+        check_content: "Must contain operational metrics or performance discussion"
+    
+    # -------------------------------------------------------------------------
+    # SECTION 3: Financial Statements (PRIORITY: CRITICAL)
+    # -------------------------------------------------------------------------
+    financial_statements:
+      description: "THE NUMBERS - P&L, Balance Sheet, Cash Flow"
+      priority: "CRITICAL"
+      
+      extraction_target: "CONSOLIDATED ONLY"
+      
+      reject_patterns:
+        - "(?i)standalone"
+        - "(?i)parent\\s+company\\s+only"
+        - "(?i)separate\\s+financial\\s+statements"
+      
+      validation:
+        header_check: "Must contain 'Consolidated' in table header or title"
+        multi_year_check: "Must show at least 2 years (current + comparative)"
+      
+      extraction_method: "Table extraction + metric parsing"
+      
+      tables_to_extract:
+        - name: "Profit & Loss Statement"
+          aliases: ["Statement of Profit and Loss", "Income Statement"]
+          
+        - name: "Balance Sheet"
+          aliases: ["Statement of Financial Position"]
+          
+        - name: "Cash Flow Statement"
+          aliases: ["Statement of Cash Flows"]
+      
+      # This is THE CRITICAL PART that failed before
+      metric_parsing:
+        method: "FinancialTableParser class"
+        
+        pl_metrics:
+          revenue:
+            patterns:
+              - "(?i)revenue\\s+from\\s+operations"
+              - "(?i)total\\s+income"
+              - "(?i)net\\s+sales"
+            unit: "₹ Crores"
+            required: true
+          
+          ebitda:
+            patterns:
+              - "(?i)ebitda"
+              - "(?i)earnings\\s+before\\s+interest"
+            unit: "₹ Crores"
+            required: false  # Not always explicitly stated
+            fallback: "Calculate from EBIT + Depreciation if available"
+          
+          ebit:
+            patterns:
+              - "(?i)ebit\\b"
+              - "(?i)operating\\s+profit"
+              - "(?i)profit\\s+before\\s+(?:interest|finance)"
+            unit: "₹ Crores"
+            required: true
+          
+          pbt:
+            patterns:
+              - "(?i)profit\\s+before\\s+tax"
+              - "(?i)pbt\\b"
+            unit: "₹ Crores"
+            required: true
+          
+          pat:
+            patterns:
+              - "(?i)profit\\s+(?:after|for\\s+the\\s+year)"
+              - "(?i)net\\s+profit"
+              - "(?i)pat\\b"
+            unit: "₹ Crores"
+            required: true
+        
+        bs_metrics:
+          total_assets:
+            patterns:
+              - "(?i)total\\s+assets"
+            unit: "₹ Crores"
+            required: true
+          
+          current_liabilities:
+            patterns:
+              - "(?i)current\\s+liabilities"
+              - "(?i)total\\s+current\\s+liabilities"
+            unit: "₹ Crores"
+            required: true
+          
+          equity:
+            patterns:
+              - "(?i)total\\s+equity"
+              - "(?i)shareholders?\\s+funds?"
+              - "(?i)net\\s+worth"
+              - "(?i)equity\\s+attributable\\s+to\\s+owners"
+            unit: "₹ Crores"
+            required: true
+          
+          debt:
+            patterns:
+              - "(?i)total\\s+(?:borrowings?|debt)"
+              - "(?i)long[- ]term\\s+borrowings?"
+              - "(?i)non[- ]current\\s+borrowings?"
+            unit: "₹ Crores"
+            required: true
+            note: "Sum of current + non-current borrowings if separate"
+        
+        cf_metrics:
+          cfo:
+            patterns:
+              - "(?i)cash\\s+(?:flow\\s+)?from\\s+operating\\s+activities"
+              - "(?i)net\\s+cash\\s+from\\s+operations"
+              - "(?i)operating\\s+cash\\s+flow"
+            unit: "₹ Crores"
+            required: true
+          
+          capex:
+            patterns:
+              - "(?i)purchase\\s+of\\s+(?:property|fixed\\s+assets|ppe)"
+              - "(?i)capital\\s+expenditure"
+              - "(?i)additions?\\s+to\\s+(?:fixed\\s+assets|ppe)"
+            unit: "₹ Crores (negative value expected)"
+            required: true
+            note: "Typically shown as negative in cash flow, convert to positive"
+        
+        # MULTI-YEAR EXTRACTION LOGIC
+        year_column_extraction:
+          method: "Extract ALL year columns from table headers"
+          
+          header_patterns:
+            - "(?i)FY\\s*20?(\\d{2})[‐-]?(?:20)?(\\d{2})?"
+            - "(?i)(?:year\\s+ended\\s+)?(?:march|mar)\\s+31,?\\s+20(\\d{2})"
+            - "(?i)20(\\d{2})[‐-](\\d{2})"
+          
+          expected_years: 3  # FY25, FY24, FY23
+          
+          output_structure: |
+            {
+              "FY25": {"revenue": 35000, "pat": 4500, ...},
+              "FY24": {"revenue": 32000, "pat": 4200, ...},
+              "FY23": {"revenue": 28000, "pat": 3800, ...}
+            }
+          
+          validation:
+            - "At least 2 years present (current + 1 comparative)"
+            - "Years are consecutive (FY25, FY24, FY23)"
+            - "No duplicate years"
+        
+        parsing_algorithm: |
+          1. Extract all tables from financial statements pages
+          2. Identify year columns from headers
+          3. For each metric pattern:
+             a. Find row matching pattern in first column
+             b. Extract values from year columns
+             c. Clean values (remove ₹, commas, convert to float)
+             d. Handle negative values (especially capex)
+          4. Validate extracted data
+          5. Return Dict[FY, Dict[metric, value]]
+      
+      output_format: |
+        {
+          "FY25": {
+            "revenue": 35000.0,
+            "ebitda": 7000.0,
+            "ebit": 6500.0,
+            "pbt": 6200.0,
+            "pat": 4500.0,
+            "total_assets": 30000.0,
+            "current_liabilities": 5000.0,
+            "equity": 18000.0,
+            "debt": 2000.0,
+            "cfo": 5000.0,
+            "capex": 1500.0  # Positive value
+          },
+          "FY24": {...},
+          "FY23": {...}
+        }
+      
+      quality_checks:
+        completeness:
+          - "All required metrics present for each year"
+          - "No null values for required metrics"
+        
+        sanity_checks:
+          - "Revenue > 0"
+          - "Total Assets > 0"
+          - "PAT != 0 (can be negative for loss-making companies)"
+          - "CFO can be negative (but flag if consistently negative)"
+    
+    # -------------------------------------------------------------------------
+    # SECTION 4: Notes to Financial Statements (PRIORITY: MEDIUM)
+    # -------------------------------------------------------------------------
+    notes_to_financials:
+      description: "TECHNICAL DETAILS - Segment data, exceptional items, capex breakdown"
+      priority: "MEDIUM"
+      
+      extraction_method: "Full text with page tracking"
+      
+      key_notes_to_identify:
+        - note_number: "Segment Reporting"
+          importance: "HIGH"
+          reason: "Multi-segment companies (e.g., Titan) need segment-wise revenue"
+          
+        - note_number: "Exceptional / Non-recurring Items"
+          importance: "HIGH"
+          reason: "Needed for context flags (one-time charges)"
+          
+        - note_number: "Property, Plant & Equipment / Capex Details"
+          importance: "HIGH"
+          reason: "Breakdown of capex by project/facility for growth validation"
+          
+        - note_number: "Related Party Transactions"
+          importance: "MEDIUM"
+          reason: "Governance flags"
+          
+        - note_number: "Borrowings / Debt Schedule"
+          importance: "MEDIUM"
+          reason: "Debt maturity analysis"
+      
+      output_format:
+        text: "str (full notes section)"
+        pages: "List[int]"
+        identified_notes: "Optional[List[Dict]] if specific notes detected"
+      
+      quality_checks:
+        min_length: 20000  # characters (notes are typically lengthy)
+        min_pages: 10
+  
+  # ---------------------------------------------------------------------------
+  # SECTIONS TO REJECT (Do Not Extract)
+  # ---------------------------------------------------------------------------
+  reject_sections:
+    patterns:
+      - "(?i)esg\\s+initiatives?"
+      - "(?i)awards?\\s+(?:and|&)\\s+recognitions?"
+      - "(?i)board\\s+of\\s+directors"
+      - "(?i)corporate\\s+governance\\s+report"
+      - "(?i)quality\\s+certifications?"
+      - "(?i)annexures?\\s+to\\s+(?:directors?\\s+)?report"
+      - "(?i)attendance\\s+at\\s+meetings?"
+      - "(?i)directors?\\s+present"
+      - "(?i)auditor['']?s?\\s+report"
+      - "(?i)independent\\s+auditor"
+    
+    rationale: |
+      These sections add no value for fundamental analysis:
+      - ESG, Awards: Boilerplate marketing
+      - Board bios: Not relevant to financials
+      - Governance: Regulatory compliance, not performance
+      - Auditor reports: Standard disclaimers
+    
+    implementation:
+      - "Check section headers against reject patterns"
+      - "If match found, skip entire section"
+      - "Log skipped sections for audit trail"
+
+# ============================================================================
+
+# ============================================================================
+# 3.5 FINANCIAL STATEMENTS EXTRACTION - DUAL APPROACH
+# ============================================================================
+financial_statements_extraction:
+  philosophy: |
+    "PDF direct extraction is ideal but fragile for Indian annual reports.
+    Excel intermediate provides 100% reliability with manual quality control.
+    Production uses PDF-first with Excel fallback."
+  
+  # -------------------------------------------------------------------------
+  # APPROACH 1: PDF Direct Extraction (PRIMARY - Production Goal)
+  # -------------------------------------------------------------------------
+  pdf_direct_extraction:
+    status: "PRIMARY (when tables are clean)"
+    tool: "pdfplumber"
+    
+    extraction_flow:
+      1: "Extract tables from financial_statements page range"
+      2: "Detect year columns using header patterns"
+      3: "Parse metrics row-by-row for all years"
+      4: "Validate using accounting equations"
+      5: "Output to FY**.json files"
+    
+    works_well_for:
+      - "Clean table layouts without merged cells"
+      - "Consistent header formats across years"
+      - "Simple Balance Sheet / P&L structures"
+    
+    fails_for:
+      - "Merged cells in headers (common in Changes in Equity)"
+      - "Complex multi-level row hierarchies"
+      - "Inconsistent year column positions"
+      - "Tables split across multiple pages"
+    
+    when_to_use: "Try PDF first, fallback to Excel if extraction accuracy <95%"
+  
+  # -------------------------------------------------------------------------
+  # APPROACH 2: Excel Intermediate (FALLBACK - Proven Reliable)
+  # -------------------------------------------------------------------------
+  excel_intermediate_extraction:
+    status: "FALLBACK (100% reliable, manual QC)"
+    tool: "excel_to_json_FINAL.py"
+    
+    workflow:
+      step_1_manual:
+        action: "Copy financial statement tables from PDF to Excel"
+        location: "data/processed/excel_extractions/{CompanyName}_FY{YY}.xlsx"
+        
+        sheets_required:
+          - "Balance Sheet (mandatory)"
+          - "Profit & Loss (mandatory)"
+          - "Cash Flow (mandatory)"
+          - "Changes in Equity (optional but recommended)"
+        
+        quality_control:
+          - "Preserve exact row labels from PDF"
+          - "Maintain year column order (current → historical)"
+          - "Keep section headers (ASSETS, LIABILITIES, INCOME, EXPENSES)"
+          - "Do NOT format numbers - keep as-is from PDF"
+        
+        time_estimate: "~15 minutes per company per year"
+      
+      step_2_automated:
+        action: "Run excel_to_json_FINAL.py"
+        
+        script_capabilities:
+          year_detection:
+            - "Detects 'Year ended 31 March 2025' format"
+            - "Detects 'Year 2023-24' format"
+            - "Detects 'FY 2024-25' format"
+            - "Handles Indian fiscal year (March 31 end)"
+            - "Prevents data values from overwriting year headers"
+          
+          structure_preservation:
+            - "Maintains hierarchical section headers"
+            - "Flags sections vs. line items with is_section boolean"
+            - "Preserves row numbers for traceability"
+          
+          multi_year_extraction:
+            - "One Excel file → multiple JSON files (fy23, fy24, fy25)"
+            - "Each JSON contains all 4 statements for that year"
+          
+          flexible_parsing:
+            - "Handles Changes in Equity (multiple format variations)"
+            - "Works with Dixon, Bajaj, Titan, Zomato, Asian Paints formats"
+            - "Adapts to vertical vs. horizontal table layouts"
+        
+        output_structure: |
+          data/processed/structured/
+          ├── Company_Name/
+          │   ├── fy23.json  # All 4 statements for FY23
+          │   ├── fy24.json  # All 4 statements for FY24
+          │   └── fy25.json  # All 4 statements for FY25
+        
+        validation:
+          - "Check all 4 statement types present (BS, P&L, CF, CE)"
+          - "Verify year detection accuracy (no fy85.json, fy04.json)"
+          - "Validate data vs. section items separated correctly"
+    
+    when_to_use: "Default approach for Phase 1 MVP (5 companies)"
+  
+  # -------------------------------------------------------------------------
+  # DECISION MATRIX: Which Approach to Use
+  # -------------------------------------------------------------------------
+  approach_selection:
+    use_pdf_direct:
+      conditions:
+        - "Tables have clean, standard layouts"
+        - "Year headers in consistent positions"
+        - "No complex merged cells"
+        - "Processing >20 companies (manual Excel too slow)"
+      
+      validation_required:
+        - "Spot-check 3 random companies for accuracy"
+        - "Compare extracted values to PDF manually"
+        - "If accuracy <95%, switch to Excel for those companies"
+    
+    use_excel_intermediate:
+      conditions:
+        - "Tables have merged cells or complex layouts"
+        - "PDF extraction accuracy issues"
+        - "Small batch (<10 companies)"
+        - "Need 100% extraction accuracy guarantee"
+      
+      benefits:
+        - "Manual QC catches all extraction errors"
+        - "Works for ANY table format"
+        - "One-time effort per company"
+  
+  # -------------------------------------------------------------------------
+  # CURRENT STATUS (Phase 1 MVP)
+  # -------------------------------------------------------------------------
+  phase_1_implementation:
+    companies_processed: 5
+    approach_used: "Excel Intermediate (100% reliable)"
+    
+    extraction_summary:
+      - company: "Asian Paints"
+        years: ["fy23", "fy24", "fy25"]
+        statements: ["BS", "P&L", "CF"]
+        notes: "No Changes in Equity in annual report"
+      
+      - company: "Bajaj Finance"
+        years: ["fy23", "fy24", "fy25"]
+        statements: ["BS", "P&L", "CF", "CE"]
+        notes: "Wide Changes in Equity table handled correctly"
+      
+      - company: "Dixon Technologies"
+        years: ["fy23", "fy24", "fy25"]
+        statements: ["BS", "P&L", "CF", "CE"]
+        notes: "Required year detection fix (prevented data overwriting headers)"
+      
+      - company: "Titan Company"
+        years: ["fy23", "fy24", "fy25"]
+        statements: ["BS", "P&L", "CF", "CE"]
+        notes: "Abbreviated CE headers handled correctly"
+      
+      - company: "Zomato"
+        years: ["fy23", "fy24", "fy25"]
+        statements: ["BS", "P&L", "CF", "CE"]
+        notes: "Complex CE structure parsed successfully"
+    
+    result: "45 JSON files (5 companies × 3 years × 3 statements minimum)"
+    accuracy: "100% (manual QC in Excel step)"
+
+
+# 4. OUTPUT SCHEMA (Structured JSON)
+# ============================================================================
+output_schema:
+  file_naming: "{Company_Name}/FY{YY}.json"
+  example: "Asian_Paints/FY25.json"
+  
+  json_structure:
+    metadata_fields:
+      doc_id:
+        type: "str"
+        format: "{company_lowercase}_{FYYY}"
+        example: "asian_paints_FY25"
+        purpose: "Unique document identifier"
+      
+      company:
+        type: "str"
+        format: "Canonical company name from company_master"
+        example: "Asian Paints"
+      
+      year:
+        type: "str"
+        format: "FYYY"
+        example: "FY25"
+      
+      sector:
+        type: "str"
+        source: "company_master.py"
+        example: "Paints"
+      
+      expected_tier:
+        type: "int"
+        source: "company_master.py"
+        values: [1, 2, 3]
+      
+      extraction_date:
+        type: "str"
+        format: "ISO 8601"
+        example: "2026-01-30T12:00:00"
+      
+      source_pdf:
+        type: "str"
+        example: "Asian_Paints_AR_2024-25.pdf"
+      
+      extraction_metadata:
+        type: "Dict"
+        fields:
+          is_comparative_year:
+            type: "bool"
+            description: "True if extracted from comparative column, False if current year"
+            example: false
+          
+          years_in_source_pdf:
+            type: "List[str]"
+            description: "All years present in the source PDF"
+            example: ["FY25", "FY24", "FY23"]
+          
+          extraction_method:
+            type: "str"
+            values: ["config_driven", "pattern_matching"]
+            example: "config_driven"
+          
+          validation_status:
+            type: "str"
+            values: ["passed", "passed_with_warnings", "failed"]
+            example: "passed"
+          
+          warnings:
+            type: "Optional[List[str]]"
+            example: ["EBITDA not found, calculated from EBIT + Depreciation"]
+          
+          errors:
+            type: "Optional[List[str]]"
+            example: []
+    
+    data_fields:
+      raw_financials:
+        type: "Dict[str, float]"
+        description: "Extracted financial metrics (NO calculations yet)"
+        schema:
+          revenue: "float (₹ Crores)"
+          ebitda: "Optional[float]"
+          ebit: "float"
+          pbt: "float"
+          pat: "float"
+          total_assets: "float"
+          current_liabilities: "float"
+          equity: "float"
+          debt: "float"
+          cfo: "float"
+          capex: "float (positive value)"
+        
+        example: |
+          {
+            "revenue": 35000.0,
+            "ebitda": 7000.0,
+            "ebit": 6500.0,
+            "pbt": 6200.0,
+            "pat": 4500.0,
+            "total_assets": 30000.0,
+            "current_liabilities": 5000.0,
+            "equity": 18000.0,
+            "debt": 2000.0,
+            "cfo": 5000.0,
+            "capex": 1500.0
+          }
+      
+      sections:
+        type: "Dict"
+        description: "Extracted text sections with page tracking"
+        
+        corporate_overview:
+          type: "Dict"
+          schema:
+            text: "str"
+            pages: "List[int]"
+            section_name: "str"
+          example: |
+            {
+              "text": "Dear Shareholders, FY25 was a year of...",
+              "pages": [15, 16, 17, 18],
+              "section_name": "Chairman's Message"
+            }
+        
+        operational_mda:
+          type: "List[Dict]"
+          description: "Multiple subsections possible"
+          schema:
+            text: "str"
+            pages: "List[int]"
+            subsection_name: "str"
+          example: |
+            [
+              {
+                "text": "FY25 Performance Review: Revenue grew...",
+                "pages": [22, 23, 24],
+                "subsection_name": "Performance Review"
+              },
+              {
+                "text": "Operational Highlights: Capacity expansion...",
+                "pages": [25, 26],
+                "subsection_name": "Operational Highlights"
+              }
+            ]
+        
+        notes_to_financials:
+          type: "Dict"
+          schema:
+            text: "str"
+            pages: "List[int]"
+            identified_notes: "Optional[List[Dict]]"
+          example: |
+            {
+              "text": "Note 1: Significant Accounting Policies...",
+              "pages": [150, 151, 152, ..., 200],
+              "identified_notes": [
+                {
+                  "note_number": "35",
+                  "title": "Segment Reporting",
+                  "pages": [175, 176]
+                }
+              ]
+            }
+  
+  complete_example: |
+    {
+      "doc_id": "asian_paints_FY25",
+      "company": "Asian Paints",
+      "year": "FY25",
+      "sector": "Paints",
+      "expected_tier": 1,
+      "extraction_date": "2026-01-30T12:00:00",
+      "source_pdf": "Asian_Paints_AR_2024-25.pdf",
+      
+      "extraction_metadata": {
+        "is_comparative_year": false,
+        "years_in_source_pdf": ["FY25", "FY24", "FY23"],
+        "extraction_method": "config_driven",
+        "validation_status": "passed",
+        "warnings": [],
+        "errors": []
+      },
+      
+      "raw_financials": {
+        "revenue": 35000.0,
+        "ebitda": 7000.0,
+        "ebit": 6500.0,
+        "pbt": 6200.0,
+        "pat": 4500.0,
+        "total_assets": 30000.0,
+        "current_liabilities": 5000.0,
+        "equity": 18000.0,
+        "debt": 2000.0,
+        "cfo": 5000.0,
+        "capex": 1500.0
+      },
+      
+      "sections": {
+        "corporate_overview": {
+          "text": "Dear Shareholders, FY25 was a transformative year...",
+          "pages": [15, 16, 17, 18],
+          "section_name": "Chairman's Message"
+        },
+        
+        "operational_mda": [
+          {
+            "text": "FY25 Performance Review: Revenue grew 12.5%...",
+            "pages": [22, 23, 24],
+            "subsection_name": "Performance Review"
+          }
+        ],
+        
+        "notes_to_financials": {
+          "text": "Note 1: Significant Accounting Policies...",
+          "pages": [150, 151, ..., 200],
+          "identified_notes": [
+            {
+              "note_number": "35",
+              "title": "Segment Reporting",
+              "pages": [175, 176]
+            }
+          ]
+        }
+      }
+    }
+
+# ============================================================================
+# 5. VALIDATION RULES (PROACTIVE VALIDATION)
+# ============================================================================
+validation_checkpoint:
+  when: "After extraction, BEFORE calculation stage"
+  script: "src/structuring/validation_checkpoint.py"
+  utils: "utils/validation.py"
+  
+  file_presence_check:
+    rule: "All 3 years present for each company"
+    check: |
+      For company in companies:
+        assert exists(f"{company}/FY23.json")
+        assert exists(f"{company}/FY24.json")
+        assert exists(f"{company}/FY25.json")
+    
+    on_failure:
+      action: "ERROR - Block pipeline"
+      message: "Missing year files for {company}. Expected: FY23, FY24, FY25"
+  
+  financial_completeness_check:
+    rule: "All required metrics present"
+    required_metrics:
+      pl: ["revenue", "ebit", "pbt", "pat"]
+      bs: ["total_assets", "equity", "debt"]
+      cf: ["cfo", "capex"]
+    
+    check: |
+      For each FY**.json:
+        For metric in required_metrics:
+          assert raw_financials[metric] is not None
+          assert raw_financials[metric] != 0  # Except PAT can be negative
+    
+    on_failure:
+      action: "ERROR - Block pipeline"
+      message: "Missing required metric: {metric} for {company} {year}"
+  
+  accounting_equations_check:
+    rule: "Basic accounting identities must hold"
+    
+    balance_sheet_identity:
+      formula: "Total Assets ≈ Liabilities + Equity"
+      implementation: |
+        assets = raw_financials['total_assets']
+        liabilities = assets - raw_financials['equity']  # Simplified
+        equity = raw_financials['equity']
+        
+        # In practice: Assets = Liabilities + Equity
+        # We check: Assets ≈ Equity + Debt + Other Liabilities
+        # For MVP, use tolerance check
+      
+      tolerance: 0.01  # ±1%
+      
+      check: |
+        from utils.validation import validate_accounting_equation
+        validate_accounting_equation(
+          total_assets=raw_financials['total_assets'],
+          equity=raw_financials['equity'],
+          debt=raw_financials['debt'],
+          tolerance=0.01
+        )
+      
+      on_failure:
+        action: "WARNING - Log but continue"
+        message: "Balance sheet identity violated for {company} {year}"
+    
+    cash_flow_identity:
+      formula: "CFO + CFI + CFF ≈ Net Cash Change"
+      note: "Cannot validate in Phase 1 (CFI, CFF not extracted yet)"
+      phase: "Phase 2"
+  
+  section_completeness_check:
+    rule: "Sections must meet minimum quality thresholds"
+    
+    corporate_overview:
+      min_length: 5000  # characters
+      min_pages: 2
+      check_content: "Text must contain company name and year"
+      
+      implementation: |
+        text = sections['corporate_overview']['text']
+        assert len(text) >= 5000, "Corporate Overview too short"
+        assert len(sections['corporate_overview']['pages']) >= 2
+        assert company_name in text
+        assert year in text
+      
+      on_failure:
+        action: "WARNING - Flag for manual review"
+        message: "Corporate Overview quality check failed"
+    
+    operational_mda:
+      min_length: 10000  # characters
+      min_pages: 5
+      
+      on_failure:
+        action: "WARNING - Flag for manual review"
+    
+    notes_to_financials:
+      min_length: 20000  # characters
+      min_pages: 10
+      
+      on_failure:
+        action: "WARNING - Flag for manual review"
+  
+  metric_range_validation:
+    rule: "Metrics must be in sensible ranges"
+    
+    checks:
+      - metric: "revenue"
+        min: 100  # ₹100 Cr minimum (exclude very small companies)
+        max: 1000000  # ₹10 Lakh Cr maximum
+        
+      - metric: "pat"
+        min: -10000  # Can be negative (losses)
+        max: 100000  # ₹1 Lakh Cr maximum
+        
+      - metric: "total_assets"
+        min: 100
+        max: 10000000  # ₹1 Crore Cr for banks
+        
+      - metric: "cfo"
+        min: -50000  # Can be negative
+        max: 100000
+    
+    implementation: |
+      from utils.validation import validate_metric_range
+      
+      for metric, config in checks:
+        value = raw_financials[metric]
+        validate_metric_range(metric, value, config['min'], config['max'])
+    
+    on_failure:
+      action: "WARNING - Flag for manual review"
+      message: "{metric}={value} outside expected range [{min}, {max}]"
+  
+  validation_output:
+    file: "data/processed/structured/{Company_Name}/validation_report.json"
+    schema:
+      company: "str"
+      validation_timestamp: "str (ISO 8601)"
+      overall_status: "str (PASSED | PASSED_WITH_WARNINGS | FAILED)"
+      
+      checks:
+        - check_name: "str"
+          status: "str (PASSED | FAILED | WARNING)"
+          message: "Optional[str]"
+          details: "Optional[Dict]"
+      
+      files_validated:
+        - file: "str (FY25.json)"
+          status: "str"
+          errors: "List[str]"
+          warnings: "List[str]"
+    
+    example: |
+      {
+        "company": "Asian Paints",
+        "validation_timestamp": "2026-01-30T12:30:00",
+        "overall_status": "PASSED_WITH_WARNINGS",
+        
+        "checks": [
+          {
+            "check_name": "file_presence",
+            "status": "PASSED",
+            "message": "All 3 year files present"
+          },
+          {
+            "check_name": "financial_completeness",
+            "status": "PASSED",
+            "message": "All required metrics present"
+          },
+          {
+            "check_name": "balance_sheet_identity",
+            "status": "WARNING",
+            "message": "Assets = 30000, Equity + Debt = 20000 (divergence: 33%)",
+            "details": {
+              "tolerance": 0.01,
+              "actual_divergence": 0.33
+            }
+          }
+        ],
+        
+        "files_validated": [
+          {
+            "file": "FY25.json",
+            "status": "PASSED_WITH_WARNINGS",
+            "errors": [],
+            "warnings": ["Balance sheet identity check failed"]
+          },
+          {
+            "file": "FY24.json",
+            "status": "PASSED",
+            "errors": [],
+            "warnings": []
+          }
+        ]
+      }
+
+# ============================================================================
+# 6. ERROR HANDLING & RECOVERY
+# ============================================================================
+error_handling:
+  philosophy: "Graceful degradation - Save partial results, continue pipeline"
+  
+  extraction_errors:
+    financial_metrics_missing:
+      scenario: "Cannot parse revenue from tables"
+      action: "Mark as null, flag in warnings, continue with other metrics"
+      output: |
+        {
+          "raw_financials": {
+            "revenue": null,
+            "pat": 4500.0,
+            ...
+          },
+          "extraction_metadata": {
+            "warnings": ["Revenue not found in financial tables"]
+          }
+        }
+    
+    section_extraction_failed:
+      scenario: "Cannot extract Corporate Overview (pages missing)"
+      action: "Create empty section, flag in warnings"
+      output: |
+        {
+          "sections": {
+            "corporate_overview": {
+              "text": "",
+              "pages": [],
+              "section_name": "Corporate Overview (EXTRACTION FAILED)"
+            }
+          },
+          "extraction_metadata": {
+            "warnings": ["Corporate Overview extraction failed - pages not found"]
+          }
+        }
+    
+    pdf_unreadable:
+      scenario: "PDF is corrupted or password-protected"
+      action: "Skip file, log error, continue with other companies"
+      log_entry: |
+        {
+          "timestamp": "2026-01-30T12:00:00",
+          "company": "Asian Paints",
+          "pdf": "Asian_Paints_AR_2024-25.pdf",
+          "error": "PDF is password-protected",
+          "action": "Skipped file"
+        }
+  
+  validation_errors:
+    critical_metrics_missing:
+      scenario: "Revenue, PAT both null after extraction"
+      action: "FAIL validation, block pipeline for this company"
+      message: "Cannot proceed without revenue and PAT"
+    
+    accounting_equations_violated:
+      scenario: "Assets != Liabilities + Equity by >10%"
+      action: "WARNING only, continue (might be data quality issue)"
+      message: "Accounting identity check failed - manual review required"
+  
+  recovery_mechanisms:
+    partial_year_extraction:
+      scenario: "FY25, FY24 extracted successfully, FY23 failed"
+      action: "Save FY25.json, FY24.json, log FY23 failure, continue"
+      validation: "Validation checkpoint will flag missing FY23.json"
+    
+    retry_logic:
+      scenario: "Table extraction failed on first attempt"
+      action: "Retry with alternative table extraction settings"
+      max_retries: 2
+      fallback: "If all retries fail, mark as null and continue"
+  
+  logging:
+    file: "data/logs/extraction_log.json"
+    schema:
+      timestamp: "str (ISO 8601)"
+      script: "str (pdf_parser.py)"
+      company: "str"
+      year: "str"
+      status: "str (SUCCESS | PARTIAL_SUCCESS | FAILED)"
+      
+      files_processed:
+        - pdf: "str"
+          status: "str"
+          extracted_years: "List[str]"
+          missing_years: "List[str]"
+          errors: "List[str]"
+          warnings: "List[str]"
+          duration_seconds: "float"
+
+# ============================================================================
+
+# ============================================================================
+# 6.5 TIER CLASSIFICATION & METRIC CALCULATION
+# ============================================================================
+tier_classification:
+  purpose: |
+    "Classify stocks into 3 investment tiers based on business maturity,
+    profitability, and capital efficiency using 3-year historical data."
+  
+  philosophy: |
+    "Simple, defensible thresholds with context flags for edge cases.
+    Prioritize information surfacing over automated decisions.
+    RAG retrieves data, humans make final judgment."
+  
+  # -------------------------------------------------------------------------
+  # TIER DEFINITIONS
+  # -------------------------------------------------------------------------
+  tier_definitions:
+    tier_1_compounders:
+      investment_horizon: "10+ years (hold indefinitely)"
+      capital_allocation: "Generate high returns, return cash to shareholders"
+      business_stage: "Mature, proven moat"
+      
+      characteristics:
+        - "Consistent high ROCE (20%+)"
+        - "Strong FCF generation"
+        - "Predictable earnings, limited volatility"
+        - "Capital-light or efficient deployment"
+        - "Sustainable competitive advantages"
+      
+      examples: ["Asian Paints", "Titan", "Bajaj Finance"]
+    
+    tier_2_growth_stocks:
+      investment_horizon: "3-7 years"
+      capital_allocation: "Reinvest aggressively for market expansion"
+      business_stage: "Profitable growth phase"
+      
+      characteristics:
+        - "Strong revenue growth (25%+ CAGR)"
+        - "Operating profitability achieved"
+        - "ROCE emerging but may be depressed by growth capex"
+        - "Positive or breakeven CFO"
+        - "Path to Tier 1 visible"
+      
+      examples: ["Dixon Technologies FY24-25"]
+    
+    tier_3_scalers:
+      investment_horizon: "1-3 years (high risk/reward)"
+      capital_allocation: "Burn cash to build scale/network effects"
+      business_stage: "Proving business model viability"
+      
+      characteristics:
+        - "Very high revenue growth (40%+ CAGR)"
+        - "Loss-making or minimal profitability"
+        - "Negative FCF (acceptable if unit economics improving)"
+        - "ROCE/ROE not meaningful yet"
+        - "Binary outcomes (graduate to Tier 2 or fail)"
+      
+      examples: ["Zomato FY21-23"]
+  
+  # -------------------------------------------------------------------------
+  # REQUIRED METRIC CALCULATIONS
+  # -------------------------------------------------------------------------
+  metrics_to_calculate:
+    from_profit_and_loss:
+      revenue:
+        label_patterns: ["Revenue from operations", "Total income", "Net sales"]
+        calculation: "Direct extraction"
+        unit: "₹ Crores"
+      
+      operating_profit:
+        label_patterns: ["EBIT", "Operating profit", "Profit before interest and tax"]
+        calculation: "If not present: Total Income - Total Expenses (excluding finance costs, tax)"
+        unit: "₹ Crores"
+      
+      pat:
+        label_patterns: ["Profit after tax", "Net profit", "Profit for the year"]
+        calculation: "Direct extraction"
+        unit: "₹ Crores"
+      
+      ebitda:
+        calculation: "Operating Profit + Depreciation + Amortization"
+        source: "Operating Profit from P&L + Depreciation from Cash Flow"
+        unit: "₹ Crores"
+      
+      margins:
+        operating_margin: "(Operating Profit / Revenue) × 100"
+        pat_margin: "(PAT / Revenue) × 100"
+        ebitda_margin: "(EBITDA / Revenue) × 100"
+        unit: "Percentage"
+    
+    from_balance_sheet:
+      total_assets:
+        label_patterns: ["Total assets", "Total"]
+        section: "ASSETS"
+        unit: "₹ Crores"
+      
+      total_equity:
+        label_patterns: ["Total equity", "Shareholders' equity", "Equity attributable to owners"]
+        section: "EQUITY"
+        unit: "₹ Crores"
+      
+      total_debt:
+        calculation: "Current Borrowings + Non-current Borrowings"
+        label_patterns: ["Borrowings", "Debt", "Loans"]
+        unit: "₹ Crores"
+      
+      working_capital:
+        calculation: "Current Assets - Current Liabilities"
+        components:
+          current_assets: ["Inventories", "Trade receivables", "Cash", "Other current assets"]
+          current_liabilities: ["Trade payables", "Other current liabilities", "Short-term borrowings"]
+        unit: "₹ Crores"
+      
+      capital_employed:
+        calculation: "Total Assets - Current Liabilities"
+        alternate: "Total Equity + Total Debt"
+        unit: "₹ Crores"
+    
+    from_cash_flow:
+      cfo:
+        label_patterns: ["Cash generated from operating activities", "Net cash from operating activities"]
+        section: "A. Cash flow from operating activities"
+        unit: "₹ Crores"
+      
+      capex:
+        label_patterns: ["Purchase of property, plant and equipment", "Capital expenditure"]
+        section: "B. Cash flow from investing activities"
+        sign: "Negative (cash outflow)"
+        unit: "₹ Crores"
+      
+      fcf:
+        calculation: "CFO - Capex"
+        unit: "₹ Crores"
+    
+    calculated_ratios:
+      roce:
+        formula: "(EBIT / Capital Employed) × 100"
+        threshold_tier_1: "≥ 18%"
+        threshold_tier_2: "≥ 12%"
+        unit: "Percentage"
+      
+      roe:
+        formula: "(PAT / Total Equity) × 100"
+        threshold_tier_1: "≥ 15%"
+        unit: "Percentage"
+      
+      debt_to_equity:
+        formula: "Total Debt / Total Equity"
+        flag_if: "> 1.5 (high leverage)"
+        unit: "Ratio"
+      
+      asset_turnover:
+        formula: "Revenue / Total Assets"
+        interpretation: "Higher = better asset utilization"
+        unit: "Times"
+    
+    growth_rates:
+      revenue_cagr_3y:
+        formula: "((Revenue_FY25 / Revenue_FY23) ^ (1/2)) - 1"
+        threshold_tier_2: "≥ 25%"
+        threshold_tier_3: "≥ 40%"
+        unit: "Percentage"
+      
+      pat_cagr_3y:
+        formula: "((PAT_FY25 / PAT_FY23) ^ (1/2)) - 1"
+        threshold_tier_1: "≥ 12%"
+        unit: "Percentage"
+      
+      yoy_growth:
+        metrics: ["Revenue", "PAT", "Operating Profit", "EBITDA"]
+        formula: "((FY25 - FY24) / FY24) × 100"
+        unit: "Percentage"
+  
+  # -------------------------------------------------------------------------
+  # CLASSIFICATION RULES
+  # -------------------------------------------------------------------------
+  classification_rules:
+    tier_1_requirements:
+      all_must_meet:
+        - metric: "ROCE"
+          threshold: "≥ 18%"
+          years: "2 of 3 years"
+          rationale: "Capital efficiency floor"
+        
+        - metric: "ROE"
+          threshold: "≥ 15%"
+          years: "2 of 3 years"
+          rationale: "Shareholder value creation"
+        
+        - metric: "PAT CAGR (3Y)"
+          threshold: "≥ 12%"
+          rationale: "Compounding proof"
+        
+        - metric: "FCF"
+          threshold: "Positive"
+          years: "2 of 3 years"
+          rationale: "Real cash generation"
+        
+        - metric: "Revenue Trend"
+          threshold: "Stable or growing"
+          rationale: "Business sustainability"
+      
+      context_flags:
+        - condition: "ROCE 15-18%"
+          flag: "REVIEW - Check if capex >5% revenue (expansion cycle)"
+        
+        - condition: "FCF negative 1 year"
+          flag: "REVIEW - Check if working capital buildup documented"
+        
+        - condition: "Margin compression >2pp"
+          flag: "REVIEW - Check if industry-wide (raw material spike)"
+    
+    tier_2_requirements:
+      all_must_meet:
+        - metric: "Revenue CAGR (3Y)"
+          threshold: "≥ 25%"
+          rationale: "Growth proof"
+        
+        - metric: "Operating Profit"
+          threshold: "Positive"
+          years: "2 of 3 years"
+          rationale: "Unit economics work"
+        
+        - metric: "PAT"
+          threshold: "Positive"
+          years: "2 of 3 years"
+          rationale: "Path to profitability clear"
+        
+        - metric: "CFO"
+          threshold: "Positive or improving trend"
+          rationale: "Cash sustainability"
+        
+        - metric: "ROCE"
+          threshold: "≥ 12% OR improving trend"
+          rationale: "Capital not being destroyed"
+      
+      context_flags:
+        - condition: "ROCE <12%"
+          flag: "REVIEW - Check if high capex phase AND management guidance shows recovery"
+        
+        - condition: "CFO negative"
+          flag: "REVIEW - Check if inventory/receivables buildout for expansion"
+        
+        - condition: "PAT negative 1 year"
+          flag: "REVIEW - Check if one-time exceptional item"
+    
+    tier_3_requirements:
+      relaxed_rules:
+        - metric: "Revenue CAGR (3Y)"
+          threshold: "≥ 40%"
+          rationale: "Hyper-growth validation"
+        
+        - metric: "Gross Margin Trend"
+          threshold: "Stable or improving"
+          rationale: "Unit economics improving"
+        
+        - metric: "Cash Burn Rate"
+          threshold: "Slowing or stable"
+          rationale: "Not in death spiral"
+      
+      red_flags:
+        - "Revenue growth declining while losses accelerating"
+        - "Gross margins deteriorating despite scale"
+        - "Frequent equity dilution for survival"
+        - "No clear profitability timeline"
+  
+  # -------------------------------------------------------------------------
+  # OUTPUT FORMAT
+  # -------------------------------------------------------------------------
+  tier_classification_output:
+    structure: |
+      Stock: [Company Name]
+      Suggested Tier: [1/2/3]
+      Confidence: [High/Medium/Low]
+      
+      Metrics Summary (3-Year):
+      - ROCE: X% (FY23), Y% (FY24), Z% (FY25) → Trend: [↑/↓/→]
+      - ROE: ...
+      - PAT CAGR (3Y): ...
+      - FCF: ...
+      - Revenue CAGR (3Y): ...
+      
+      Tier 1 Checklist:
+      ✓/✗ ROCE ≥18% for 2+ years: [PASS/FAIL]
+      ✓/✗ ROE ≥15% for 2+ years: [PASS/FAIL]
+      ✓/✗ PAT CAGR ≥12%: [PASS/FAIL]
+      ✓/✗ FCF positive 2 of 3 years: [PASS/FAIL]
+      ✓/✗ Revenue stable/growing: [PASS/FAIL]
+      
+      Context Flags Detected:
+      ⚠ Capex >5% revenue in FY24 (₹X Cr, Y% of revenue)
+      ⚠ CFO negative in FY25 (working capital increase of ₹Z Cr)
+      ⚠ Margin compression of Xpp in FY25
+      
+      Relevant Corporate Overview Excerpts:
+      "[Extracted text on capex plans, guidance, margin drivers]"
+      
+      Relevant MD&A Excerpts:
+      "[Extracted operational performance commentary]"
+      
+      Recommendation: [Promote to Tier X / Demote to Tier Y / Hold in Current Tier]
+      Reasoning: [Data-backed explanation]
+    
+    location: "data/processed/tier_classifications/{Company_Name}_tier_analysis.json"
+  
+  # -------------------------------------------------------------------------
+  # PHASE 1 MVP TEST PORTFOLIO
+  # -------------------------------------------------------------------------
+  phase_1_test_stocks:
+    companies:
+      - name: "Asian Paints"
+        expected_tier: "Tier 1"
+        validation_test: "Does framework handle cyclical margin pressure (FY25)?"
+        sector: "Branded Consumer"
+      
+      - name: "Titan"
+        expected_tier: "Tier 1"
+        validation_test: "Does framework handle working capital swings correctly?"
+        sector: "Luxury Retail"
+      
+      - name: "Bajaj Finance"
+        expected_tier: "Tier 1"
+        validation_test: "Does framework work for leverage-driven business models?"
+        sector: "Financial Services"
+      
+      - name: "Dixon Technologies"
+        expected_tier: "Tier 2"
+        validation_test: "Does framework handle capex-depressed ROCE correctly?"
+        sector: "Manufacturing"
+      
+      - name: "Zomato"
+        expected_tier: "Tier 3"
+        validation_test: "Does framework distinguish growth from cash burn?"
+        sector: "Technology Platform"
+    
+    success_criteria:
+      tier_assignments_match_intuition: "80%+ agreement"
+      context_flags_surface_issues: "Dixon FY24 capex, Titan FY25 working capital, Asian Paints FY25 deterioration"
+      framework_explainability: "Any tier assignment defensible with data in <5 minutes"
+      rag_extraction_accuracy: ">95%"
+
+
+# 7. IMPLEMENTATION GUIDANCE
+# ============================================================================
+implementation:
+  script: "src/structuring/pdf_parser.py"
+  
+  dependencies:
+    python_libraries:
+      - "pdfplumber >= 0.10.0"
+      - "pandas >= 2.0.0"
+      - "pydantic >= 2.0.0 (for schema validation)"
+    
+    utils_modules:
+      - "utils/company_master.py"
+      - "utils/file_helpers.py"
+      - "utils/logging_config.py"
+      - "utils/validation.py"
+      - "utils/error_handlers.py"
+  
+  class_structure:
+    FinancialTableParser:
+      purpose: "Parse financial metrics from table data"
+      
+      methods:
+        - extract_year_columns(table_headers) → "List[str]"
+        - extract_metric(tables, metric_pattern, year) → "Optional[float]"
+        - parse_all_metrics(tables) → "Dict[str, Dict[str, float]]"
+        - validate_extracted_data(financials) → "bool"
+    
+    SectionExtractor:
+      purpose: "Extract text sections using page ranges"
+      
+      methods:
+        - extract_pages(pdf, start_page, end_page) → "Dict{text, pages}"
+        - extract_section(pdf, config) → "Dict"
+        - skip_subsections(text, skip_patterns) → "str"
+    
+    AnnualReportParser:
+      purpose: "Main orchestrator"
+      
+      methods:
+        - parse_single_report(pdf_path, company_name) → "Dict[str, Dict]"
+        - save_outputs(outputs, company_name) → "None"
+        - validate_extraction(data) → "bool"
+  
+
+  two_script_architecture:
+    note: "Phase 1 MVP uses separate scripts for financial extraction and text extraction"
+    
+    script_1_financial_extraction:
+      name: "excel_to_json_FINAL.py"
+      purpose: "Extract financial statements from Excel intermediate files"
+      input: "data/processed/excel_extractions/{CompanyName}_FY{YY}.xlsx"
+      output: "data/processed/structured/{CompanyName}/fy23.json, fy24.json, fy25.json"
+      status: "PRODUCTION READY (Phase 1 MVP complete)"
+      
+      features:
+        - "Multi-year extraction (1 Excel → 3 JSON files)"
+        - "Handles all 4 statement types (BS, P&L, CF, CE)"
+        - "Flexible year detection (multiple formats)"
+        - "Preserves hierarchical structure"
+        - "Works across different company formats"
+    
+    script_2_text_extraction:
+      name: "text_section_extractor.py"
+      purpose: "Extract Corporate Overview, MD&A from PDFs/text"
+      input: "data/raw/annual_reports/{CompanyName}_AR_{YYYY-YY}.pdf"
+      output: "data/processed/text_sections/{CompanyName}/FY23_corporate_overview.txt, FY23_mda.txt, ..."
+      status: "IN PROGRESS (Phase 1 MVP)"
+      
+      features:
+        - "Page range-based extraction (config-driven)"
+        - "Section filtering (skip macro, extract operational)"
+        - "Page number tracking (for RAG citations)"
+        - "Multi-year from single PDF"
+    
+    script_3_tier_classification:
+      name: "tier_classifier.py"
+      purpose: "Calculate metrics and classify stocks into tiers"
+      input: "Structured JSONs + text sections"
+      output: "data/processed/tier_classifications/{CompanyName}_tier_analysis.json"
+      status: "NEXT PRIORITY (Phase 1 MVP)"
+  
+  execution_flow: |
+    1. Load company_master configuration
+    2. Load section_page_ranges configuration
+    3. For each PDF:
+       a. Extract company name and year from filename
+       b. Get page ranges from config
+       c. Extract sections (corporate_overview, mda, notes)
+       d. Extract tables from financial_statements pages
+       e. Parse metrics for ALL years in tables
+       f. Create one JSON per year
+       g. Validate each JSON
+       h. Save to structured/ directory
+       i. Log extraction results
+    4. Run validation_checkpoint.py
+    5. Generate extraction_log.json
+  
+  performance_considerations:
+    batching: "Process PDFs in parallel (5 concurrent)"
+    memory: "Process one PDF at a time, clear memory after each"
+    caching: "Cache parsed tables to avoid re-extraction"
+    progress: "Show progress bar (processed X/66 PDFs)"
+  
+  testing_strategy:
+    unit_tests:
+      - "Test FinancialTableParser.extract_metric() with sample table"
+      - "Test year column extraction with various header formats"
+      - "Test accounting equation validation"
+    
+    integration_tests:
+      - "Test full extraction pipeline on Asian Paints FY25"
+      - "Validate output JSON schema matches specification"
+      - "Test multi-year extraction (3 years from 1 PDF)"
+    
+    validation_tests:
+      - "Run validation_checkpoint.py on test output"
+      - "Verify all validation rules trigger correctly"
+
+# ============================================================================
+# 8. SUCCESS CRITERIA
+# ============================================================================
+success_criteria:
+  extraction_completeness:
+    target: "100% of 66 PDFs processed (allow partial success)"
+    metric: "Successfully extracted files / Total files >= 0.95"
+  
+  financial_data_quality:
+    target: "All required metrics extracted for 90% of files"
+    metric: "Files with complete financials / Total files >= 0.90"
+  
+  validation_pass_rate:
+    target: "80% of files pass validation without warnings"
+    metric: "Files with validation_status='passed' / Total files >= 0.80"
+  
+  multi_year_extraction:
+    target: "3 years extracted from each PDF (where available)"
+    metric: "Average years per PDF >= 2.5"
+  
+  section_quality:
+    target: "Corporate Overview and MD&A meet quality thresholds"
+    metric: "Sections passing quality checks / Total sections >= 0.85"
+  
+  error_rate:
+    target: "Less than 5% critical extraction failures"
+    metric: "Files with status='FAILED' / Total files < 0.05"
+
+# ============================================================================
+# 9. PHASE 2 ENHANCEMENTS (Post-MVP)
+# ============================================================================
+phase_2_enhancements:
+  features:
+    - "Automatic OCR for scanned PDFs"
+    - "Regex-based section detection (fallback for companies without config)"
+    - "Segment-wise financial extraction (for multi-segment companies)"
+    - "Quarterly results extraction (in addition to annual)"
+    - "CFI and CFF extraction for full cash flow analysis"
+    - "Depreciation and amortization extraction for accurate EBITDA"
+  
+  improvements:
+    - "ML-based table structure detection (handle complex merged cells)"
+    - "Cross-validation with screener.in data during extraction"
+    - "Automated config generation (manually identify pages once, generate config)"
+    - "PDF version tracking (detect if PDF has been updated)"
+
+# ============================================================================
+# 10. APPENDIX: QUICK REFERENCE
+# ============================================================================
+quick_reference:
+  input: "data/raw/annual_reports/*.pdf (66 files)"
+  
+  output: |
+    data/processed/structured/
+    ├── Asian_Paints/
+    │   ├── FY23.json
+    │   ├── FY24.json
+    │   ├── FY25.json
+    │   └── validation_report.json
+    ├── Bajaj_Finance/
+    │   ├── FY23.json
+    │   ├── FY24.json
+    │   ├── FY25.json
+    │   └── validation_report.json
+    └── ... (22 companies)
+  
+  scripts:
+    extraction: "src/structuring/pdf_parser.py"
+    validation: "src/structuring/validation_checkpoint.py"
+  
+  utils_required:
+    - "utils/company_master.py"
+    - "utils/file_helpers.py"
+    - "utils/logging_config.py"
+    - "utils/validation.py"
+  
+  validation_checkpoints:
+    - "File presence (3 years per company)"
+    - "Financial completeness (all required metrics)"
+    - "Accounting equations (balance sheet identity)"
+    - "Section quality (minimum length, pages)"
+    - "Metric ranges (sanity checks)"
+  
+  key_validations:
+    - "Assets ≈ Liabilities + Equity (±1%)"
+    - "All required metrics present and non-null"
+    - "Revenue > 100 Cr (exclude too-small companies)"
+    - "Corporate Overview >= 5000 chars"
+
+# ============================================================================
+# END OF STRUCTURING SPECIFICATION
+# ============================================================================
+
+notes_to_implementer:
+  priority_order:
+    1: "Implement FinancialTableParser (CRITICAL - this was the failure point)"
+    2: "Implement multi-year extraction logic"
+    3: "Implement section extraction with page tracking"
+    4: "Implement validation_checkpoint.py"
+    5: "Test on Asian Paints FY25 (full end-to-end)"
+    6: "Scale to all 5 test companies (15 PDFs)"
+    7: "Add error handling and logging"
+    8: "Scale to all 22 companies (66 PDFs)"
+  
+  critical_reminders:
+    - "Multi-year extraction is MANDATORY - extract FY25, FY24, FY23 from one PDF"
+    - "Validation is PROACTIVE - check before moving to next stage"
+    - "Graceful degradation - save partial results, continue pipeline"
+    - "Page tracking is ESSENTIAL for citations"
+    - "Config-driven > regex matching for reliability"
+  
+  debugging_tips:
+    - "If financial extraction fails, check table header format"
+    - "If sections empty, verify page range config is correct"
+    - "If validation fails, check validation_report.json for details"
+    - "Use extraction_log.json to identify systemic issues"
+
+version_history:
+  v1.0.0: "Initial specification - Phase 1 MVP"
+  last_updated: "2026-01-30"
+  next_review: "After Phase 1 testing complete"

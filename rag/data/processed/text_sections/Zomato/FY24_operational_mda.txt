@@ -1,0 +1,222 @@
+Zomato - FY24
+Management Discussion & Analysis
+================================================================================
+
+
+--- PAGE 38 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+Management discussion and analysis
+Consolidated audited profit and loss account
+INR crore
+Particulars FY24 FY23
+A. Income
+Revenue from operations 12,114 7,079
+Other income 847 682
+Total income 12,961 7,761
+B. Expenses
+Cost of goods sold 2,882 1,395
+Employee benefits expense 1,659 1,465
+Finance costs 72 49
+Depreciation and amortisation expenses 526 437
+Other expenses 7,531 5,429
+Total expenses 12,670 8,775
+Loss before share of profit / (loss) of an associate, exceptional items and tax 291 -1,014
+Share of profit / (loss) of an associate and joint venture 0 -1
+Exceptional items 0 0
+Profit / (loss) before tax 291 -1,015
+Tax expense -60 -44
+Profit / (loss) for the year 351 -971
+35
+
+--- PAGE 39 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+A. Income
+Consolidated revenue from operations increased 71% YoY to INR 12,114 crore in FY24. Revenue growth was
+driven by growth across all four of our key businesses (food delivery, quick commerce, Going-out and B2B
+supplies).
+a) Food delivery revenue from operations grew 40% YoY to INR 6,361 crore in FY24 from INR 4,533 crore in
+FY23, driven by a 23% YoY increase in GOV and expansion in commission take rate. Starting Q2FY24, we
+introduced a platform fee which contributed towards take-rate expansion. Ad income grew faster than
+GOV driven by (i) increase in ad inventory on our platform and, (ii) increase in average ad spends per
+advertiser.
+
+
+(Note: Food delivery revenue as per the financial statements is different from the food delivery Adjusted
+Revenue that we have presented on page 2 and page 13 as that also includes the customer delivery charges
+that we collect on behalf of delivery partners from customers and platform fee paid by the customers in the
+food delivery business (that is not already included in revenue). Adjusted Revenue is a metric tracked by the
+management to analyse the business performance. Refer page 39 for the reconciliation between
+consolidated Adjusted Revenue and revenue from operations.)
+b) Hyperpure revenue more than doubled to INR 3,172 crore (111% YoY growth) in FY24, driven by growth in
+both the core restaurant supplies business and the newer quick commerce opportunity that we started
+tapping into in FY23. On the core restaurant side, growth was driven by increase in unique restaurants
+served by Hyperpure and growth in revenue per restaurant.
+
+
+c) Quick commerce revenue is not comparable between FY23 and FY24 as consolidation of Blinkit
+financials in FY23 is from 10-Aug-22 onwards (transaction closing date). Based on the proforma numbers
+for FY23 presented on page 17 of this annual report, quick commerce Revenue grew 116% YoY from INR
+1,063 crore in FY23 to INR 2,301 crore in FY24 largely driven by the 93% YoY growth in GOV.
+Overall take-rate also increased to 18.5% in FY24 from 16.5% in FY23 driven by all three revenue levers -
+higher commissions, better ad monetization and higher customer delivery charges.
+
+
+d) Going-out business grew 51% YoY to INR 258 crore from INR 171 crore in FY23, largely driven by growth in
+the India dining-out business. Our events and ticketing business is still nascent with a large untapped
+opportunity ahead.
+
+
+For reference, we started reporting ‘Going-out’ as a separate business segment in our financials from
+Q2FY24 onwards. Going-out includes our dining-out business (India + UAE) and our nascent ticketing
+business. We have provided like-to-like prior period numbers for comparison.
+
+
+Other income increased by INR 165 crore to INR 847 crore in FY24 primarily due to increase in treasury
+income. This growth was driven by increase in investable cash balance and increase in overall yields as we
+indexed a higher share of our investments towards debentures and bonds as compared to bank deposits.
+36
+
+--- PAGE 40 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+B. Expenses
+Cost of goods sold (COGS) increased by INR 1,487 crore (107% YoY) to INR 2,882 crore in FY24.
+
+
+COGS primarily relates to the Hyperpure business and grew in line with Hyperpure Revenue growth.
+Hyperpure gross margin improved YoY largely due to better sourcing and growing mix of high margin
+categories. In the core restaurant supply business, we increased the minimum order value threshold below
+which restaurants are not allowed to place orders. This led to churn of smaller unprofitable customers and
+increase in average order value which resulted in better profitability.
+
+
+Employee benefits expenses increased by INR 194 crore (13% YoY), to INR 1,659 crore in FY24. This primarily
+includes salaries, wages, bonuses and share-based compensation paid to our on-roll employees across all
+our businesses. Growth was largely driven by increase in salaries and wages due to increments and increase
+in overall headcount which grew 34% to 8,244 in FY24 from 6,173 in FY23. Share-based payment expense
+remained similar YoY at INR 516 crore in FY24 vis-à-vis INR 505 crore in FY23.
+Finance Costs increased 47% YoY to INR 72 crore in FY24. This primarily includes interest on lease liabilities
+recorded under Ind AS 116 which increased YoY as Blinkit store network scaled to 526 stores by Mar-24 from
+377 stores in Mar-23.
+Depreciation and amortization expense increased by INR 89 crore (20% YoY) to INR 526 crore in FY24. This
+includes (i) depreciation on fixed assets, (ii) depreciation as recorded under Ind AS 116 and (iii) amortization of
+intangible assets. Increase in expense was largely driven by an increase in depreciation charge recorded
+under Ind AS 116 as Blinkit store network scaled. Amortization expense declined YoY as certain Blinkit
+intangibles with 1 year useful life expired in FY23 and had nil corresponding charge in FY24.
+
+
+Other expenses INR crore
+Particulars FY24 FY23
+Delivery and related charges
+ 3,915
+ 2,537
+
+Advertisement and sales promotion
+ 1,432
+ 1,227
+
+IT support services, server and communication cost
+ 485
+ 387
+
+Outsourced support cost
+ 330
+ 297
+
+Payment gateway charges
+ 190
+ 155
+
+Others
+ 1,179
+ 826
+
+Total 7,531 5,429
+Note: Comprises of (i) availability fees paid by Zomato to the delivery partner over and above the customer delivery charge collected on
+behalf of delivery partners in the food delivery business and (ii) delivery partner payouts in the quick commerce business.
+37
+
+--- PAGE 41 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+Delivery and related charges increased 54% YoY in FY24 to INR 3,915 crore. This primarily includes payouts1
+to delivery partners for last mile deliveries across our food delivery and quick commerce operations. It also
+includes the delivery partner support cost and cost of consumables issued to delivery partners at the time of
+onboarding.
+Increase in delivery and related charges was due to (i) increase in food delivery availability fee paid to delivery
+partners as a result of increase in order volumes and increase in average availability fee per order (due to rise
+in proportion of free delivery orders on account of growing adoption of our Gold program) and (ii) increase in
+quick commerce delivery related costs which grew in line with order volume growth. Delivery partner support
+cost and cost of consumables also increased YoY due to increase in overall order volumes and delivery
+partners on the platform. Part of the YoY increase in delivery and related charges is attributable to the
+consolidation of Blinkit financials for the full year in FY24 as compared to FY23 where the consolidation of
+Blinkit financials is from 10-Aug-22 onwards (transaction closing date).
+
+
+Advertisement and sales promotion expenses increased 17% YoY to INR 1,432 crore in FY24. This includes
+platform funded subsidies (to the extent not netted off from revenue), marketing & branding costs, customer
+appeasement costs and refunds across our business operations. Growth was largely driven by increase in
+marketing and branding expenses across food delivery and quick commerce operations as business volumes
+scaled. Customer appeasement cost (including platform funded subsidies) grew YoY to incentivize and retain
+customers. Merchant and customer refunds decreased YoY driven by better service levels. Part of the YoY
+increase in advertising and sales promotion expense is attributable to the consolidation of Blinkit financials
+for the full year in FY24 as compared to FY23 where the consolidation of Blinkit financials is from 10-Aug-22
+onwards (transaction closing date).
+
+
+IT support services, server and communication costs increased 25% YoY to INR 485 crore in FY24. This
+primarily includes software subscription cost, server hire charges and communication costs incurred for our
+consolidated operations. Growth was primarily due to increase in volume of transactions across our
+platforms. Part of the YoY increase in this expense line is attributable to the consolidation of Blinkit
+financials for the full year in FY24 as compared to FY23 where the consolidation of Blinkit financials is from
+10-Aug-22 onwards (transaction closing date).
+
+
+Outsourced support cost increased 11% YoY to INR 330 crore in FY24. This primarily includes cost largely
+related to (i) store related off-roll manpower costs in our quick commerce operations and (ii) call center
+support across our food delivery and quick commerce operations. These costs increased as our off-roll
+manpower costs increased with our store footprint expansion in the quick commerce business. Part of the
+YoY increase in this expense line is attributable to the consolidation of Blinkit financials for the full year in
+FY24 as compared to FY23 where the consolidation of Blinkit financials is from 10-Aug-22 onwards
+(transaction closing date).
+
+
+Payment gateway charges increased 23% YoY to INR 190 crore in FY24 driven by increase in GOV transacted
+across our platforms.
+Others expense increased 43% YoY to INR 1,179 crore in FY24. This primarily includes quick commerce
+warehouse management & associated logistics cost, rental expenses, legal & professional fee, general &
+admin expenses, insurance cost amongst others. Growth was largely driven by increase in warehouse
+management & associated logistics cost and rental expenses as quick commerce operations scaled across
+new and existing cities. Other expenses such as legal & professional fee, G&A expenses, etc. also grew YoY.
+Part of the YoY increase in this expense line is attributable to the consolidation of Blinkit financials for the
+full year in FY24 as compared to FY23 where the consolidation of Blinkit financials is from 10-Aug-22
+onwards (transaction closing date).
+
+Note: 
+Comprises of (i) availability fees paid by Zomato to the delivery partner over and above the customer delivery charge collected on
+behalf of delivery partners in the food delivery business and (ii) delivery partner payouts in the quick commerce business.
+38
+
+--- PAGE 42 ---
+Company Overview | Statutory Reports: MD&A | Financial Statements
+Additional notes: Adjusted Revenue and Adjusted EBITDA reconciliation
+INR crore
+Adjusted Revenue FY24 FY23
+Revenue from operations 12,114 7,079
+Add: Customer delivery charges 1,348 1,614
+Add: Platform fee paid in the food delivery business (that is not already
+83 -
+included in revenue)
+Adjusted Revenue 13,545 8,693
+Adjusted EBITDA FY24 FY23
+Adjusted EBITDA 372 -783
+Add: Other income 847 682
+Add: Rental paid pertaining to ‘Ind AS 116 leases’ 185 78
+Less: Depreciation & amortization expense 526 437
+Less: Finance cost 72 49
+Less: ESOP expense 515 506
+Less: Tax Expense -60 -44
+Profit / (loss) for the period 351 -971
+Note: Up until Q1FY23, Adjusted EBITDA did not include the rental expenses on certain leases that are required to be
+capitalised as per Indian Accounting Standard 116 (Ind AS 116). From Q2FY23 onwards, we have included the actual rent
+paid for the period under such leases in the Adjusted EBITDA computation to reflect our cash profit / loss more
+appropriately.
+39

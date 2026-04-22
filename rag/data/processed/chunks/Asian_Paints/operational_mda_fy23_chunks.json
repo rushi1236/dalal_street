@@ -1,0 +1,2439 @@
+{
+  "metadata": {
+    "company": "Asian_Paints",
+    "year": "FY23",
+    "section": "operational_mda",
+    "total_chunks": 54,
+    "chunk_date": "2026-03-09T18:34:46.841938"
+  },
+  "chunks": [
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_001",
+      "text": "Asian Paints - FY23\nManagement Discussion & Analysis\n================================================================================",
+      "pages": [],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_002",
+      "text": "--- PAGE 65 ---\nAsian Paints Limited\n127\nManagement Discussion\n& Analysis\nMacro-economic landscape\nThe year 2022 proved to be a tumultuous period OUTLOOK\nfor the global economy. Since the beginning of\nThe year 2023 has continued to see bouts of\nthe year, there were a lot of growing voices about\nuncertainty that have tested the growth conditions\nthe deteriorating situation in Ukraine, but the\nacross the world. Headline inflation continues to\nbeginning of the conflict took all by surprise. While\nremain elevated, exceeding the comfort zone of\nthe loss of human life and the sufferings it induced\nthe monetary authorities and it would result in\nis undeniably unfathomable, its impact on the\ncontinued uncertainties in the financial markets\noverall global economy was also profound.\nand a carry-on impact on the economic conditions.\nThe surge in inflation witnessed across These interdependencies were clearly at play",
+      "pages": [
+        65
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_003",
+      "text": "overall global economy was also profound.\nand a carry-on impact on the economic conditions.\nThe surge in inflation witnessed across These interdependencies were clearly at play\ncommodities in the aftermath of the conflict, during the recent upheaval in the banking sector\nadded to the already elevated inflationary concerns in the US and Europe. While the turmoil appears to\nacross economies grappling with the fractured be contained for now, risk indicators continue to\nremain a matter of concern.\nsupply chain networks resulting from the COVID\nfallout. This led to unprecedented, synchronised\nMulti-lateral agencies have already cautioned\nincreases in policy rates across all major economies\nabout the slowdown in global growth with geo-\nwhich not just resulted in monetary policy political tensions adding another layer of ambiguity\ntightening across the emerging economies but\nto the existing uncertainties. Amidst these\nalso led to significant forex reserve challenges in",
+      "pages": [
+        65
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_004",
+      "text": "tightening across the emerging economies but\nto the existing uncertainties. Amidst these\nalso led to significant forex reserve challenges in\nuncertainties, the Indian economy is expected to\nmany economies, ultimately impacting the business\nbe an oasis of stability, offering continued growth\nconditions across many markets.\nmomentum. While this momentum may not be\nentirely impervious to global developments, The Indian economy, too, encountered headwinds\ndomestic anchors are firmly in place to propel the\nduring the year. Following the sharp rebound\neconomy forward. Businesses, across geographies,\nin domestic economic activity during the\nwould need to be vigilant and exhibit flexibility,\nprevious financial year, FY 2022-23 was a year\nworking with dynamic operating models to adapt\nof normalisation with demand in many sectors\nto the evolving conditions while simultaneously\ngradually moderated, yet remaining robust. Global\nbuilding resiliency in their business models to",
+      "pages": [
+        65
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_005",
+      "text": "of normalisation with demand in many sectors\nto the evolving conditions while simultaneously\ngradually moderated, yet remaining robust. Global\nbuilding resiliency in their business models to\nrisk aversion on the back of the rapid rate increases\nensure sustained performance.\nby the developed economy meant persistent\npressure on the exchange rate, adversely\nimpacting import-dependent businesses such as\nours. Simultaneously, the Reserve Bank of India\ntightened the monetary policy to counteract the\nsticky inflation in the economy. Consequently,\nthe Indian economic growth was expected to be\nlower - at about 6.8% to 7% mark for FY 2022-23,\nas compared to 9% registered for the previous\nfiscal year. However, in a year which saw growth\ndecelerating across the world with recessionary\nexpectations building up, the Indian economy\nstill exhibited resilience, underpinned by robust\ndomestic consumption demand and well supported\nby the Government's push on infrastructure build-",
+      "pages": [
+        65
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_006",
+      "text": "expectations building up, the Indian economy\nstill exhibited resilience, underpinned by robust\ndomestic consumption demand and well supported\nby the Government's push on infrastructure build-\nup in various parts of the economy.\n126\n32-2202\ntropeR\nlaunnA\ndetargetnI\nOverview\nESG\ncommitments\nFundamentals\nStrengthening\nour\ncapitals\nStatutory\nreports\nFinancial\nstatements",
+      "pages": [
+        65
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_007",
+      "text": "--- PAGE 66 ---\nAsian Paints Limited\nManagement Discussion & Analysis 129\nBusiness Segment Review\nDECORATIVE BUSINESS IN INDIA Putting the consumer at the core Government spending categories. The growth has been led\nby the acceptance of Asian Paints as a trustworthy brand\nFY 2022-23 started with very positive consumer\nof our strategy, we ensured the not just in the Paints category but in allied categories\nsentiments for the decorative business. Quarter 1 this\nyear was in all comparisons the first normal quarter availability of products across towns of Waterproofing and Construction chemicals as well,\nwith large gains coming in the Admixtures, Repair and\nafter almost two years as the environment headed to\nand channels, giving spurt to the\nFlooring categories. Innovation through offering an end-\nnormalisation post the pandemic in the context of the\nmajor COVID waves behind us. demand of premium products across to-end service model for large project customers is a clear",
+      "pages": [
+        66
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_008",
+      "text": "normalisation post the pandemic in the context of the\nmajor COVID waves behind us. demand of premium products across to-end service model for large project customers is a clear\ndifferentiator for us in the market.\nWe were well-prepared for the surge in demand with the barriers of rural and urban.\nour distribution infrastructure and supply chain ready Décor and consumer services\nto address this demand most efficiently. We deployed product - SmartCare Hydroloc, in the waterproofing\nAsian Paints is committed to becoming the largest\nall enablers in servicing the consumers with the best- segment. And we further added to the repertoire with\nintegrated home décor brand in India. We intend to achieve\nin-class products and collaborated very closely with the successful introduction of SmartCare Hyroloc Xtreme\nthis by building an enviable digital presence through the\nour influencers. However, the season demand which is which takes performance to the next level. At the entry-",
+      "pages": [
+        66
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_009",
+      "text": "this by building an enviable digital presence through the\nour influencers. However, the season demand which is which takes performance to the next level. At the entry-\ntypically centred in the third quarter of the financial year, level exterior emulsions space, we launched Ace Power+ website and social media, creating unmatched consumer engine, www.beautifulhomes.com, underwent a\nwas impacted by an early Diwali and extended monsoons which offers unprecedented shade retention properties access through the stores and creating an unparalleled span refresh to become India’s leading destination for\nthroughout large parts of the country. A comforting factor leading to consumer joy for many years. We also launched of décor products & services across categories. home décor enthusiasts and design professionals for",
+      "pages": [
+        66
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_010",
+      "text": "has been the good comeback in overall demand conditions a PU-based wood finishes product – Purafin, at an At the heart of the digital experience for décor are home décor inspiration, design services and products.\nas we ended the financial year, with demand in both – the extremely attractive price point. This will present an inspirational content, engagement and good design The brand continued to build and nurture the largest\nurban as well as the rural markets, picking up. opportunity for consumers to upgrade to a PU-based finish curation to build a new-age home décor brand that is active community of décor enthusiasts and design\nprofessionals through relevant content, community\nfor wood surfaces at a very reasonable price. tasteful, approachable and trustworthy. The digital décor\nOverall, for the year, we maintained the exceptional\ninteraction and displays at exhibitions and events.",
+      "pages": [
+        66
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_011",
+      "text": "Overall, for the year, we maintained the exceptional\ninteraction and displays at exhibitions and events.\nmomentum of the last few years and delivered a robust We were able to create a new paradigm of influencer\nvolume growth of 14% and a value growth of 20%, strongly relationships. The impetus was on physical reach-outs Our network of Beautiful Homes Stores, now spread\nreinforcing our leadership position. with our product stories given the last two years of the across 31 cities, continued to expand further providing\nthe best-in-class consumer experience through expert\npandemic. Strategically, we went to T3 and T4 towns\nDuring the year, we made significant efforts to reach\nconsultation, 3D visualisation, endless customisation\nto partner with new painters and contractors. Product out to new consumers on a massive scale. Putting the\nand true one-stop shop for décor, enabled by cutting-\npropositions bringing delight to customers was the core",
+      "pages": [
+        66
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_012",
+      "text": "and true one-stop shop for décor, enabled by cutting-\npropositions bringing delight to customers was the core\nconsumer at the core of our strategy, we ensured the\nedge technology and the best physical store elements.\nmessage aptly delivered through these reach-outs and this\navailability of products across towns and channels, giving\nA new addition to the décor retailing portfolio was the\nled to significant penetration of our premium and luxury a spurt to the demand for premium products across\nranges of products.\nthe barriers of rural and urban. We brought delight to\nconsumers with a range of new product launches and For the last two decades, every year, we collaborate with\nofferings. For the discerning customer, we launched experts from a range of creative disciplines - architecture,\nthe Royale Glitz Ultra Matt which provides a luxurious art, interiors, fashion, sociology, media and FMCG, to",
+      "pages": [
+        66
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_013",
+      "text": "the Royale Glitz Ultra Matt which provides a luxurious art, interiors, fashion, sociology, media and FMCG, to\ndead matt look. The entire Royale Glitz range now also put together ColourNext, a comprehensive forecast\ntalks about a crack-free performance in interiors for the of design directions in colours, materials, textures and At the heart of the digital\nvery first time in the industry. We continued to see the finishes that are relevant to the world. ColourNext 2023\nexperience for décor is\ntremendous response to our pathbreaking innovative forecast captures the spirit of 2023 about building a better\nfuture, embracing our past and present and creating with inspirational content, engagement\njoy, hope and intention. The colour of the year 'Silver\nand good design curation to build\nEscapade' encapsulates the optimism with which we are\ngoing forward. The sentiment is reflected in the four a new-age home décor brand",
+      "pages": [
+        66
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_014",
+      "text": "and good design curation to build\nEscapade' encapsulates the optimism with which we are\ngoing forward. The sentiment is reflected in the four a new-age home décor brand\nforecast design directions for 2023 - Gothlicious, Shroom, that is tasteful, approachable and\nEdge of the Forest and Sleep Sense, the stories addressing\nsociocultural topics ranging from how we express trustworthy.\nourselves to a newfound urgency for wellness and forming\ndeeper connections with others and the world around us.\nRoyale Glitz Ace Power+ SmartCare\nUltra Matt Hydroloc Even in the Projects and Large Business Users market\nXtreme segment, we made impressive inroads especially\nwith gains coming from the Builders, Industries and\nAsian Paints Beautiful Homes\n128\n32-2202\ntropeR\nlaunnA\ndetargetnI\nOverview\nESG\ncommitments\nFundamentals\nStrengthening\nour\ncapitals\nStatutory\nreports\nFinancial\nstatements",
+      "pages": [
+        66
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_015",
+      "text": "--- PAGE 67 ---\nAsian Paints Limited\nManagement Discussion & Analysis 131\nfranchise-owned stores of White Teak, to rapidly expand a sharp focus on a delightful consumer experience\nthe reach of the premium lights offering. led by designing and execution excellence as its\nkey differentiator.\nWe continued to augment our décor offerings for our\ndécor conscious customers expanding into newer décor Focusing on our core mantra of providing customers\ncategories and increasing the width of our offering. Our with a hassle-free and reliable painting solution, our Safe\nofferings now include products in furniture, furnishing, Painting Service and Trusted Contractor Service, gained\nlights, rugs, modular kitchens, bath solutions, wooden further momentum with a presence in more than 600\nflooring & tiles, home automation and UPVC windows. towns, addressing lakhs of customers. We are committed",
+      "pages": [
+        67
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_016",
+      "text": "flooring & tiles, home automation and UPVC windows. towns, addressing lakhs of customers. We are committed\nWe continued to expand our offering in furnishings to both, elevating our service levels as well as expand the\nfabrics and came out with award-winning collection which reach of the service so that every Indian has access to a\nhelped us become one of the leading players in the Indian world-class painting service. Our newly launched Platinum\nfurnishing fabric industry. We also launched an exciting tier of service also received a warm response from\nrange in bedding and rugs to further deepen our home customers. The Trusted Contractor Service has also scaled\ndécor offerings and leverage our design expertise across up in an extremely strong manner across geographies and the excitement. Metal carcass and waterproof options\ncategories. In the new businesses of Lights through the now provides a strong bridge with our trained contractors for kitchens are also under development enabling an",
+      "pages": [
+        67
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_017",
+      "text": "categories. In the new businesses of Lights through the now provides a strong bridge with our trained contractors for kitchens are also under development enabling an\nWhite Teak brand, we added a host of new offerings while providing consumers with budget-friendly options. enhanced offering for consumers. Expansion and gains in\nproviding unmatched design and differentiation to the depth at Beautiful Homes Stores and with the Beautiful\ncustomers. We also launched customisation services to KITCHEN BUSINESS Home Services are expected to be drivers for the year Business performance\ngive unique and elevated experiences to the customers as ahead. We are also formidable players in the residential\nSleek International Pvt. Ltd. (Sleek), our 100% subsidiary, is The business grew well during the year, leveraging the\nper their imaginations. We forayed into the architectural builder markets of Mumbai and Pune.",
+      "pages": [
+        67
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_018",
+      "text": "per their imaginations. We forayed into the architectural builder markets of Mumbai and Pune.\npresent in both the Kitchen Components as well as the Full network and product expansion initiatives undertaken in\nlights category with the launch of an extensive range of\nModular Kitchen Solutions segments. Under the Kitchen The Kitchen Components business grew at 9.5%. The the past to clock sales of ₹ 406 Crores at a growth of 15%.\narchitectural lights catering to the needs for both indoor\nComponents segment, we sell our range of Kitchen segment saw price fluctuations in the year, especially The agenda of premiumisation was taken ahead with the\nand outdoor range. We continued our focus and drive on\nHardware, Kitchen Accessories and Kitchen Appliances with the contribution of imported components being new-to-industry CANVAS range of products apart from\nestablishing the Weatherseal uPVC windows brand with",
+      "pages": [
+        67
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_019",
+      "text": "establishing the Weatherseal uPVC windows brand with\nthrough the B2B channel. Under the Full Modular Solutions high. We continued to expand our network and product Neo control thermostat, Neo range of Smart Water Closets\nmore than 50 stores expansion with a pan-India footprint.\nsegment, we undertake design-to-execution of full offerings in the year. In the coming year, value engineering and Pneumatic cisterns. Products under CANVAS come\nBeautiful Homes Service, the flagship interior design kitchens and wardrobes through a strong network of in components, the addition of new products and addition with one-of-its-kind Lotus 25 hydrophobic technology that\nservice, continued to grow in strength with a sharp franchisee-owned Sleek showrooms across the country. of new categories of furniture components will aid in provides a long-term warranty from scaling due to hard",
+      "pages": [
+        67
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_020",
+      "text": "focus on building a strong technological backbone and Our luxury kitchen options range across technical, material range expansion. New products like sliding and profiles water on the CP fittings. The business also moved ahead\non-ground execution capability, to bring every “Dream and design superiority and enable the inclusion of a wide also have scope for further expansion in reach across the with the launch of concept bathrooms under BESPOKE\nHome” alive. The service continued to work on bringing variety of options for all consumer groups. Beautiful country. Apart from indigenisation, we are also developing – which offers themes and designs for a full bathroom\nHome Stores and Services have also begun to add to the special coatings that provide value-for-money offerings solution as a service to customers in select cities. This has",
+      "pages": [
+        67
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_021",
+      "text": "Home Stores and Services have also begun to add to the special coatings that provide value-for-money offerings solution as a service to customers in select cities. This has\nbusiness. We also have a dedicated projects channel to in components. The distribution structure and logistical helped us not only access consumers seeking design and\nprovide Full Modular Solutions for new constructions, tie-ups for kitchens, especially components have been décor options but also tie in with influencing retailers.\nespecially residential housing. revamped to lower costs. With an enhanced offering, We were also able to reach out to the Architect and\ngreater reach and working with influencers the promise designer fraternity with our offerings and have received\nBusiness performance for the FY 2023-24 is strong and exciting. appreciation for the products, services and after-sales\nservice. Plumber training and knowledge building have\nDuring FY 2022-23, Sleek clocked revenue growth of",
+      "pages": [
+        67
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_022",
+      "text": "service. Plumber training and knowledge building have\nDuring FY 2022-23, Sleek clocked revenue growth of\n6.3% to register sales of D 425.5 Crores, driven by growth BATH FITTINGS AND SANITARYWARE been key touchpoint in the year with accreditation-led\ntraining. Enhancing access with influencers will continue\nin the modular solutions segment led by the exclusive Asian Paints entered the competitive Bath business by\nto be the driver for FY 2023-24 as we seek to build our\nSleek stores for Kitchen and Wardrobes. Beautiful Home acquiring the front-end business of Ess Ess in FY 2014-15.\nstrength in the retail channel. The business continues\nstores added in contribution. Fitted furniture launched Over the years, we have expanded our network as well\nto work on various product development initiatives\nexclusively for Beautiful Home Services has seen initial as product range, particularly the sanitaryware and\nfor the future, further enhancing its capability to offer",
+      "pages": [
+        67
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_023",
+      "text": "exclusively for Beautiful Home Services has seen initial as product range, particularly the sanitaryware and\nfor the future, further enhancing its capability to offer\nlaunch success in the year. With over 270 stores, the kitchen sinks’ range to further leverage our network and\ncontemporary, innovative and differentiated solutions, reach is unparalleled in providing access and service presence in the Chrome-plated (CP) fittings market. We\ncatering to a wide spectrum of consumer preferences.\nexcellence to our consumers. Luxury kitchens contributed are committed to creating a new world of bath products\nThe business continued to make a strong impact in the\nto about one-third of the value sale strengthening Sleek’s and solutions, where the consumer can actively look\nProjects segment during the year. We are now working\nbrand positioning as a premium player in the market. at solutions and customised offerings to meet varied\nwith prominent builders and construction companies",
+      "pages": [
+        67
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_024",
+      "text": "brand positioning as a premium player in the market. at solutions and customised offerings to meet varied\nwith prominent builders and construction companies\nIn the Wardrobes category, the launch of the premium functional, design and décor needs.\nand also catering to government infrastructure orders\ncollection under the label 'Crest' was received well.\nat an enhanced scale. The network expansion drive\nWalk-in wardrobes and new finishes and shutter options\nalso continued right through the year, with increased\nkept the offering contemporary and continue to sustain\n130\n32-2202\ntropeR\nlaunnA\ndetargetnI\nOverview\nESG\ncommitments\nFundamentals\nStrengthening\nour\ncapitals\nStatutory\nreports\nFinancial\nstatements\nAsian Paints Limited",
+      "pages": [
+        67
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_025",
+      "text": "--- PAGE 68 ---\nAsian Paints Limited\nManagement Discussion & Analysis 133\nrepresentation in large cities as well as next-tier towns. All of the Asian Paints factories have adopted the\nContinuing with service excellence as focus, we ensured TRACC Manufacturing Excellence programme which\nthat technicians provided prompt and reliable post-sales builds excellence on various pillars - Teamwork, Visual\nsupport, strengthening our offering to consumers. We Management, 5S, Focused Improvement, Asset Care,\nhave placed significant focus on operational performance Autonomous Maintenance, Quality and Safety, with\nand thus concentrated on productivity enhancement strong bottom-up engagement of the entire teams. Your\nthrough automation, mechanisation and training at our Company is focused on creating a sustained capability to\nmanufacturing plant in Baddi. The distribution structure manufacture products with the highest quality standards",
+      "pages": [
+        68
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_026",
+      "text": "manufacturing plant in Baddi. The distribution structure manufacture products with the highest quality standards\nhas also been revamped to lower the costs of distribution. along with optimal resource utilisation and through\nThis helped the business reduce costs significantly and, the empowerment of teams on the shopfloor. Further,\nalong with the efficiencies of scale, enabled the business a curated “Manufacturing Excellence” programme was\nto ensure gross margins and also deliver overall profits also launched for our contract manufacturing partners.\nfor the year. Work on setting up a second manufacturing Maturity on Manufacturing 4.0 for your factories\nfacility for both the Kitchen and Bath businesses is near continued to scale up further. Real value creation\ncomplete and will be commissioned in FY 2023-24. through data analytics by integrating IOT data with\nother contextual data led to the creation of higher-order\nEmployee event at UAE\nSupply chain",
+      "pages": [
+        68
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_027",
+      "text": "complete and will be commissioned in FY 2023-24. through data analytics by integrating IOT data with\nother contextual data led to the creation of higher-order\nEmployee event at UAE\nSupply chain\npredictive analytics models in manufacturing. These have\nDuring the year, Supply Chain networks across the world not only optimised manufacturing costs but also enabled\ncontinued to experience volatility and uncertainty. While optimisation of resources ranging from raw materials to\non the one hand, most value chains recovered from the energy to manpower and unlocking of capacity through INTERNATIONAL OPERATIONS through the remaining half. Although IMF announced\ndisruption created by the COVID-19 pandemic, on the enhanced throughputs. bail-out packages for Sri Lanka, Bangladesh and Egypt,\nOutside India, Asian Paints has operations in 14 countries\nother hand, uncertainty crept in on two counts – the armed with strict conditions, these countries continued to",
+      "pages": [
+        68
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_028",
+      "text": "Outside India, Asian Paints has operations in 14 countries\nother hand, uncertainty crept in on two counts – the armed with strict conditions, these countries continued to\nRelentless focus on the safety of our assets, employees across four regions of the world – Asia (South Asia and\nconflict in Europe and China’s continued stance of zero face economic challenges. Ethiopia, which has been\nand partners operating at our manufacturing sites Indonesia), the Middle East, Africa and the South Pacific.\ntolerance towards COVID-19, with the relaxation of this experiencing US dollar shortages for many years now,\nhas made us reach greater heights on our journey of Our products and services are sold under seven corporate\nstringent stance only towards the end of the year. continued to reel under the same pressure and this\nbehaviour-based safety. Ankleshwar plant has reached brands, namely Asian Paints, SCIB Paints, Apco Coatings,\nimpacted the scale of our operations significantly.",
+      "pages": [
+        68
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_029",
+      "text": "behaviour-based safety. Ankleshwar plant has reached brands, namely Asian Paints, SCIB Paints, Apco Coatings,\nimpacted the scale of our operations significantly.\nUncertainties around these actions impacted the the Generative Stage in Behaviour Based Safety – the Asian Paints Berger, Taubmans, Asian Paints Causeway\nproduction of speciality chemicals, especially in Germany highest maturity level awarded by British Safety Council. and Kadisco Asian Paints. The Group continues to focus on\nBusiness performance\n– a major manufacturing hub. This led to two contrarian Five of our other plants are at Proactive stage and two increasing its presence in high-growth emerging markets,\nscenarios - manufacturing cost escalation and at the same of our newer plants are already at Calculative stage. especially in Asia and Africa. With high inflation, US Dollar shortages and record",
+      "pages": [
+        68
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_030",
+      "text": "scenarios - manufacturing cost escalation and at the same of our newer plants are already at Calculative stage. especially in Asia and Africa. With high inflation, US Dollar shortages and record\ntime softening of demand, especially with China still under Further, three of your Company's plants viz. Khandala, interest rate hikes, a series of price increases were pushed\nstringent restrictions. After the initial spike in commodity Kasna and Patancheru received the 'Sword of Honour' as Operating environment through all markets to ensure margins are not significantly\nprices, most raw material prices saw a softening trend, recognition for reaching the pinnacle of health, safety and During FY 2022-23, the COVID-related restrictions were impacted. At the same time, working capital management\nwith most bottoming out in the third quarter. We actively environment management. completely lifted across all economies that we operate and overhead cost optimisation initiatives were at the",
+      "pages": [
+        68
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_031",
+      "text": "with most bottoming out in the third quarter. We actively environment management. completely lifted across all economies that we operate and overhead cost optimisation initiatives were at the\ncollaborated with all key suppliers through strategic in. This allowed for global travel to resume assisting forefront of all our Units to tackle the difficult conditions.\nalignments undertaking multi-pronged actions to address in better collaboration across group entities. At the Across markets, our strategy was to capture new network\nthe challenges and yet deliver the reliability of service in same time, businesses had to face multiple headwinds, counters, enrol new contractors and improve consumer\nthe market to exacting standards. These actions resulted the most significant being the continued inflationary mind share. Growth in premium-luxury products played a",
+      "pages": [
+        68
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_032",
+      "text": "the market to exacting standards. These actions resulted the most significant being the continued inflationary mind share. Growth in premium-luxury products played a\nin operating the manufacturing processes with the least environment which impacted not only the procurement pivotal role and enabled deeper shop-shares in existing\nhindrances and ensured a steady supply of products in of raw material and packing material but also all other critical and competitive retailers. We also continued\nthe market. operating costs. Interest rates increases to record highs in our focus on product value propositions and worked\nFrom a demand servicing perspective, your company many of the economies that we operate in and the broad- on launching/revamping products across markets,\ncontinued to deploy cutting-edge technologies that range strength of the USD against all emerging economy ensuring better quality and comprehensive offerings to",
+      "pages": [
+        68
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_033",
+      "text": "continued to deploy cutting-edge technologies that range strength of the USD against all emerging economy ensuring better quality and comprehensive offerings to\ncontinuously optimise the supply chain parameters and currencies, especially in key markets of Egypt, Sri Lanka consumers. The waterproofing category continued to\nservicing. As the Company scaled into adjacent products, a and Bangladesh, further impacted the business conditions. expand well, ramping up our presence in a short duration\nsegmented supply chain has been created that is tuned to Sri Lanka experienced its worst economic crisis with an with a spurt of new product launches and activations\naddress the nuances of specific product streams. This year acute shortage of essential goods, severe power cuts, and intensive contractor and retailer training, drawing",
+      "pages": [
+        68
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_034",
+      "text": "address the nuances of specific product streams. This year acute shortage of essential goods, severe power cuts, and intensive contractor and retailer training, drawing\nwe delivered the highest-ever ‘Day Zero’ service levels in high inflation, and political unrest. A series of fiscal and lessons and synergy from your Company's well-established\nan ever-expanding distribution network covering dealers, non-fiscal measures were undertaken by the Sri Lanka waterproofing portfolio in India. The Safe Painting Service,\ndistributors and direct-to-site deliveries. Emerging government to ensure confidence build-up and funding rolled out in FY 2020-21 across most of the geographies\nlogistics ecosystems including multi-modal shipment support from International Monetary Fund (IMF). During continued to do well. Décor and painting solutions",
+      "pages": [
+        68
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_035",
+      "text": "logistics ecosystems including multi-modal shipment support from International Monetary Fund (IMF). During continued to do well. Décor and painting solutions\nroutes were leveraged on identified lanes which not only the year, the Egyptian Pound depreciated by close to 66% offered under this umbrella have been well-appreciated,\noptimised costs but were also carbon positive. and even the Bangladesh Taka depreciated significantly in revolutionised customer experiences and have helped us\ncreate a strong differentiator vis-à-vis competition.\nthe first half and remained in a secular depreciating trend\n132\n32-2202\ntropeR\nlaunnA\ndetargetnI\nOverview\nESG\ncommitments\nFundamentals\nStrengthening\nour\ncapitals\nStatutory\nreports\nFinancial\nstatements",
+      "pages": [
+        68
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_036",
+      "text": "--- PAGE 69 ---\nAsian Paints Limited\nManagement Discussion & Analysis 135\nundertaken along with Contractors and other influencers. INDUSTRIAL BUSINESS IN INDIA\nYour Company continues to evaluate all opportunities to\nAsian Paints operates in the Industrial Coatings segment\noptimise its presence in the large, though fragmented\nthrough two 50:50 JVs with PPG Industries Inc. USA – PPG\npaint market in Indonesia.\nAsian Paints Pvt. Ltd. (PPG-AP) and Asian Paints PPG Pvt.\nAfrica: In Egypt, US Dollar shortages impacted operations Ltd. (AP-PPG). Of the total industrial paint demand, about\nand a series of price increases were undertaken in line two-thirds come from the automotive sector.\nwith competition enabling a lesser dent in margins. The Automotive, industrial, refinish, packaging and\ninstitutional segment was an area of focused effort and we marine coatings\nwere able to take our engagement with major institutional\nPPG-AP, the 50:50 JV of the Company with PPG Industries",
+      "pages": [
+        69
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_037",
+      "text": "institutional segment was an area of focused effort and we marine coatings\nwere able to take our engagement with major institutional\nPPG-AP, the 50:50 JV of the Company with PPG Industries\ncustomers to a higher level across the paint, waterproofing\nInc., USA, is one of the largest industrial coatings\n& construction chemicals range. We were also able to\nsuppliers in India, manufacturing and trading in paints,\ngrow our Safe Painting Service offering, providing a good\ncoatings and adhesives and sealants for automotive\nSpectra launch at Asian Paints Causeway, Lanka opportunity for delivering more innovative products\nOriginal Equipment Manufacturers (OEMs), industrial\nto customers and enhancing the brand image. On the\nsegments, automotive refinish segment, packaging and\nAsia (South Asia and Indonesia): Nepal, one of our larger profitability front, there were continued challenges due to\nmarine segments.",
+      "pages": [
+        69
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_038",
+      "text": "segments, automotive refinish segment, packaging and\nAsia (South Asia and Indonesia): Nepal, one of our larger profitability front, there were continued challenges due to\nmarine segments.\ninternational units, had a strong first half but were later intense competitive pressures and inflationary conditions.\nimpacted by uncertainties around elections and lack of Operating environment\nThe Ethiopia market showed signs of recovery after the\nliquidity. Strong work in the Luxury category and working signing of the peace agreement amongst the warring With the easing out of Semiconductor shortages,\ncapital management led to overall good growth on key\nfactions in the civil unrest. While the local US Dollar Automotive OEMs ramped up production and registered\nbusiness indicators. Nepal continued to take large strides\nshortage played a dampener in fulfilling overall market an increase in builds of over 25%. Even the two-wheeler\nin the CP fittings and Sanitaryware business by further",
+      "pages": [
+        69
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_039",
+      "text": "shortage played a dampener in fulfilling overall market an increase in builds of over 25%. Even the two-wheeler\nin the CP fittings and Sanitaryware business by further\ndemand across segments, the business delivered industry registered a 10% growth in annual builds. The\ngrowing the Asian Paints Bathsense brand and gaining\nrespectable performance maintaining focus on the key Electric vehicle space saw a lot of investment activity\nshare from long-established players. Your Company\nstrategic priorities set for the year. from the OEMs well-supported by the Production\ncommissioned its manufacturing facility in Nepal for these\nLinked Incentive (PLI) scheme for the Automobile and\nproducts in June 2022 improving its ability to service the\nMiddle East: The Middle East region was untouched by Auto Component Industry which came into effect at the\nlocal demand. Linde New Gasification Plant Project at Kattuppalli Chennai",
+      "pages": [
+        69
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_040",
+      "text": "Middle East: The Middle East region was untouched by Auto Component Industry which came into effect at the\nlocal demand. Linde New Gasification Plant Project at Kattuppalli Chennai\nthe currency issues inflicting other markets and supported beginning of the financial year. by Asian Paints PPG (Contractor - L&T Energy Hydrocarbon)\nBangladesh too did well on the top line front, scaling up the overall international portfolio positively. While the\nthe Safe Painting Service brand by working with large and inflation was high, the units in the Middle East were able Business performance\nmedium-sized painting contractors as well as ramping to take adequate price increases protecting margins. Cash\nPPG-AP registered double-digit growth in terms of\nup our presence in the Projects segment. The second flow issues though, have been a cause of concern across\nrevenue across segments along with good improvement",
+      "pages": [
+        69
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_041",
+      "text": "up our presence in the Projects segment. The second flow issues though, have been a cause of concern across\nrevenue across segments along with good improvement\nmanufacturing plant in the country with an initial capacity various customer categories in the market which required\nin profitability. The first half of the year witnessed steep\nof 25,000 KL/annum was commissioned and scaled up focused efforts to handle the ensuing pressure. Business in\nraw material inflation while the second half saw some\nduring the year. Profitability remained a challenge through waterproofing & construction chemicals continued to see\nof this pressure abetting. Currency depreciation further\nthe year on the back of high inflation and interest costs. good expansion, with a large number of products being\nadded pressure on the bottom line. Price increases\nlaunched in both retail as well as institutional segments.",
+      "pages": [
+        69
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_042",
+      "text": "added pressure on the bottom line. Price increases\nlaunched in both retail as well as institutional segments.\nYour Company took unprecedented measures to counter across businesses supported the topline growth as well\nFurther, investments have been made in engaging\nthe impact of runaway inflation experienced in Sri Lanka as improvement in margins. Innovation in formulation,\nwith contractors and consultants to create a long-term\nas a result of the economic and political turmoil in the sourcing efficiency and other cost optimisation efforts\npartnership. The Protective Coating and Project business\nisland country, taking steep price increases and sharply helped further in improving profitability. PPG-AP\nsegment also performed well in the UAE. The Oman\noptimising overhead expenses to protect resources. continued to focus on its R&D capabilities to innovate,\nunit grew steadily throughout the year with gains in the",
+      "pages": [
+        69
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_043",
+      "text": "optimising overhead expenses to protect resources. continued to focus on its R&D capabilities to innovate,\nunit grew steadily throughout the year with gains in the\nDespite these external challenges, the unit continued to leverage technological support from both its parents,\nPremium-Luxury category. And while retail business was\nwork on its strategic focus areas, pushing its reach in the PPG Industries Inc. USA and Asian Paints, and provide a\na bit slow in Bahrain, significant gains were made in the\npremium and luxury emulsions and the waterproofing and differentiated value proposition to its customers.\nProjects segment in the country supporting performance.\nconstruction chemicals space and delivered a much better\nNon-auto industrial coatings\nthan expected performance on profitability.\nSouth Pacific: Operations in South Pacific continued AP-PPG, the second 50:50 JV of the Company with PPG",
+      "pages": [
+        69
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_044",
+      "text": "Non-auto industrial coatings\nthan expected performance on profitability.\nSouth Pacific: Operations in South Pacific continued AP-PPG, the second 50:50 JV of the Company with PPG\nWe continued to expand our product portfolio in the to be impacted by natural calamities. However, our unit\nIndustries Inc. USA, serves the non-auto industrial coatings\nIndonesian market – a market which your Company continued to grow amidst the challenges and aided by\nmarket of India operating in protective coatings, powder\nentered about seven years back through a greenfield set- recovery in the tourism sector. Continuous price increases\ncoatings, floor coatings and road markings segments,\nup. Presence in the ‘Value for Money’ segment remained were undertaken to take care of unprecedented inflation.\ncatering to customers in the infrastructure, oil, gas and\nour core focus area with a series of engagement activities\nchemical, power, construction and white goods sectors,\namong others.\n134\n32-2202\ntropeR\nlaunnA",
+      "pages": [
+        69
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_045",
+      "text": "our core focus area with a series of engagement activities\nchemical, power, construction and white goods sectors,\namong others.\n134\n32-2202\ntropeR\nlaunnA\ndetargetnI\nOverview\nESG\ncommitments\nFundamentals\nStrengthening\nour\ncapitals\nStatutory\nreports\nFinancial\nstatements",
+      "pages": [
+        69
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_046",
+      "text": "--- PAGE 70 ---\nAsian Paints Limited\n137\nManagement Discussion & Analysis\nOperating environment Internal control systems and\nThe government’s thrust on capital expenditure their adequacy\nparticularly in infrastructure and renewable energy sectors\nled to strong growth in demand for Industrial Coatings. The Company has designed and implemented detective control to automated preventive controls. The updated during the year and is available on the Company’s\nProduction Linked Incentive (PLI) schemes and China plus robust internal control systems in line with Company has a strong compliance management system website. The risk-based internal audit plan covering\none strategy opted by global manufacturers supported the nature, size, geographical spread and to monitor the compliance status online and to update key business processes and establishments is approved",
+      "pages": [
+        70
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_047",
+      "text": "capital investments. Manufacturing activity, though, complexities of business operations. Internal compliance requirements with the latest changes in by the Audit Committee. This Committee periodically\nremained subdued throughout the year with inflationary control policies and procedures are designed statutes and business operations. The Company has laid reviews the adequacy and effectiveness of the Company’s\npressures and resultant weak consumer sentiment, to provide reasonable assurance towards the out a process for business plan approval and periodic a internal financial controls and the implementation of\nespecially in the second half of the year. effectiveness and efficiency of its operations, review including review of business performance, capital audit recommendations.\nreliability of financial reporting, compliance with and revenue expenditure and new business investments.",
+      "pages": [
+        70
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_048",
+      "text": "reliability of financial reporting, compliance with and revenue expenditure and new business investments.\nBusiness performance applicable laws and regulations, prevention and The Company’s shared service centre plays an active role ENTERPRISE RISK MANAGEMENT\nAP-PPG registered robust growth in revenue across market detection of frauds & errors and Safeguarding of in driving uniform policies and compliance by actively Our business and operations are subject to risks and\nsegments. The Company’s expanded product portfolio, its assets. leveraging new technologies with efficiency and delight. uncertainties that can have both short-term and long-\ndistribution reach and influencer engagement with The Company has a strong governance structure The Company's key functions and processes are term implications. The constantly evolving business",
+      "pages": [
+        70
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_049",
+      "text": "distribution reach and influencer engagement with The Company has a strong governance structure The Company's key functions and processes are term implications. The constantly evolving business\nsupport from the parents, propelled the growth trajectory. with related authorities and responsibilities certified with ISO 9001, ISO 14001, ISO 45001 and environment, evolving customer preferences, and updated\nIntroduction of high-end products, the proliferation of assigned to the Committees of the Board, ISO 27001 focused towards control systems towards compliance landscape have led to significant changes\nits unique asset protection management service offering function heads and various process owners. quality, environment, occupational health & safety and in the risks faced by the Company across businesses.",
+      "pages": [
+        70
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_050",
+      "text": "- Metacare® - and entry into new segments like rebar The established policy framework is reviewed information security respectively. Regular communication To address this, we have implemented an advanced\ncoatings, and pipe coatings helped the Company to expand periodically to keep them contemporary and and awareness towards the Code of Conduct, whistle enterprise risk management process to scan and monitor\nits customer base in the industrial liquid product category. relevant to the changing business environment. blower process and various policies and procedures risk for its impacts and drive mitigation.\nIn the Powder coatings, category the company undertook\nare done to ensure common understanding on these\nmultiple initiatives to expand its offerings and offer Detailed procedures, SOPs, work instructions For more details on Enterprise Risk Management, please\nleveraging e-modules and online training sessions. refer to the Risk Management section on page no. 54",
+      "pages": [
+        70
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_051",
+      "text": "leveraging e-modules and online training sessions. refer to the Risk Management section on page no. 54\ncompetitively priced value propositions to make strong and controls are well documented, digitised\ninroads at customer counters. The Company’s strategy and embedded in business processes to ensure The Company has strong Internal Audit governance\nof offering better value to its customers by providing the mitigation of risks in operations, reporting to assure the adequacy and effectiveness of internal\nsuperior products and service through upgraded service and compliance. Such internal controls are controls. The Internal Audit Charter covering the role,\nstandards and improved delivery capabilities helped the regularly tested for adequacy of design and responsibilities and authority of internal auditor was\nCompany improve its position in the industry, gaining operating effectiveness. Compliance with\nshare across all business segments. policies and procedures is an integral part of the",
+      "pages": [
+        70
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_052",
+      "text": "Company improve its position in the industry, gaining operating effectiveness. Compliance with\nshare across all business segments. policies and procedures is an integral part of the\nKEY RATIOS\nmanagement review process. The Company’s\nSteep inflation in raw material prices was seen in the first\nERP, system infrastructure and checks are Standalone Consolidated\nhalf of the year. Quick actions taken in the area of price Ratios\nintegral parts of the internal control system. The FY 2022-23 FY 2021-22 FY 2022-23 FY 2021-22\nincreases, product mix enhancement and cost savings\nCompany has been leveraging data analytics,\nmeasures helped the Company to protect its margins. Debtors turnover ratio 9.4 10.6 8.1 9.0\npredictive and visualisation tools to identify\nOverall, AP-PPG registered good growth in terms of Inventory turnover ratio (on cost of goods sold) 3.5 3.7 3.4 3.7\ndata exceptions and trends for minimising\nrevenue along with a significant rise in profits.",
+      "pages": [
+        70
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_053",
+      "text": "data exceptions and trends for minimising\nrevenue along with a significant rise in profits.\nerrors and avenues to improve the processes. Interest coverage ratio 158 202.2 72.0 45.8\nActive efforts are invested to move from manual Current ratio 2.4 2.3 2.1 2.0\nDebt equity ratio* 0.006 0.001 0.062 0.056\nOperating margin ratio(%) 21.1% 20.0% 19.3% 17.8%\nNet profit margin(%) 13.6% 12.4% 12.2% 10.6%\nReturn on Net Worth (%) (RONW)**^ 28.3% 24.6% 27.4% 23.2%\nFor Standalone\n* Increase in borrowing (interest free loan from state governments) during the year has resulted into higher debt equity ratio.\n**RONW has decreased in FY 2022-23 by 15% mainly on account of increase in retained earnings.\nFor Consolidated\n^RONW has decreased in FY 2022-23 by 21% mainly on account of increase in retained earnings.\nInstallation 'Bungalow' by artist 'Steve Messam' for Asian Paints\nArt House (Mumbai Urban Art Festival)\n136\n32-2202\ntropeR\nlaunnA\ndetargetnI\nOverview\nESG\ncommitments\nFundamentals\nStrengthening\nour",
+      "pages": [
+        70
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "asian_paints_fy23_operational_mda_054",
+      "text": "Installation 'Bungalow' by artist 'Steve Messam' for Asian Paints\nArt House (Mumbai Urban Art Festival)\n136\n32-2202\ntropeR\nlaunnA\ndetargetnI\nOverview\nESG\ncommitments\nFundamentals\nStrengthening\nour\ncapitals\nStatutory\nreports\nFinancial\nstatements",
+      "pages": [
+        70
+      ],
+      "metadata": {
+        "company": "Asian_Paints",
+        "year": "FY23",
+        "suggested_tier": 1,
+        "expected_tier": 1,
+        "confidence": "MEDIUM",
+        "revenue": 69750.14,
+        "pat": 4106.45,
+        "operating_profit": 6646.32,
+        "total_assets": 25798.0,
+        "total_equity": 16445.89,
+        "total_debt": 76.15,
+        "cfo": 5688.83,
+        "capex": 1273.37,
+        "fcf": 4415.46,
+        "roce": 40.23,
+        "roe": 24.97,
+        "operating_margin": 9.53,
+        "pat_margin": 5.89,
+        "ebitda_margin": 10.76,
+        "debt_to_equity": 0.0,
+        "revenue_cagr": 5.36,
+        "pat_cagr": 6.56,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "PAT declined 32.8% in FY25"
+        ],
+        "market_cap": 266239.77,
+        "current_price": 2775.65,
+        "face_value": 1.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    }
+  ]
+}

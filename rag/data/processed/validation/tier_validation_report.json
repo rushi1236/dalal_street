@@ -1,0 +1,122 @@
+{
+  "validation_date": "2026-02-10T14:47:48.535873",
+  "total_companies": 5,
+  "companies_validated": 5,
+  "passed_checks": [
+    "Asian_Paints: Tier 1 matches expected",
+    "Dixon_Technologies: Tier 2 matches expected",
+    "Titan_Company: Tier 1 matches expected",
+    "Zomato: Tier 3 matches expected"
+  ],
+  "warnings": [
+    "Bajaj_Finance: Tier 2 (expected 1) - Acceptable per user (NBFC growth)"
+  ],
+  "issues": [],
+  "company_results": {
+    "Asian_Paints": {
+      "status": "PASSED",
+      "checks_passed": [
+        "Tier matches expected (1)",
+        "All 3 years present",
+        "FY23: All critical metrics present",
+        "FY24: All critical metrics present",
+        "FY25: All critical metrics present",
+        "Payables extracted (3/3 years)",
+        "CFO extracted (3/3 years)",
+        "ROCE calculated (3/3 years)",
+        "ROE calculated (3/3 years)",
+        "Revenue CAGR calculated",
+        "Tier checklist generated",
+        "Text excerpts present (3 sections)",
+        "Recommendation generated"
+      ],
+      "checks_failed": [],
+      "warnings": []
+    },
+    "Bajaj_Finance": {
+      "status": "FAILED",
+      "checks_passed": [
+        "All 3 years present",
+        "FY23: All critical metrics present",
+        "FY24: All critical metrics present",
+        "FY25: All critical metrics present",
+        "Payables extracted (3/3 years)",
+        "CFO extracted (3/3 years)",
+        "ROCE calculated (3/3 years)",
+        "ROE calculated (3/3 years)",
+        "Revenue CAGR calculated",
+        "Tier checklist generated",
+        "Text excerpts present (3 sections)",
+        "Recommendation generated"
+      ],
+      "checks_failed": [
+        "Tier mismatch: Got 2, Expected 1"
+      ],
+      "warnings": [
+        "NBFC classified as growth stock (acceptable)"
+      ]
+    },
+    "Dixon_Technologies": {
+      "status": "PASSED",
+      "checks_passed": [
+        "Tier matches expected (2)",
+        "All 3 years present",
+        "FY23: All critical metrics present",
+        "FY24: All critical metrics present",
+        "FY25: All critical metrics present",
+        "Payables extracted (3/3 years)",
+        "CFO extracted (3/3 years)",
+        "ROCE calculated (3/3 years)",
+        "ROE calculated (3/3 years)",
+        "Revenue CAGR calculated",
+        "Tier checklist generated",
+        "Text excerpts present (3 sections)",
+        "Recommendation generated"
+      ],
+      "checks_failed": [],
+      "warnings": []
+    },
+    "Titan_Company": {
+      "status": "PASSED",
+      "checks_passed": [
+        "Tier matches expected (1)",
+        "All 3 years present",
+        "FY23: All critical metrics present",
+        "FY24: All critical metrics present",
+        "FY25: All critical metrics present",
+        "Payables extracted (3/3 years)",
+        "CFO extracted (3/3 years)",
+        "ROCE calculated (3/3 years)",
+        "ROE calculated (3/3 years)",
+        "Revenue CAGR calculated",
+        "Tier checklist generated",
+        "Text excerpts present (3 sections)",
+        "Recommendation generated"
+      ],
+      "checks_failed": [],
+      "warnings": []
+    },
+    "Zomato": {
+      "status": "PASSED_WITH_WARNINGS",
+      "checks_passed": [
+        "Tier matches expected (3)",
+        "All 3 years present",
+        "FY23: All critical metrics present",
+        "FY24: All critical metrics present",
+        "FY25: All critical metrics present",
+        "Payables extracted (3/3 years)",
+        "CFO extracted (3/3 years)",
+        "ROCE calculated (3/3 years)",
+        "ROE calculated (3/3 years)",
+        "Revenue CAGR calculated",
+        "Tier checklist generated",
+        "Recommendation generated"
+      ],
+      "checks_failed": [],
+      "warnings": [
+        "No text excerpts (may not be available)"
+      ]
+    }
+  },
+  "overall_status": "PASSED"
+}

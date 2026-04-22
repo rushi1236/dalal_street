@@ -1,0 +1,488 @@
+{
+  "company_name": "HDFC_Bank",
+  "fiscal_year_end": "2023-03-31",
+  "processed_date": "2026-03-07T12:33:38.857523",
+  "source_workbook": "HDFC_Bank_FY23.xlsx",
+  "source_workbook_fy": 23,
+  "BALANCE_SHEET": [
+    {
+      "label": "HDFC Bank Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "CAPITAL AND LIABILITIES",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Capital",
+      "value": 557.97,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Reserves and surplus",
+      "value": 288879.53,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Minority interest",
+      "value": 860.26,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Deposits",
+      "value": 1882663.25,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Borrowings",
+      "value": 256548.66,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "Other liabilities and provisions",
+      "value": 100922.77,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Total",
+      "value": 2530432.44,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "ASSETS",
+      "value": null,
+      "is_section": true,
+      "row": 15
+    },
+    {
+      "label": "Cash and balances with Reserve Bank of India",
+      "value": 117189.28,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Balances with banks and money at call and short notice",
+      "value": 79958.53,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Investments",
+      "value": 511581.71,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Advances",
+      "value": 1661949.29,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Fixed assets",
+      "value": 8282.56,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Other assets",
+      "value": 151322.28,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Goodwill on Consolidation",
+      "value": 148.79,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Total",
+      "value": 2530432.44,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Contingent liabilities",
+      "value": 1750953.81,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Bills for collection",
+      "value": 71439.54,
+      "is_section": false,
+      "row": 26
+    }
+  ],
+  "PROFIT_AND_LOSS": [
+    {
+      "label": "HDFC Bank Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "I. INCOME",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Interest earned",
+      "value": 170754.05,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Other income",
+      "value": 33912.05,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Total",
+      "value": 204666.1,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "II. EXPENDITURE",
+      "value": null,
+      "is_section": true,
+      "row": 11
+    },
+    {
+      "label": "Operating expenses",
+      "value": 51533.69,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Provisions and contingencies",
+      "value": 29203.77,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Total",
+      "value": 158517.4,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "III. PROFIT",
+      "value": null,
+      "is_section": true,
+      "row": 17
+    },
+    {
+      "label": "Less: Minorities' Interest",
+      "value": 151.59,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Total",
+      "value": 145059.88,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "IV. APPROPRIATIONS",
+      "value": null,
+      "is_section": true,
+      "row": 24
+    },
+    {
+      "label": "Transfer to Statutory Reserve",
+      "value": 11445.96,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Transfer to General Reserve",
+      "value": 4410.87,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Transfer to Special Reserve",
+      "value": 500.0,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Transfer to Capital Reserve",
+      "value": 4.62,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Transfer to / (from) Investment Reserve Account (net)",
+      "value": -294.79,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Transfer to / (from) Investment Fluctuation Reserve",
+      "value": 82.0,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Dividend pertaining to previous year paid during the year",
+      "value": 8604.52,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "Transfer to / (from) Minority Interest (opening adjustment)",
+      "value": -62.65,
+      "is_section": false,
+      "row": 32
+    },
+    {
+      "label": "Total",
+      "value": 145059.88,
+      "is_section": false,
+      "row": 34
+    },
+    {
+      "label": "V. EARNINGS PER EQUITY SHARE (Face value ₹ 1 per share)",
+      "value": null,
+      "is_section": true,
+      "row": 36
+    },
+    {
+      "label": "Basic",
+      "value": 82.64,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Diluted",
+      "value": 82.27,
+      "is_section": false,
+      "row": 38
+    }
+  ],
+  "CASH_FLOW": [
+    {
+      "label": "HDFC Bank Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "Cash flows from operating activities",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Adjustments for",
+      "value": null,
+      "is_section": true,
+      "row": 8
+    },
+    {
+      "label": "Depreciation on fixed assets",
+      "value": 2345.47,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "(Profit) / loss on revaluation of investments",
+      "value": 545.82,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Amortisation of premium on held to maturity investments",
+      "value": 851.2,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "(Profit) / loss on sale of fixed assets",
+      "value": -8.05,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Provision / charge for non performing assets",
+      "value": 13561.19,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Provision for standard assets and contingencies",
+      "value": 292.89,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Employee Stock Options / Units expense",
+      "value": 787.06,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Adjustments for",
+      "value": null,
+      "is_section": true,
+      "row": 17
+    },
+    {
+      "label": "Increase in investments",
+      "value": -64182.03,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Increase in advances",
+      "value": -254569.45,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Increase in deposits",
+      "value": 324660.22,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Increase in other assets",
+      "value": -58909.79,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Increase in other liabilities and provisions",
+      "value": 10459.86,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Direct taxes paid (net of refunds)",
+      "value": -16367.49,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Net cash flows from / (used in) operating activities",
+      "value": 20813.7,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Cash flows from investing activities",
+      "value": null,
+      "is_section": true,
+      "row": 27
+    },
+    {
+      "label": "Purchase of fixed assets",
+      "value": -3466.57,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Proceeds from sale of fixed assets",
+      "value": 42.68,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Net cash flow used in investing activities",
+      "value": -3423.89,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Cash flows from financing activities",
+      "value": null,
+      "is_section": true,
+      "row": 32
+    },
+    {
+      "label": "Increase in minority interest",
+      "value": 198.96,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "Proceeds from issue of share capital, net of issue expenses",
+      "value": 3415.83,
+      "is_section": false,
+      "row": 34
+    },
+    {
+      "label": "Proceeds from issue of Tier 1 and Tier 2 capital bonds",
+      "value": 23000.0,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "Redemption of Tier 1 and Tier 2 capital bonds",
+      "value": -12077.0,
+      "is_section": false,
+      "row": 36
+    },
+    {
+      "label": "Increase in other borrowings",
+      "value": 18007.29,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Dividend paid during the year",
+      "value": -8604.52,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "Net cash flow from financing activities",
+      "value": 23940.56,
+      "is_section": false,
+      "row": 39
+    },
+    {
+      "label": "Effect of exchange fluctuation on translation reserve",
+      "value": 431.71,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "Net increase in cash and cash equivalents",
+      "value": 41762.08,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "Cash and cash equivalents as at April 1st",
+      "value": 155385.73,
+      "is_section": false,
+      "row": 45
+    },
+    {
+      "label": "Cash and cash equivalents as at the year end",
+      "value": 197147.81,
+      "is_section": false,
+      "row": 46
+    }
+  ],
+  "CHANGES_IN_EQUITY": []
+}

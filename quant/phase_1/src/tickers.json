@@ -1,0 +1,51 @@
+{ 
+  "indices": [
+    {
+      "name": "Nifty 50",
+      "ticker": "^NSEI",
+      "source": "YahooFinance / NSE Indices"
+    },
+    {
+      "name": "Nifty Bank",
+      "ticker": "^NSEBANK",
+      "source": "YahooFinance / NSE Indices"
+    },
+    {
+      "name": "Nifty Next 50",
+      "ticker": "NIFTYJR",
+      "source": "NSE Indices"
+    },
+    {
+      "name": "Nifty 500",
+      "ticker": "^CRSLDX",
+      "source": "YahooFinance / NSE Indices"
+    },
+    {
+      "name": "BSE Sensex",
+      "ticker": "^BSESN",
+      "source": "YahooFinance / BSE"
+    }
+  ],
+  "stocks": [
+    { "name": "Reliance Industries", "ticker": "RELIANCE.NS" },
+    { "name": "HDFC Bank", "ticker": "HDFCBANK.NS" },
+    { "name": "ICICI Bank", "ticker": "ICICIBANK.NS" },
+    { "name": "Infosys", "ticker": "INFY.NS" },
+    { "name": "Bharti Airtel", "ticker": "BHARTIARTL.NS" },
+    { "name": "Kotak Mahindra Bank", "ticker": "KOTAKBANK.NS" },
+    { "name": "State Bank of India", "ticker": "SBIN.NS" },
+    { "name": "Axis Bank", "ticker": "AXISBANK.NS" },
+    { "name": "TCS", "ticker": "TCS.NS" },
+    { "name": "Hindustan Unilever", "ticker": "HINDUNILVR.NS" },
+    { "name": "Maruti Suzuki", "ticker": "MARUTI.NS" },
+    { "name": "Bajaj Finance", "ticker": "BAJFINANCE.NS" },
+    { "name": "Nestle India", "ticker": "NESTLEIND.NS" },
+    { "name": "Larsen & Toubro", "ticker": "LT.NS" },
+    { "name": "Sun Pharma", "ticker": "SUNPHARMA.NS" },
+    { "name": "Wipro", "ticker": "WIPRO.NS" },
+    { "name": "Asian Paints", "ticker": "ASIANPAINT.NS" },
+    { "name": "Titan Company", "ticker": "TITAN.NS" },
+    { "name": "Power Grid Corporation", "ticker": "POWERGRID.NS" },
+    { "name": "JSW Steel", "ticker": "JSWSTEEL.NS" }
+  ]
+}

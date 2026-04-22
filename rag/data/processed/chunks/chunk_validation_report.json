@@ -1,0 +1,303 @@
+{
+  "validation_date": "2026-03-09T18:34:53.195141",
+  "chunks_directory": "/home/rushi/dalal_street/rag/data/processed/chunks",
+  "text_sections_directory": "/home/rushi/dalal_street/rag/data/processed/text_sections",
+  "statistics": {
+    "total_companies": 11,
+    "total_expected_files": 80,
+    "total_files_validated": 80,
+    "total_chunks": 4115,
+    "unique_chunk_ids": 4115,
+    "chunks_by_section": {
+      "corporate_overview": 486,
+      "operational_mda": 3629
+    },
+    "chunks_by_company": {
+      "Asian_Paints": 302,
+      "Bajaj_Finance": 604,
+      "Berger_Paints": 563,
+      "Dixon_Technologies": 255,
+      "HDFC_Bank": 923,
+      "Kalyan_Jewellers": 195,
+      "Marico": 389,
+      "Pidilite": 145,
+      "Polycab": 417,
+      "Titan_Company": 249,
+      "Zomato": 73
+    }
+  },
+  "expected_inputs": {
+    "Asian_Paints": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Bajaj_Finance": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Berger_Paints": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Dixon_Technologies": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "HDFC_Bank": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Kalyan_Jewellers": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Marico": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Pidilite": {
+      "FY22": [
+        "operational_mda"
+      ],
+      "FY23": [
+        "operational_mda"
+      ],
+      "FY24": [
+        "operational_mda"
+      ],
+      "FY25": [
+        "operational_mda"
+      ]
+    },
+    "Polycab": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Titan_Company": {
+      "FY22": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY23": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY24": [
+        "corporate_overview",
+        "operational_mda"
+      ],
+      "FY25": [
+        "corporate_overview",
+        "operational_mda"
+      ]
+    },
+    "Zomato": {
+      "FY22": [
+        "operational_mda"
+      ],
+      "FY23": [
+        "operational_mda"
+      ],
+      "FY24": [
+        "operational_mda"
+      ],
+      "FY25": [
+        "operational_mda"
+      ]
+    }
+  },
+  "validation_results": {
+    "Asian_Paints": {
+      "files_validated": 8,
+      "expected_files": 8,
+      "total_chunks": 302,
+      "issues": [],
+      "warnings": []
+    },
+    "Bajaj_Finance": {
+      "files_validated": 8,
+      "expected_files": 8,
+      "total_chunks": 604,
+      "issues": [],
+      "warnings": []
+    },
+    "Berger_Paints": {
+      "files_validated": 8,
+      "expected_files": 8,
+      "total_chunks": 563,
+      "issues": [],
+      "warnings": []
+    },
+    "Dixon_Technologies": {
+      "files_validated": 8,
+      "expected_files": 8,
+      "total_chunks": 255,
+      "issues": [],
+      "warnings": []
+    },
+    "HDFC_Bank": {
+      "files_validated": 8,
+      "expected_files": 8,
+      "total_chunks": 923,
+      "issues": [],
+      "warnings": []
+    },
+    "Kalyan_Jewellers": {
+      "files_validated": 8,
+      "expected_files": 8,
+      "total_chunks": 195,
+      "issues": [],
+      "warnings": []
+    },
+    "Marico": {
+      "files_validated": 8,
+      "expected_files": 8,
+      "total_chunks": 389,
+      "issues": [],
+      "warnings": []
+    },
+    "Pidilite": {
+      "files_validated": 4,
+      "expected_files": 4,
+      "total_chunks": 145,
+      "issues": [],
+      "warnings": []
+    },
+    "Polycab": {
+      "files_validated": 8,
+      "expected_files": 8,
+      "total_chunks": 417,
+      "issues": [],
+      "warnings": []
+    },
+    "Titan_Company": {
+      "files_validated": 8,
+      "expected_files": 8,
+      "total_chunks": 249,
+      "issues": [],
+      "warnings": []
+    },
+    "Zomato": {
+      "files_validated": 4,
+      "expected_files": 4,
+      "total_chunks": 73,
+      "issues": [],
+      "warnings": []
+    }
+  },
+  "global_issues": [],
+  "global_warnings": [],
+  "status": "PASSED"
+}

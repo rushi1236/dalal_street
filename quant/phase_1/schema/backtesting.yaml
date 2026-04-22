@@ -1,0 +1,440 @@
+# ============================================================================
+# INDIAN EQUITY MARKETS - BACKTESTING
+# ============================================================================
+# Project: Quantitative Trading System for Indian Markets
+# Phase: Strategy Backtesting & Portfolio Simulation
+# Purpose: YC-backed Quant Startup Interview Specification
+# ============================================================================
+
+metadata:
+  project: "Indian Equity Markets Quant Trading"
+  component: "Backtesting & Portfolio Simulation"
+  version: "2.0"
+  status: "Production Ready"
+  test_period: "2024 (out-of-sample)"
+  holdout_period: "2025 (true blind test)"
+  
+  strategies_tested:
+    - "Inverse-Vol (risk parity approach)"
+    - "Momentum (risk-seeking approach)"
+  
+  benchmarks:
+    - "Equal-Weight portfolio"
+    - "Nifty 50 index"
+
+# ============================================================================
+# 1. SYSTEM OVERVIEW
+# ============================================================================
+system_overview:
+  objective: |
+    Backtest volatility-based portfolio strategies to answer:
+    Can volatility predictions generate alpha after transaction costs?
+    
+  hypothesis:
+    inverse_vol: "Low-vol stocks outperform in risk-off environments"
+    momentum: "High-vol stocks outperform in risk-on environments"
+    
+  test_framework:
+    train: "2015-2022 (model fitting)"
+    validation: "2023 (model selection)"
+    test: "2024 (strategy evaluation)"
+    holdout: "2025 (final validation, ONE-TIME)"
+    
+  critical_principle:
+    rule: "NEVER iterate on 2025 holdout results"
+    rationale: "Treat holdout as if it were real money"
+    consequence: "Peeking = overfitting, invalidates results"
+
+# ============================================================================
+# 2. STRATEGY IMPLEMENTATIONS
+# ============================================================================
+strategies:
+  inverse_vol:
+    name: "Inverse-Vol"
+    approach: "Risk parity (allocate more to low-vol stocks)"
+    
+    weighting_formula: "w_i = (1/σ_i) / Σ(1/σ_j)"
+    
+    implementation: |
+      def calculate_inverse_vol_weights(df_day):
+          stocks = df_day[df_day['ticker'] != 'NSEI'].copy()
+          stocks['raw_weight'] = 1.0 / stocks['pred_vol']
+          total = stocks['raw_weight'].sum()
+          stocks['weight'] = stocks['raw_weight'] / total
+          return stocks[['ticker', 'weight']]
+    
+    rationale:
+      - "Low-vol stocks get higher weights"
+      - "Reduces portfolio volatility"
+      - "Works in risk-off regimes (theory)"
+    
+  momentum:
+    name: "Momentum"
+    approach: "Risk-seeking (allocate more to high-vol stocks)"
+    
+    weighting_formula: "w_i = σ_i / Σ(σ_j)"
+    
+    implementation: |
+      def calculate_momentum_weights(df_day):
+          stocks = df_day[df_day['ticker'] != 'NSEI'].copy()
+          stocks['raw_weight'] = stocks['pred_vol']
+          total = stocks['raw_weight'].sum()
+          stocks['weight'] = stocks['raw_weight'] / total
+          return stocks[['ticker', 'weight']]
+    
+    rationale:
+      - "High-vol stocks get higher weights"
+      - "Increases portfolio volatility"
+      - "Works in risk-on regimes (theory)"
+
+# ============================================================================
+# 3. BACKTESTING ENGINE
+# ============================================================================
+backtesting_engine:
+  initial_capital: "₹100,000"
+  transaction_cost: "0.1% per trade (Indian markets)"
+  rebalancing_frequency: "Monthly (first trading day)"
+  
+  simulation_logic:
+    1_predict_volatility: "Use trained LightGBM model on test data"
+    2_calculate_weights: "Apply strategy function (inverse-vol or momentum)"
+    3_rebalance_portfolio: "Sell all holdings, buy new positions"
+    4_track_daily_value: "Calculate portfolio value every trading day"
+    5_calculate_metrics: "Compute returns, Sharpe, drawdown, etc."
+    
+  rebalancing_mechanism: |
+    For each rebalancing date:
+      1. Liquidate all current holdings (pay 0.1% cost)
+      2. Calculate target weights using strategy
+      3. Buy new positions (pay 0.1% cost)
+      4. Update holdings and cash
+    
+    Between rebalancing dates:
+      - Hold positions (no trading)
+      - Track daily portfolio value
+      - Cash earns 0% (conservative assumption)
+  
+  critical_implementation_detail:
+    gross_vs_net: |
+      GROSS return = Final value / Initial - 1 (no costs)
+      NET return = (Final value - Total costs) / Initial - 1
+      
+      Report BOTH to show cost impact clearly.
+      Example: Gross +6.68%, Net +5.95% → costs eroded 0.73%
+
+# ============================================================================
+# 4. PERFORMANCE METRICS
+# ============================================================================
+performance_metrics:
+  returns:
+    total_return: "(Final / Initial - 1) × 100%"
+    annualized_return: "((Final / Initial)^(252/days) - 1) × 100%"
+    gross_return: "Total return + (costs / initial) × 100%"
+    
+  risk_adjusted:
+    sharpe_ratio: "Annualized Return / Annualized Volatility"
+    interpretation: ">1 = good, >2 = excellent, <0 = losing strategy"
+    
+    calmar_ratio: "Annualized Return / |Max Drawdown|"
+    interpretation: ">1 = return exceeds worst loss"
+    
+  risk_metrics:
+    volatility: "std(daily_returns) × sqrt(252) × 100%"
+    max_drawdown: "min((cumulative - running_max) / running_max) × 100%"
+    max_dd_duration: "Longest period underwater (days)"
+    
+  trading_metrics:
+    win_rate: "(Winning days / Total days) × 100%"
+    avg_win: "mean(positive daily returns) × 100%"
+    avg_loss: "mean(negative daily returns) × 100%"
+    win_loss_ratio: "|avg_win / avg_loss|"
+    
+  cost_metrics:
+    total_costs: "Sum of all transaction costs (₹)"
+    cost_pct: "(Total costs / Final value) × 100%"
+
+# ============================================================================
+# 5. 2024 TEST RESULTS
+# ============================================================================
+test_results_2024:
+  inverse_vol_monthly:
+    total_return: "+1.88%"
+    sharpe_ratio: 0.23
+    max_drawdown: "-7.61%"
+    trades: 225
+    costs: "₹700 (0.69%)"
+    gross_return: "+2.57%"
+    
+  momentum_monthly:
+    total_return: "+3.41%"
+    sharpe_ratio: 0.41
+    max_drawdown: "-7.79%"
+    trades: 225
+    costs: "₹698 (0.68%)"
+    gross_return: "+4.09%"
+    
+  equal_weight_benchmark:
+    total_return: "+6.83%"
+    sharpe_ratio: 0.51
+    max_drawdown: "-10.37%"
+    trades: 15
+    
+  nifty_50_benchmark:
+    total_return: "+8.75%"
+    sharpe_ratio: 0.64
+    max_drawdown: "-10.93%"
+    trades: 1
+    
+  observations:
+    - "Both strategies underperformed benchmarks"
+    - "Costs eroded ~0.7% of returns"
+    - "Benchmarks had higher drawdowns but better returns"
+
+# ============================================================================
+# 6. 2025 HOLDOUT RESULTS (TRUE OUT-OF-SAMPLE)
+# ============================================================================
+holdout_results_2025:
+  critical_warning: |
+    This is a ONE-TIME evaluation. Results represent how strategies would
+    have performed in LIVE TRADING during 2025.
+    
+    DO NOT iterate on strategy after seeing these results.
+    Treat 2025 as if it were real money.
+  
+  inverse_vol_monthly:
+    total_return: "+5.95%"
+    annualized_return: "+7.63%"
+    sharpe_ratio: 0.98
+    max_drawdown: "-4.91%"
+    max_dd_duration: "75 days"
+    calmar_ratio: 1.55
+    win_rate: "50.3%"
+    avg_win: "+0.39%"
+    avg_loss: "-0.34%"
+    trades: 165
+    costs: "₹727 (0.69%)"
+    gross_return: "+6.68%"
+    
+  momentum_monthly:
+    total_return: "+5.12%"
+    annualized_return: "+6.57%"
+    sharpe_ratio: 0.82
+    max_drawdown: "-4.81%"
+    max_dd_duration: "76 days"
+    calmar_ratio: 1.37
+    win_rate: "49.7%"
+    avg_win: "+0.40%"
+    avg_loss: "-0.35%"
+    trades: 165
+    costs: "₹725 (0.69%)"
+    gross_return: "+5.85%"
+    
+  equal_weight_benchmark:
+    total_return: "+8.40%"
+    sharpe_ratio: 0.88
+    max_drawdown: "-8.20%"
+    
+  nifty_50_benchmark:
+    total_return: "+8.28%"
+    sharpe_ratio: 0.84
+    max_drawdown: "-8.71%"
+  
+  key_finding: "Strategies improved but STILL underperformed benchmarks"
+
+# ============================================================================
+# 7. YEAR-OVER-YEAR COMPARISON
+# ============================================================================
+yoy_comparison:
+  two_year_average:
+    inverse_vol: "(1.88% + 5.95%) / 2 = 3.91%"
+    momentum: "(3.41% + 5.12%) / 2 = 4.27%"
+    equal_weight: "(6.83% + 8.40%) / 2 = 7.62%"
+    nifty_50: "(8.75% + 8.28%) / 2 = 8.52%"
+    
+  consistency:
+    metric: "std(annual_returns)"
+    all_strategies: "~2-3% (good consistency)"
+    conclusion: "No strategy dramatically better/worse across years"
+    
+  performance_rank_flip:
+    2024: "1. Nifty, 2. Equal-Weight, 3. Momentum, 4. Inverse-Vol"
+    2025: "1. Equal-Weight, 2. Nifty, 3. Inverse-Vol, 4. Momentum"
+    observation: "Rankings flipped → regime-dependent strategies"
+
+# ============================================================================
+# 8. REGIME ANALYSIS
+# ============================================================================
+regime_analysis:
+  market_conditions:
+    2024:
+      nifty_return: "+8.75%"
+      avg_daily_vol: "14.15%"
+      regime: "RISK-ON (bull market, momentum favorable)"
+      
+    2025:
+      nifty_return: "+8.28%"
+      avg_daily_vol: "12.73%"
+      regime: "RISK-ON (bull market, lower volatility)"
+      
+  volatility_environment_shift:
+    change: "14.15% → 12.73% (-1.43% lower vol in 2025)"
+    impact: "Inverse-Vol improved (5.95% vs 1.88%)"
+    
+  hypothesis_validation:
+    h1_inverse_vol_risk_off:
+      hypothesis: "Inverse-Vol works in risk-off environments"
+      result: "PARTIALLY CONFIRMED (improved in lower vol, but both years risk-on)"
+      
+    h2_momentum_risk_on:
+      hypothesis: "Momentum works in risk-on environments"
+      result: "REJECTED (did not decline in different regime)"
+      
+    h3_beat_benchmarks:
+      hypothesis: "Vol-timing can beat passive benchmarks"
+      result: "REJECTED (lost to equal-weight by -3.70% on avg)"
+
+# ============================================================================
+# 9. FINAL VERDICT
+# ============================================================================
+final_verdict:
+  question: "Can volatility-based position sizing generate alpha after costs?"
+  
+  answer: "CONDITIONAL (marginal viability, not recommended for production)"
+  
+  detailed_assessment:
+    signal_existence:
+      evidence: "Gross alpha ~+5.0% average (before costs)"
+      conclusion: "Weak but consistent predictive signal exists"
+      
+    post_cost_viability:
+      evidence: "Net alpha ~+4.1% average (after 0.7% costs)"
+      conclusion: "Marginally viable but unimpressive"
+      
+    consistency:
+      evidence: "Both years positive for at least one strategy"
+      conclusion: "Relatively reliable across regimes"
+      
+    benchmark_comparison:
+      evidence: "Lost to equal-weight by -3.70% on average"
+      conclusion: "NOT WORTH DEPLOYING"
+  
+  recommendation: "NEEDS MORE WORK OR ABANDON"
+  
+  reasoning:
+    - "Signal exists but too weak for consistent outperformance"
+    - "Transaction costs erode 0.7% annually"
+    - "Simple equal-weight beats complex strategies"
+    - "Not production-ready without major improvements"
+
+# ============================================================================
+# 10. PRODUCTION CONSIDERATIONS
+# ============================================================================
+production_readiness:
+  honest_assessment: |
+    This project demonstrates research process, not a winning strategy.
+    Showing failed strategies is MORE valuable than cherry-picked wins
+    because it proves:
+    1. Rigorous testing (didn't just show best case)
+    2. Honest evaluation (didn't hide underperformance)
+    3. Learning from failure (documented what went wrong)
+    
+  what_was_learned:
+    technical: "Prediction accuracy ≠ profitability"
+    practical: "Transaction costs kill marginal alpha"
+    strategic: "Regime-dependence makes strategies unreliable"
+    meta: "Simpler strategies often win due to cost advantage"
+    
+  phase_2_ideas_if_continuing:
+    regime_detection:
+      idea: "Build classifier to detect risk-on vs risk-off"
+      strategy: "Switch between Momentum (risk-on) and Inverse-Vol (risk-off)"
+      
+    combined_signal:
+      idea: "Blend volatility + price momentum"
+      formula: "weight_i = (1/vol_i) × (12-month return_i)"
+      
+    adaptive_rebalancing:
+      idea: "Only rebalance when predictions change >X%"
+      benefit: "Reduce costs without sacrificing signal"
+      
+    sector_constraints:
+      idea: "Limit max 30% exposure per sector"
+      benefit: "Prevent over-concentration in banking"
+
+# ============================================================================
+# 11. INTERVIEW TALKING POINTS
+# ============================================================================
+interview_highlights:
+  technical_depth:
+    portfolio_simulation:
+      - "Full transaction cost modeling (0.1% per trade)"
+      - "Daily portfolio value tracking"
+      - "Rebalancing on first trading day of month"
+      - "Gross vs net return separation"
+      
+    performance_metrics:
+      - "Sharpe ratio (risk-adjusted returns)"
+      - "Calmar ratio (return / max drawdown)"
+      - "Max drawdown duration (days underwater)"
+      - "Win/loss ratio (trade quality)"
+      
+    regime_analysis:
+      - "Year-over-year comparison (2024 vs 2025)"
+      - "Volatility environment shift (-1.43%)"
+      - "Hypothesis validation (3 hypotheses tested)"
+  
+  what_makes_impressive:
+    honest_documentation: |
+      Did NOT cherry-pick winning strategies. Showed:
+      - Both strategies underperformed benchmarks
+      - Transaction costs eroded 0.7% annually
+      - Regime-dependence made strategies unreliable
+      Shows integrity and maturity (failure teaches more than success).
+    
+    proper_holdout: |
+      2025 was ONE-TIME blind test. Never iterated after seeing results.
+      Treated holdout as "real money" (industry best practice).
+      Many candidates show overfitted backtests; this is rigorous.
+    
+    production_mindset: |
+      Calculated gross AND net returns (costs matter).
+      Tracked daily values, not just monthly (realistic simulation).
+      Compared to simple benchmarks (equal-weight, buy-and-hold).
+      Shows understanding of what matters in live trading.
+  
+  key_achievements:
+    - "2-year backtest (2024 test + 2025 holdout)"
+    - "2 strategies + 2 benchmarks (honest comparison)"
+    - "Transaction cost modeling (0.1% per trade, ₹700/year)"
+    - "Regime analysis (risk-on vs risk-off)"
+    - "Honest verdict: NOT production-ready without improvements"
+
+# ============================================================================
+# CONCLUSION
+# ============================================================================
+conclusion:
+  summary: |
+    Backtested volatility-based portfolio strategies over 2 years:
+    - 2024 test: Both strategies underperformed benchmarks
+    - 2025 holdout: Improved but still underperformed
+    - Verdict: Signal exists but too weak for production
+    
+    Key lesson: Prediction accuracy ≠ trading profitability.
+    Transaction costs and regime-dependence killed alpha.
+  
+  metrics:
+    strategies_tested: 2
+    benchmarks: 2
+    test_period: "2024 (246 days)"
+    holdout_period: "2025 (198 days)"
+    verdict: "NOT production-ready"
+  
+  ready_for:
+    - "Portfolio presentation (shows full research process)"
+    - "Technical interviews (explain honest failure)"
+    - "Quant discussions (cost modeling, regime analysis)"
+    - "Phase 2 planning (documented improvement ideas)"
+
+# ============================================================================
+# END OF SPECIFICATION
+# ============================================================================

@@ -1,0 +1,1149 @@
+{
+  "company_name": "Dixon_Technologies",
+  "fiscal_year_end": "2023-03-31",
+  "processed_date": "2026-03-07T12:33:38.808716",
+  "source_workbook": "Dixon_Technologies_FY23.xlsx",
+  "source_workbook_fy": 23,
+  "BALANCE_SHEET": [
+    {
+      "label": "DIXON TECHNOLOGIES (INDIA) LIMITED",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "(₹ in Lakhs)",
+      "value": null,
+      "is_section": true,
+      "row": 3
+    },
+    {
+      "label": "ASSETS",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Non-current assets",
+      "value": null,
+      "is_section": true,
+      "row": 7
+    },
+    {
+      "label": "Property, plant and equipment",
+      "value": 94249.0,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Capital work-in-progress",
+      "value": 11970.0,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Intangible assets",
+      "value": 2244.0,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Intangible assets under development",
+      "value": 0.0,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "Right of use assets",
+      "value": 24840.0,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Goodwill",
+      "value": 3031.0,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Financial assets",
+      "value": null,
+      "is_section": true,
+      "row": 14
+    },
+    {
+      "label": "Investments",
+      "value": 1415.0,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Other financial assets",
+      "value": 3483.0,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Other non-current assets",
+      "value": 12784.0,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Total Non-current assets",
+      "value": 154016.0,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Current assets",
+      "value": null,
+      "is_section": true,
+      "row": 19
+    },
+    {
+      "label": "Inventories",
+      "value": 95787.0,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Financial assets",
+      "value": null,
+      "is_section": true,
+      "row": 21
+    },
+    {
+      "label": "Investments",
+      "value": 3000.0,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Trade receivables",
+      "value": 171545.0,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Cash and cash equivalents",
+      "value": 21704.0,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Bank balances other than cash and cash equivalents",
+      "value": 1214.0,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Loans",
+      "value": 0.0,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Other financial assets",
+      "value": 8991.0,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Other current assets",
+      "value": 11591.0,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Current tax assets",
+      "value": 95.0,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Total Current assets",
+      "value": 313927.0,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "TOTAL ASSETS",
+      "value": 467943.0,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "EQUITY AND LIABILITIES",
+      "value": null,
+      "is_section": true,
+      "row": 33
+    },
+    {
+      "label": "Equity",
+      "value": null,
+      "is_section": true,
+      "row": 34
+    },
+    {
+      "label": "Equity share capital",
+      "value": 1191.0,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "Other equity",
+      "value": 127300.0,
+      "is_section": false,
+      "row": 36
+    },
+    {
+      "label": "Equity attributable to owners of the company",
+      "value": 128491.0,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Non-controlling interest",
+      "value": -28.0,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "TOTAL EQUITY",
+      "value": 128463.0,
+      "is_section": false,
+      "row": 39
+    },
+    {
+      "label": "Liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 40
+    },
+    {
+      "label": "Non-Current Liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 41
+    },
+    {
+      "label": "Financial liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 42
+    },
+    {
+      "label": "Borrowings",
+      "value": 14523.0,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "Lease liabilities",
+      "value": 25283.0,
+      "is_section": false,
+      "row": 44
+    },
+    {
+      "label": "Provisions",
+      "value": 1726.0,
+      "is_section": false,
+      "row": 45
+    },
+    {
+      "label": "Deferred tax liabilities (net)",
+      "value": 2240.0,
+      "is_section": false,
+      "row": 46
+    },
+    {
+      "label": "Other non-current liabilities",
+      "value": 1609.0,
+      "is_section": false,
+      "row": 47
+    },
+    {
+      "label": "Total Non-Current Liabilities",
+      "value": 45381.0,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Current Liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 49
+    },
+    {
+      "label": "Financial liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 50
+    },
+    {
+      "label": "Borrowings",
+      "value": 3739.0,
+      "is_section": false,
+      "row": 51
+    },
+    {
+      "label": "Lease liabilities",
+      "value": 1764.0,
+      "is_section": false,
+      "row": 52
+    },
+    {
+      "label": "Trade payables",
+      "value": null,
+      "is_section": true,
+      "row": 53
+    },
+    {
+      "label": "Total outstanding dues of micro and small enterprises",
+      "value": 8709.0,
+      "is_section": false,
+      "row": 54
+    },
+    {
+      "label": "Total outstanding dues to creditors other than micro and small enterprises",
+      "value": 236479.0,
+      "is_section": false,
+      "row": 55
+    },
+    {
+      "label": "Other financial liabilities",
+      "value": 29142.0,
+      "is_section": false,
+      "row": 56
+    },
+    {
+      "label": "Other current liabilities",
+      "value": 12142.0,
+      "is_section": false,
+      "row": 57
+    },
+    {
+      "label": "Provisions",
+      "value": 858.0,
+      "is_section": false,
+      "row": 58
+    },
+    {
+      "label": "Current tax liabilities",
+      "value": 1266.0,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "Total Current Liabilities",
+      "value": 294099.0,
+      "is_section": false,
+      "row": 60
+    },
+    {
+      "label": "TOTAL LIABILITIES",
+      "value": 339480.0,
+      "is_section": false,
+      "row": 61
+    },
+    {
+      "label": "TOTAL EQUITY AND LIABILITIES",
+      "value": 467943.0,
+      "is_section": false,
+      "row": 62
+    }
+  ],
+  "PROFIT_AND_LOSS": [
+    {
+      "label": "DIXON TECHNOLOGIES (INDIA) LIMITED",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "(₹ in Lakhs)",
+      "value": null,
+      "is_section": true,
+      "row": 3
+    },
+    {
+      "label": "INCOME",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Revenue from operations",
+      "value": 1219201.0,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Other income",
+      "value": 561.0,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Total income",
+      "value": 1219762.0,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "EXPENSES",
+      "value": null,
+      "is_section": true,
+      "row": 11
+    },
+    {
+      "label": "Cost of materials consumed",
+      "value": 1101517.0,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Changes in inventories of finished goods, work-in-progress and stock-in-trade",
+      "value": 557.0,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Employee benefits expense",
+      "value": 25167.0,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Finance costs",
+      "value": 6057.0,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Depreciation and amortisation expense",
+      "value": 11463.0,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Other expenses",
+      "value": 40685.0,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Total expenses",
+      "value": 1185446.0,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Profit before share of profit/(loss) of joint venture, exceptional items and tax",
+      "value": 34316.0,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Share of profit/(loss) of joint venture",
+      "value": 162.0,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Profit before exceptional items and tax",
+      "value": 34478.0,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Exceptional items",
+      "value": 0.0,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Profit before tax",
+      "value": 34478.0,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Tax expense",
+      "value": null,
+      "is_section": true,
+      "row": 26
+    },
+    {
+      "label": "Current tax",
+      "value": 8766.0,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Deferred tax",
+      "value": 269.0,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Income tax related to earlier years",
+      "value": -65.0,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Tax expense",
+      "value": 8970.0,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Profit for the year",
+      "value": 25508.0,
+      "is_section": false,
+      "row": 32
+    },
+    {
+      "label": "Other comprehensive income ('OCI')",
+      "value": null,
+      "is_section": true,
+      "row": 34
+    },
+    {
+      "label": "Items that will not be reclassified to profit or loss - re-measurement of defined benefit liabilities",
+      "value": -144.0,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "Income tax relating to items that will not be reclassified to profit and loss",
+      "value": 16.0,
+      "is_section": false,
+      "row": 36
+    },
+    {
+      "label": "Share of OCI in Joint Ventures (net)",
+      "value": 0.0,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Other comprehensive income for the year",
+      "value": -128.0,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "Total comprehensive income for the year",
+      "value": 25380.0,
+      "is_section": false,
+      "row": 40
+    },
+    {
+      "label": "Profit for the year attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 42
+    },
+    {
+      "label": "Owners of the Company",
+      "value": 25552.0,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "Non-controlling interests",
+      "value": -44.0,
+      "is_section": false,
+      "row": 44
+    },
+    {
+      "label": "Other comprehensive income attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 47
+    },
+    {
+      "label": "Owners of the Company",
+      "value": -89.0,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Non-controlling interests",
+      "value": -39.0,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Total comprehensive income attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 52
+    },
+    {
+      "label": "Owners of the Company",
+      "value": 25463.0,
+      "is_section": false,
+      "row": 53
+    },
+    {
+      "label": "Non-controlling interests",
+      "value": -83.0,
+      "is_section": false,
+      "row": 54
+    },
+    {
+      "label": "Earnings per equity share",
+      "value": null,
+      "is_section": true,
+      "row": 57
+    },
+    {
+      "label": "(Nominal value of share ₹ 2)",
+      "value": null,
+      "is_section": true,
+      "row": 58
+    },
+    {
+      "label": "Basic",
+      "value": 42.92,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "Diluted",
+      "value": 42.62,
+      "is_section": false,
+      "row": 60
+    }
+  ],
+  "CASH_FLOW": [
+    {
+      "label": "DIXON TECHNOLOGIES (INDIA) LIMITED",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "(₹ in Lakhs)",
+      "value": null,
+      "is_section": true,
+      "row": 3
+    },
+    {
+      "label": "A. Cash flow from operating activities",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Profit before tax",
+      "value": 34316.0,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Adjustments for",
+      "value": null,
+      "is_section": true,
+      "row": 8
+    },
+    {
+      "label": "Depreciation and amortisation expense",
+      "value": 11463.0,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Finance costs",
+      "value": 6057.0,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "(Gain)/loss on Exchange fluctuation on borrowings",
+      "value": 222.0,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "Provision for impairment of property, plant and equipment",
+      "value": -171.0,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Interest income",
+      "value": -129.0,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "(Profit)/loss on mutual fund investments",
+      "value": -78.0,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Provision for doubtful debts loans and advances written back",
+      "value": -3.0,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "(Profit)/loss on sale of property, plant and equipment",
+      "value": 320.0,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Excess liabilities, credit balances, provisions etc. written back",
+      "value": -54.0,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Provision for doubtful debts/loans and advances",
+      "value": 0.0,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Share based payment expenses",
+      "value": 1182.0,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Bad debts write off",
+      "value": 10.0,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Operating profit before working capital changes",
+      "value": 53135.0,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Changes in working capital",
+      "value": null,
+      "is_section": true,
+      "row": 22
+    },
+    {
+      "label": "Adjustments for (increase)/decrease in operating assets",
+      "value": null,
+      "is_section": true,
+      "row": 23
+    },
+    {
+      "label": "Inventories",
+      "value": 19781.0,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Trade receivables",
+      "value": -35920.0,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Other financial assets - non current",
+      "value": 75.0,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Other financial assets - current",
+      "value": 6624.0,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Other assets - current",
+      "value": 4326.0,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Adjustments for increase/(decrease) in operating liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 29
+    },
+    {
+      "label": "Trade payables",
+      "value": 13883.0,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Provisions - non current",
+      "value": 299.0,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "Provisions - current",
+      "value": -15.0,
+      "is_section": false,
+      "row": 32
+    },
+    {
+      "label": "Other liabilities - non current",
+      "value": 118.0,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "Other liabilities - current",
+      "value": 6649.0,
+      "is_section": false,
+      "row": 34
+    },
+    {
+      "label": "Other financial liabilities",
+      "value": 11819.0,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "Cash generated from operating activities",
+      "value": 80774.0,
+      "is_section": false,
+      "row": 36
+    },
+    {
+      "label": "Income tax paid (net)",
+      "value": -8199.0,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Net cash generated from/(used in) operating activities",
+      "value": 72575.0,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "B. Cash flow from investing activities",
+      "value": null,
+      "is_section": true,
+      "row": 40
+    },
+    {
+      "label": "Capital expenditure on property, plant and equipment and intangible assets",
+      "value": -46120.0,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "Sale proceeds of property, plant and equipment",
+      "value": 1098.0,
+      "is_section": false,
+      "row": 42
+    },
+    {
+      "label": "Investments in mutual funds",
+      "value": -3659.0,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "Proceeds from sale of investment",
+      "value": 13501.0,
+      "is_section": false,
+      "row": 44
+    },
+    {
+      "label": "Loans given",
+      "value": 44.0,
+      "is_section": false,
+      "row": 45
+    },
+    {
+      "label": "Repayment of loan given",
+      "value": 0.0,
+      "is_section": false,
+      "row": 46
+    },
+    {
+      "label": "Profit/(loss) on mutual fund investments",
+      "value": 78.0,
+      "is_section": false,
+      "row": 47
+    },
+    {
+      "label": "(Increase)/decrease in bank balance not classified as cash and cash equivalent",
+      "value": -626.0,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Interest income received",
+      "value": 129.0,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Net cash generated from/(used in) investing activities",
+      "value": -35555.0,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "C. Cash flow from financing activities",
+      "value": null,
+      "is_section": true,
+      "row": 52
+    },
+    {
+      "label": "Interest paid including lease rent",
+      "value": -7373.0,
+      "is_section": false,
+      "row": 53
+    },
+    {
+      "label": "Proceeds from issue of share",
+      "value": 3357.0,
+      "is_section": false,
+      "row": 54
+    },
+    {
+      "label": "Proceeds from non-current borrowings",
+      "value": 3336.0,
+      "is_section": false,
+      "row": 55
+    },
+    {
+      "label": "Repayment of non-current borrowings",
+      "value": -19591.0,
+      "is_section": false,
+      "row": 56
+    },
+    {
+      "label": "Proceeds/(repayment) from current borrowings (net)",
+      "value": -11504.0,
+      "is_section": false,
+      "row": 57
+    },
+    {
+      "label": "Dividend paid",
+      "value": -1187.0,
+      "is_section": false,
+      "row": 58
+    },
+    {
+      "label": "Net cash generated from/(used in) financing activities",
+      "value": -32962.0,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "Net increase/(decrease) in cash and cash equivalents (A+B+C)",
+      "value": 4058.0,
+      "is_section": false,
+      "row": 61
+    },
+    {
+      "label": "Cash and cash equivalents at the beginning of the year",
+      "value": 17646.0,
+      "is_section": false,
+      "row": 62
+    },
+    {
+      "label": "Cash and cash equivalents at the end of year",
+      "value": 21704.0,
+      "is_section": false,
+      "row": 63
+    }
+  ],
+  "CHANGES_IN_EQUITY": [
+    {
+      "label": "DIXON TECHNOLOGIES (INDIA) LIMITED",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "a. Equity share capital",
+      "value": null,
+      "is_section": true,
+      "row": 5
+    },
+    {
+      "label": "Balance as at 1 April, 2021",
+      "value": null,
+      "is_section": true,
+      "row": 7
+    },
+    {
+      "label": "Balance as at 1 April, 2021 - Amount",
+      "value": 1171.0,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Shares issued under employee stock option scheme",
+      "value": 16.0,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Balance as at 31 March, 2022",
+      "value": null,
+      "is_section": true,
+      "row": 9
+    },
+    {
+      "label": "Balance as at 31 March, 2022 - Amount",
+      "value": 1187.0,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Shares issued under employee stock option scheme",
+      "value": 4.0,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Balance as at 31 March, 2023",
+      "value": null,
+      "is_section": true,
+      "row": 11
+    },
+    {
+      "label": "Balance as at 31 March, 2023 - Amount",
+      "value": 1191.0,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "b. Other equity",
+      "value": null,
+      "is_section": true,
+      "row": 14
+    },
+    {
+      "label": "Balance as at 1 April, 2021",
+      "value": null,
+      "is_section": true,
+      "row": 16
+    },
+    {
+      "label": "Balance as at 1 April, 2021 - Total",
+      "value": 72559.0,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Profit for the year",
+      "value": 19017.0,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Dividend paid",
+      "value": -586.0,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Share options expenses for the year",
+      "value": 1072.0,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Transfer for share option exercised during the year",
+      "value": 849.0,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Premium on issue of share under employees stock option scheme",
+      "value": 6405.0,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Remeasurement Gain/(Loss) on defined benefit plans, net of income tax",
+      "value": 24.0,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Transfer to retained earnings",
+      "value": 9.0,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Balance as at 31 March, 2022",
+      "value": null,
+      "is_section": true,
+      "row": 24
+    },
+    {
+      "label": "Balance as at 31 March, 2022 - Total",
+      "value": 98491.0,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Profit for the year",
+      "value": 25552.0,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Dividend paid",
+      "value": -1189.0,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Share options expenses for the year",
+      "value": 1182.0,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Transfer for share option exercised during the year",
+      "value": 593.0,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Premium on issue of share under employees stock option scheme",
+      "value": 3352.0,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Remeasurement Gain/(Loss) on defined benefit plans, net of income tax",
+      "value": -89.0,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "Balance as at 31 March, 2023",
+      "value": null,
+      "is_section": true,
+      "row": 32
+    },
+    {
+      "label": "Balance as at 31 March, 2023 - Total",
+      "value": 127300.0,
+      "is_section": false,
+      "row": 32
+    }
+  ]
+}

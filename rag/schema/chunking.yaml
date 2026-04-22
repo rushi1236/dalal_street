@@ -1,0 +1,836 @@
+# ============================================================================
+# DALAL STREET RAG - CHUNKING SPECIFICATION v2.0 (HYBRID APPROACH)
+# ============================================================================
+# Purpose: Define HOW to chunk structured data for embedding
+# Updated: Phase 1 MVP - Based on Actual Extracted Data
+# Input: Text sections + Tier classifications + Screener data
+# Output: data/processed/chunks/*.json
+# Philosophy: "HYBRID - Embed narratives, attach metrics as metadata"
+# ============================================================================
+
+metadata:
+  version: "2.0.0-hybrid-mvp"
+  created: "2026-02-10"
+  updated: "2026-02-10"
+  phase: "Phase 1 - Foundation (Actual Implementation)"
+  input_scope: "27 text files (5 companies × 3 years × 1-2 sections)"
+  philosophy: |
+    HYBRID APPROACH:
+    ✅ EMBED: Narrative text (Corporate Overview, Operational MD&A)
+    ❌ DON'T EMBED: Financial metrics (attach as metadata)
+    
+    Why? Numbers aren't semantic. "Revenue 35000" has no meaning in vector space.
+    But "Revenue grew 27% driven by commission income" IS semantic.
+    
+    Retrieval: Vector search for "why" questions, metadata filter for "what" questions.
+
+# ============================================================================
+# 1. INPUT SPECIFICATION (ACTUAL DATA)
+# ============================================================================
+input:
+  text_sections:
+    location: "data/processed/text_sections/{Company}/"
+    
+    files_available:
+      corporate_overview:
+        pattern: "FY{23-25}_corporate_overview.txt"
+        companies: "4 of 5 (Asian Paints, Bajaj Finance, Dixon, Titan)"
+        missing: "Zomato (no Chairman/MD letter)"
+        total_files: 12
+      
+      operational_mda:
+        pattern: "FY{23-25}_operational_mda.txt"
+        companies: "5 of 5 (ALL companies including Zomato)"
+        total_files: 15
+      
+      notes_to_financials:
+        status: "NOT EXTRACTED - SKIP"
+        reason: "Not extracted from PDFs in Phase 1"
+    
+    total_text_files: 27
+    
+    metadata_sources:
+      tier_analysis:
+        location: "data/processed/tier_classifications/{Company}_tier_analysis.json"
+        total_files: 5
+        
+        contains:
+          classification:
+            - suggested_tier
+            - expected_tier
+            - confidence
+          
+          metrics_per_year:
+            - revenue, pat, operating_profit
+            - total_assets, total_equity, total_debt
+            - cfo, capex, fcf
+            - roce, roe
+            - operating_margin, pat_margin, ebitda_margin
+          
+          growth_metrics:
+            - revenue_cagr
+            - pat_cagr
+          
+          context:
+            - context_flags (warnings)
+      
+      screener_financials:
+        location: "data/processed/structured/{Company}/screener_financials.json"
+        total_files: 5
+        
+        contains:
+          market_data:
+            - market_cap
+            - current_price
+            - stock_pe, market_cap_cr
+          
+          valuation:
+            - pe_ratio, pb_ratio
+            - dividend_yield
+            - roe, roce (duplicate - prefer tier_analysis)
+      
+      sections_metadata:
+        location: "data/processed/text_sections/{Company}/FY{year}_sections.json"
+        total_files: 15
+        
+        purpose: "Detect which sections exist before chunking"
+        
+        example:
+          Zomato_FY25: |
+            {
+              "operational_mda": {
+                "pages": [41, 42, 43, 44, 45],
+                "text_file": "FY25_operational_mda.txt"
+              },
+              "corporate_overview": null  # Missing for Zomato
+            }
+  
+  raw_financial_statements:
+    location: "data/processed/structured/{Company}/fy{23-25}.json"
+    status: "DO NOT USE - Already extracted into tier_analysis.json"
+    reason: "P&L, Balance Sheet, Cash Flow are pure tables without narrative"
+
+# ============================================================================
+# 2. CHUNKING STRATEGY OVERVIEW (HYBRID APPROACH)
+# ============================================================================
+chunking_philosophy:
+  core_principle: "HYBRID - Embed Narrative, Attach Metrics as Metadata"
+  
+  content_handling:
+    narrative_text:
+      examples: "Corporate Overview, Operational MD&A with context"
+      strategy: "SEMANTIC CHUNKING + EMBED"
+      reason: "Meaningful text - 'margins compressed due to raw material costs'"
+      chunk_size: "1000-2000 chars depending on section"
+      
+    financial_metrics:
+      examples: "Revenue, PAT, ROCE from tier_analysis.json"
+      strategy: "ATTACH AS METADATA (DO NOT EMBED)"
+      reason: "Numbers aren't semantic - '35000' has no vector meaning"
+      storage: "Metadata on EVERY chunk from that company-year"
+    
+    pure_tables:
+      examples: "P&L, Balance Sheet from fy23.json"
+      strategy: "SKIP - Already in tier_analysis.json"
+      reason: "Standalone tables without narrative context"
+  
+  retrieval_patterns:
+    metric_queries:
+      example: "What was Asian Paints revenue in FY25?"
+      strategy: "Direct metadata lookup (NO vector search)"
+      response_time: "<100ms"
+    
+    semantic_queries:
+      example: "Why did margins compress in FY25?"
+      strategy: "Vector search with metadata filter"
+      filter: "section='corporate_overview', year='FY25'"
+    
+    hybrid_queries:
+      example: "High ROCE companies with margin compression"
+      strategy: "Metadata filter (ROCE>20) + Vector search (margin compression)"
+      combines: "Structured filters + semantic search"
+
+# ============================================================================
+# 3. CHUNK SIZE PARAMETERS (UPDATED)
+# ============================================================================
+chunk_size_config:
+  corporate_overview:
+    chunk_size: 2000  # characters
+    chunk_overlap: 400  # 20% overlap
+    priority: "high"
+    
+    rationale: |
+      Chairman/MD letters contain explanations and forward guidance:
+      - "Margins compressed due to raw material inflation AND competitive pricing"
+      - "Capex of ₹2000 Cr for new facility expected by FY27"
+      Need larger chunks to preserve complete causal chains.
+    
+    separators: ["\n\n\n", "\n\n", "\n", ". ", " "]
+    
+    availability: "4 of 5 companies"
+    missing_companies: ["Zomato"]
+    handling: "Skip if file doesn't exist, continue with operational_mda"
+  
+  operational_mda:
+    chunk_size: 1000  # characters
+    chunk_overlap: 200  # 20% overlap
+    priority: "medium"
+    
+    rationale: |
+      MD&A contains factual snippets + narrative context:
+      - "Revenue grew 27% YoY to ₹8,080 Cr driven by commission income..."
+      - Tables WITH explanations (not standalone)
+      Self-contained facts with some context.
+    
+    separators: ["\n\n", "\n", ". ", " "]
+    
+    availability: "5 of 5 companies (100%)"
+    note: "Primary content source for Zomato (no corporate overview)"
+
+# ============================================================================
+# 4. CHUNKING RULES BY CONTENT TYPE
+# ============================================================================
+chunking_rules:
+  
+  # ---------------------------------------------------------------------------
+  # RULE 1: Corporate Overview (SEMANTIC CHUNKING - Large Chunks)
+  # ---------------------------------------------------------------------------
+  corporate_overview:
+    strategy: "SEMANTIC + EMBED"
+    
+    input: |
+      File: text_sections/{Company}/FY{year}_corporate_overview.txt
+      
+      Content:
+        - Chairman's Message
+        - Managing Director's Letter
+        - Strategic initiatives
+        - Business outlook
+      
+      Format:
+        Dear Shareholders, FY25 was transformative...
+        --- PAGE 15 ---
+        Our margins compressed due to raw material inflation...
+        --- PAGE 16 ---
+    
+    detection:
+      step_1: "Read FY{year}_sections.json"
+      step_2: "Check if 'corporate_overview' key exists and not null"
+      step_3: "If exists → chunk, if null → skip with warning"
+    
+    chunking_algorithm:
+      tool: "RecursiveCharacterTextSplitter (LangChain)"
+      
+      parameters:
+        chunk_size: 2000
+        chunk_overlap: 400
+        separators: ["\n\n\n", "\n\n", "\n", ". ", " "]
+        keep_separator: true
+      
+      process: |
+        1. Load text from FY{year}_corporate_overview.txt
+        2. Split using RecursiveCharacterTextSplitter
+        3. For each chunk:
+           a. Extract page numbers from --- PAGE N --- markers
+           b. Generate unique chunk_id
+           c. Attach metadata (company, year, section, tier metrics)
+           d. Validate chunk size < 2400 chars
+        4. Save all chunks
+    
+    chunk_output_schema:
+      chunk_id:
+        format: "{company_lowercase}_{year}_{section}_{sequence:03d}"
+        example: "asian_paints_fy25_corporate_overview_001"
+        uniqueness: "CRITICAL - globally unique"
+      
+      text:
+        type: "string"
+        example: "Dear Shareholders, FY25 margins compressed..."
+        max_length: 2400
+      
+      pages:
+        type: "array of integers"
+        example: [15, 16]
+        extraction: "From --- PAGE N --- markers in text"
+        required: true
+      
+      metadata:
+        company:
+          type: "string"
+          example: "Asian Paints"
+        
+        year:
+          type: "string"
+          example: "FY25"
+        
+        section:
+          type: "string"
+          value: "corporate_overview"
+        
+        priority:
+          type: "string"
+          value: "high"
+        
+        # TIER ANALYSIS METRICS (from tier_analysis.json)
+        suggested_tier:
+          type: "integer"
+          example: 1
+        
+        confidence:
+          type: "string"
+          example: "Medium"
+        
+        # FINANCIAL METRICS (FY25 from tier_analysis.json)
+        revenue:
+          type: "float"
+          example: 34478.23
+        
+        pat:
+          type: "float"
+          example: 3709.71
+        
+        operating_profit:
+          type: "float"
+          example: 6578.82
+        
+        roce:
+          type: "float"
+          example: 32.38
+        
+        roe:
+          type: "float"
+          example: 18.49
+        
+        fcf:
+          type: "float"
+          example: 4014.16
+        
+        # GROWTH METRICS
+        revenue_cagr:
+          type: "float"
+          example: -0.57
+        
+        pat_cagr:
+          type: "float"
+          example: -5.97
+        
+        # CONTEXT
+        context_flags:
+          type: "array of strings"
+          example: ["⚠ Operating margin compressed 3.8pp in FY25"]
+    
+    expected_output:
+      companies: 4
+      years_per_company: 3
+      total_files: 12
+      chunks_per_file: "60-80"
+      total_chunks: "720-960"
+  
+  # ---------------------------------------------------------------------------
+  # RULE 2: Operational MD&A (SEMANTIC CHUNKING - Standard Chunks)
+  # ---------------------------------------------------------------------------
+  operational_mda:
+    strategy: "SEMANTIC + EMBED"
+    
+    input: |
+      File: text_sections/{Company}/FY{year}_operational_mda.txt
+      
+      Content:
+        - Revenue analysis
+        - Expense breakdown
+        - Financial tables WITH narrative
+        - Reconciliation tables
+      
+      Format:
+        --- PAGE 41 ---
+        Revenue grew 27% YoY to ₹8,080 Cr driven by...
+        [Table showing breakdown]
+        --- PAGE 42 ---
+    
+    detection:
+      step_1: "Read FY{year}_sections.json"
+      step_2: "Check if 'operational_mda' key exists"
+      step_3: "Should exist for ALL companies"
+    
+    chunking_algorithm:
+      tool: "RecursiveCharacterTextSplitter (LangChain)"
+      
+      parameters:
+        chunk_size: 1000
+        chunk_overlap: 200
+        separators: ["\n\n", "\n", ". ", " "]
+        keep_separator: true
+      
+      process: |
+        Same as corporate_overview but smaller chunks
+    
+    chunk_output_schema:
+      # Same structure as corporate_overview
+      # Only differences:
+      section: "operational_mda"
+      priority: "medium"
+      chunk_size: ~1000 chars
+    
+    expected_output:
+      companies: 5
+      years_per_company: 3
+      total_files: 15
+      chunks_per_file: "70-90"
+      total_chunks: "1050-1350"
+
+# ============================================================================
+# 5. METADATA ENRICHMENT (CRITICAL)
+# ============================================================================
+metadata_enrichment:
+  purpose: |
+    Attach ALL financial metrics as metadata to EVERY chunk.
+    This enables hybrid queries:
+    - "High ROCE companies" (metadata filter: ROCE > 20)
+    - "with margin compression" (vector search in text)
+  
+  sources:
+    tier_analysis:
+      file: "tier_classifications/{Company}_tier_analysis.json"
+      
+      fields_to_extract:
+        classification:
+          - suggested_tier (int)
+          - expected_tier (int)
+          - confidence (string)
+        
+        fy25_metrics:
+          - revenue (float)
+          - pat (float)
+          - operating_profit (float)
+          - total_assets (float)
+          - total_equity (float)
+          - total_debt (float)
+          - cfo (float)
+          - capex (float)
+          - fcf (float)
+          - roce (float)
+          - roe (float)
+          - operating_margin (float)
+          - pat_margin (float)
+          - ebitda_margin (float)
+          - debt_to_equity (float)
+        
+        growth_metrics:
+          - revenue_cagr (float)
+          - pat_cagr (float)
+        
+        trends:
+          - roce (string: "↑", "↓", "→")
+          - roe (string)
+          - operating_margin (string)
+          - pat_margin (string)
+        
+        context:
+          - context_flags (array of strings)
+    
+    screener_financials:
+      file: "structured/{Company}/screener_financials.json"
+      
+      fields_to_extract:
+        market_data:
+          - market_cap (float)
+          - current_price (float)
+          - stock_pe (float)
+        
+        valuation:
+          - pe_ratio (float)
+          - pb_ratio (float)
+          - dividend_yield (float)
+      
+      note: "ROCE/ROE from screener are duplicates - prefer tier_analysis"
+  
+  attachment_logic:
+    rule: "Attach metadata to EVERY chunk from that company-year"
+    
+    example: |
+      # All chunks from Asian Paints FY25 get:
+      {
+        "company": "Asian Paints",
+        "year": "FY25",
+        "suggested_tier": 1,
+        "revenue": 34478.23,
+        "roce": 32.38,
+        "revenue_cagr": -0.57,
+        "market_cap": 250000,  # from screener
+        ... (all other metrics)
+      }
+  
+  validation:
+    required_fields: ["company", "year", "section", "suggested_tier"]
+    optional_fields: "All financial metrics (some may be null)"
+    fail_if_missing: ["company", "year"]
+
+# ============================================================================
+# 6. PAGE NUMBER EXTRACTION
+# ============================================================================
+page_tracking:
+  status: "CONFIRMED - Page markers present in all text files"
+  
+  marker_format: "--- PAGE N ---"
+  
+  extraction_logic: |
+    1. Parse chunk text for all "--- PAGE N ---" markers
+    2. Extract unique page numbers
+    3. Sort ascending
+    4. Store as array: [15, 16, 17]
+  
+  example:
+    input_text: |
+      Dear Shareholders...
+      --- PAGE 15 ---
+      Our margins compressed...
+      --- PAGE 16 ---
+      Looking ahead...
+    
+    extracted_pages: [15, 16]
+  
+  critical: true
+  reason: "Required for citations - 'According to page 15...'"
+  
+  validation:
+    target: "95%+ chunks have page numbers"
+    metric: "Chunks with pages.length > 0"
+    action_if_missing: "Log warning, continue (don't fail)"
+
+# ============================================================================
+# 7. CHUNK ID GENERATION (CRITICAL)
+# ============================================================================
+chunk_id_strategy:
+  format: "{company_lowercase}_{year}_{section}_{sequence:03d}"
+  
+  components:
+    company_lowercase:
+      source: "metadata.company"
+      transform: "lowercase, replace spaces with underscore"
+      example: "Asian Paints" → "asian_paints"
+    
+    year:
+      source: "metadata.year"
+      format: "fy{23-25}"
+      example: "fy25"
+    
+    section:
+      source: "metadata.section"
+      values: ["corporate_overview", "operational_mda"]
+    
+    sequence:
+      format: "3-digit zero-padded integer"
+      range: "001-999"
+      uniqueness: "Must be unique within company-year-section"
+  
+  examples:
+    - "asian_paints_fy25_corporate_overview_001"
+    - "bajaj_finance_fy24_operational_mda_042"
+    - "zomato_fy23_operational_mda_015"
+  
+  uniqueness:
+    requirement: "CRITICAL - 100% unique across ALL chunks"
+    validation: "Check for duplicates before saving"
+    action_if_duplicate: "FAIL IMMEDIATELY - abort chunking"
+    
+  critical_reminder: |
+    Chunk ID uniqueness caused 90% data loss in Week 1-3 testing.
+    This is the #1 priority - validate BEFORE saving!
+
+# ============================================================================
+# 8. OUTPUT SCHEMA
+# ============================================================================
+output_schema:
+  file_structure:
+    location: "data/processed/chunks/{company_lowercase}_{year}_chunks.json"
+    
+    example_filename: "asian_paints_fy25_chunks.json"
+    
+    total_files: 15  # 5 companies × 3 years
+  
+  json_structure:
+    metadata:
+      company: "string"
+      year: "string (FY23-25)"
+      total_chunks: "integer"
+      sections_chunked: "array of strings"
+      chunk_date: "ISO datetime"
+    
+    chunks:
+      type: "array of chunk objects"
+      
+      chunk_object:
+        chunk_id:
+          type: "string"
+          unique: true
+          example: "asian_paints_fy25_corporate_overview_001"
+        
+        text:
+          type: "string"
+          max_length: 2400
+          example: "Dear Shareholders, FY25 was..."
+        
+        pages:
+          type: "array of integers"
+          example: [15, 16]
+        
+        metadata:
+          type: "object"
+          required_fields:
+            - company
+            - year
+            - section
+            - priority
+            - suggested_tier
+          
+          optional_fields:
+            - All financial metrics from tier_analysis
+            - Market data from screener_financials
+            - Context flags
+
+# ============================================================================
+# 9. IMPLEMENTATION WORKFLOW
+# ============================================================================
+implementation:
+  execution_flow: |
+    FOR each company in [Asian_Paints, Bajaj_Finance, Dixon, Titan, Zomato]:
+      FOR each year in [FY23, FY24, FY25]:
+        
+        # Step 1: Load metadata sources
+        tier_data = load("tier_classifications/{Company}_tier_analysis.json")
+        screener_data = load("structured/{Company}/screener_financials.json")
+        sections_data = load("text_sections/{Company}/{year}_sections.json")
+        
+        # Step 2: Prepare metadata dictionary
+        metadata = extract_metadata(tier_data, screener_data, year)
+        
+        # Step 3: Chunk corporate_overview (if exists)
+        chunks = []
+        if sections_data.corporate_overview exists:
+          text = load("text_sections/{Company}/{year}_corporate_overview.txt")
+          corp_chunks = chunk_text(text, size=2000, overlap=400)
+          for chunk in corp_chunks:
+            chunk.metadata = metadata.copy()
+            chunk.metadata.section = "corporate_overview"
+            chunk.metadata.priority = "high"
+            chunk.pages = extract_pages(chunk.text)
+            chunk.chunk_id = generate_chunk_id(company, year, "corporate_overview", sequence)
+            chunks.append(chunk)
+        
+        # Step 4: Chunk operational_mda (should always exist)
+        text = load("text_sections/{Company}/{year}_operational_mda.txt")
+        mda_chunks = chunk_text(text, size=1000, overlap=200)
+        for chunk in mda_chunks:
+          chunk.metadata = metadata.copy()
+          chunk.metadata.section = "operational_mda"
+          chunk.metadata.priority = "medium"
+          chunk.pages = extract_pages(chunk.text)
+          chunk.chunk_id = generate_chunk_id(company, year, "operational_mda", sequence)
+          chunks.append(chunk)
+        
+        # Step 5: Validate chunks
+        validate_chunk_ids_unique(chunks)
+        validate_pages_present(chunks)
+        validate_metadata_complete(chunks)
+        
+        # Step 6: Save chunks
+        save_json(chunks, "chunks/{company_lowercase}_{year}_chunks.json")
+  
+  validation_checks:
+    - "chunk_id uniqueness (100%)"
+    - "page numbers present (95%+)"
+    - "metadata completeness (100%)"
+    - "chunk size ranges (800-2400 chars)"
+    - "No duplicate text across chunks (within 80% similarity)"
+  
+  error_handling:
+    missing_corporate_overview:
+      scenario: "Zomato has no corporate_overview"
+      action: "Skip section, log warning, continue with operational_mda"
+      log: "INFO: corporate_overview missing for Zomato {year} - skipping"
+    
+    missing_operational_mda:
+      scenario: "Should never happen"
+      action: "FAIL - critical error"
+      log: "ERROR: operational_mda missing for {company} {year}"
+    
+    page_markers_missing:
+      scenario: "Text has no --- PAGE N --- markers"
+      action: "Set pages=[], log warning, continue"
+      log: "WARNING: No page markers in {section} for {company} {year}"
+    
+    duplicate_chunk_id:
+      scenario: "Generated chunk_id already exists"
+      action: "FAIL IMMEDIATELY"
+      log: "ERROR: Duplicate chunk_id: {chunk_id}"
+
+# ============================================================================
+# 10. EXPECTED OUTPUT METRICS
+# ============================================================================
+expected_output:
+  total_chunks: "1,770-2,310"
+  
+  breakdown:
+    corporate_overview:
+      companies: 4
+      years_per_company: 3
+      files: 12
+      chunks_per_file: "60-80"
+      total: "720-960"
+    
+    operational_mda:
+      companies: 5
+      years_per_company: 3
+      files: 15
+      chunks_per_file: "70-90"
+      total: "1050-1350"
+  
+  file_counts:
+    input_text_files: 27
+    input_metadata_files: 10  # 5 tier_analysis + 5 screener
+    output_chunk_files: 15    # 5 companies × 3 years
+  
+  validation_targets:
+    chunk_id_uniqueness: "100%"
+    page_tracking: "95%+"
+    metadata_completeness: "100%"
+    chunk_size_compliance: "95%+ within 800-2400 chars"
+
+# ============================================================================
+# 11. RETRIEVAL INTEGRATION (EMBEDDING STAGE)
+# ============================================================================
+embedding_handoff:
+  output_files: "data/processed/chunks/{company}_{year}_chunks.json (15 files)"
+  
+  expected_by_embedding:
+    - "Unique chunk_id for each chunk"
+    - "Text field ready for embedding"
+    - "Rich metadata for filtering"
+    - "Page numbers for citations"
+  
+  collection_routing:
+    strategy: "Single collection with section filtering"
+    
+    logic: |
+      # Don't create separate collections - use metadata filtering
+      vector_db.add(
+        ids=[chunk.chunk_id],
+        documents=[chunk.text],
+        metadatas=[chunk.metadata]  # Includes section, priority, all metrics
+      )
+  
+  retrieval_patterns:
+    pattern_1_direct_metric:
+      query: "What was Asian Paints revenue in FY25?"
+      strategy: "Direct metadata lookup (NO vector search)"
+      code: |
+        result = get_metadata(
+          company="Asian Paints",
+          year="FY25",
+          field="revenue"
+        )
+      response: "34,478 Cr"
+    
+    pattern_2_semantic:
+      query: "Why did margins compress in FY25?"
+      strategy: "Vector search with metadata filter"
+      code: |
+        results = vector_db.query(
+          query_text="margin compression explanation",
+          filter={
+            "section": "corporate_overview",  # High priority
+            "year": "FY25"
+          },
+          n_results=5
+        )
+    
+    pattern_3_hybrid:
+      query: "High ROCE companies with margin compression"
+      strategy: "Metadata filter + Vector search"
+      code: |
+        results = vector_db.query(
+          query_text="margin compression",
+          filter={
+            "roce": {"$gt": 20},
+            "section": "corporate_overview"
+          },
+          n_results=5
+        )
+
+# ============================================================================
+# 12. SUCCESS CRITERIA
+# ============================================================================
+success_criteria:
+  chunk_generation:
+    target: "100% of text files chunked"
+    metric: "Files chunked / Total text files >= 1.0"
+    expected: "27/27 files chunked"
+  
+  chunk_count:
+    target: "1,770-2,310 total chunks"
+    metric: "Total chunks in expected range"
+  
+  chunk_id_uniqueness:
+    target: "100% unique chunk_ids"
+    metric: "CRITICAL - No duplicates"
+    validation: "Check before saving each file"
+  
+  page_tracking:
+    target: "95%+ chunks have page numbers"
+    metric: "Chunks with pages.length > 0"
+  
+  metadata_completeness:
+    target: "100% chunks have required metadata"
+    required: ["company", "year", "section", "suggested_tier"]
+    metric: "Chunks with all required fields"
+
+# ============================================================================
+# 13. PHASE 2 ENHANCEMENTS
+# ============================================================================
+phase_2_enhancements:
+  features:
+    - "Hierarchical chunking (parent-child relationships)"
+    - "Semantic boundary detection (ML-driven split points)"
+    - "Cross-reference linking ('See Note 35' → link chunks)"
+    - "LLM-generated chunk summaries as metadata"
+    - "Entity extraction (company names, products, facilities)"
+    - "Extract standalone tables from MD&A separately"
+
+# ============================================================================
+# 14. QUICK REFERENCE
+# ============================================================================
+quick_reference:
+  input:
+    text_files: "27 (12 corporate_overview + 15 operational_mda)"
+    metadata_files: "10 (5 tier_analysis + 5 screener)"
+  
+  output:
+    chunk_files: "15 ({company}_{year}_chunks.json)"
+    total_chunks: "~2,000"
+  
+  chunk_sizes:
+    corporate_overview: "2000 chars, 400 overlap"
+    operational_mda: "1000 chars, 200 overlap"
+  
+  priority:
+    high: "corporate_overview"
+    medium: "operational_mda"
+  
+  metadata_sources:
+    tier_analysis: "All financial metrics + tier classification"
+    screener_financials: "Market data (market_cap, PE, PB)"
+  
+  validation_critical:
+    - "chunk_id uniqueness (100%)"
+    - "page tracking (95%+)"
+    - "metadata completeness (100%)"
+
+# ============================================================================
+# END OF CHUNKING SPECIFICATION v2.0
+# ============================================================================
+
+version_history:
+  v1.0.0: "Initial specification - included Notes to Financials"
+  v2.0.0: "HYBRID approach - actual data structure, removed Notes, added metadata enrichment"
+  last_updated: "2026-02-10"
+  next_review: "After chunking implementation complete"

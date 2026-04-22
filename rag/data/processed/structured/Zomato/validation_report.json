@@ -1,0 +1,43 @@
+{
+  "company": "Zomato",
+  "validation_timestamp": "2026-02-08T15:03:04.756696",
+  "overall_status": "PASSED_WITH_WARNINGS",
+  "checks": [
+    {
+      "check_name": "file_presence",
+      "status": "PASSED",
+      "message": "All 3 year files present (fy23, fy24, fy25)"
+    },
+    {
+      "check_name": "text_section_quality",
+      "status": "PASSED",
+      "message": "All text sections meet quality thresholds"
+    }
+  ],
+  "files_validated": [
+    {
+      "file": "fy23.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "Accounting equation: Assets (107677.00) < Equity (194532.00) - impossible"
+      ]
+    },
+    {
+      "file": "fy24.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "Accounting equation: Assets (17898.00) < Equity (20413.00) - impossible"
+      ]
+    },
+    {
+      "file": "fy25.json",
+      "status": "PASSED_WITH_WARNINGS",
+      "errors": [],
+      "warnings": [
+        "Accounting equation: Assets (23922.00) < Equity (30317.00) - impossible"
+      ]
+    }
+  ]
+}

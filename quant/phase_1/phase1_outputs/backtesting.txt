@@ -1,0 +1,447 @@
+================================================================================
+MODEL TRAINING RESULTS - OPTION A (Simple Backtesting)
+================================================================================
+
+Loading feature data...
+
+Training: 2015-2022 (28,352 rows)
+Validation: 2023 (3,920 rows)
+Test: 2024-2025 (3,936 rows)
+
+================================================================================
+MODEL 1: GARCH(1,1)
+================================================================================
+  Training GARCH for ASIANPAINT.NS... ✓
+  Training GARCH for AXISBANK.NS... ✓
+  Training GARCH for BHARTIARTL.NS... ✓
+  Training GARCH for HDFCBANK.NS... ✓
+  Training GARCH for HINDUNILVR.NS... ✓
+  Training GARCH for ICICIBANK.NS... ✓
+  Training GARCH for INFY.NS... ✓
+  Training GARCH for KOTAKBANK.NS... ✓
+  Training GARCH for LT.NS... ✓
+  Training GARCH for MARUTI.NS... ✓
+  Training GARCH for NSEI... ✓
+  Training GARCH for RELIANCE.NS... ✓
+  Training GARCH for SBIN.NS... ✓
+  Training GARCH for TCS.NS... ✓
+  Training GARCH for TITAN.NS... ✓
+  Training GARCH for WIPRO.NS... ✓
+
+Train Performance:
+  RMSE:  0.012973
+  MAE:   0.009423
+  QLIKE: 0.452827
+
+Validation Performance:
+  RMSE:  0.009134
+  MAE:   0.007566
+  QLIKE: 0.483778
+
+Test Performance:
+  RMSE:  0.011021
+  MAE:   0.008189
+  QLIKE: 0.476098
+
+Training time: 0.3 seconds
+Notes: Per-ticker GARCH models. Val/test use last train volatility (simplified).
+
+================================================================================
+MODEL 2: HAR-V
+================================================================================
+  Training on 28,176 samples...
+
+Train Performance:
+  RMSE:  0.012555
+  MAE:   0.008401
+  QLIKE: 0.428984
+
+Validation Performance:
+  RMSE:  0.007739
+  MAE:   0.005882
+  QLIKE: 0.407573
+
+Test Performance:
+  RMSE:  0.010657
+  MAE:   0.007381
+  QLIKE: 0.455499
+
+Training time: 0.0 seconds
+
+HAR-V Coefficients:
+  rv_daily: 0.911554
+  rv_weekly: 6.968515
+  rv_monthly: 12.627381
+  Intercept: 0.007134
+
+Notes: Linear regression on daily/weekly/monthly realized volatility components.
+
+================================================================================
+MODEL 3: LightGBM
+================================================================================
+  Training on 28,352 samples with 28 features...
+
+Train Performance:
+  RMSE:  0.009720
+  MAE:   0.006948
+  QLIKE: 0.342391
+
+Validation Performance:
+  RMSE:  0.007647
+  MAE:   0.005661
+  QLIKE: 0.397332
+
+Test Performance:
+  RMSE:  0.010613
+  MAE:   0.007303
+  QLIKE: 0.451164
+
+Training time: 1.2 seconds
+
+Hyperparameters used:
+  n_estimators: 500
+  max_depth: 5
+  learning_rate: 0.05
+  num_leaves: 31
+
+Feature importance (top 10):
+  nifty_return              901.0000
+  nifty_vol                 833.0000
+  overnight_gap             656.0000
+  squared_return_lag5       637.0000
+  vol_lag22                 585.0000
+  relative_volume           582.0000
+  realized_vol_60d          579.0000
+  volume_change             549.0000
+  vol_lag5                  514.0000
+  squared_return_lag1       513.0000
+
+Notes: Gradient boosting with all 28 features.
+
+================================================================================
+COMPARISON TABLE
+================================================================================
+   Model  Train RMSE  Val RMSE  Test RMSE  Train QLIKE  Val QLIKE  Test QLIKE
+   GARCH    0.012973  0.009134   0.011021     0.452827   0.483778    0.476098
+   HAR-V    0.012555  0.007739   0.010657     0.428984   0.407573    0.455499
+LightGBM    0.009720  0.007647   0.010613     0.342391   0.397332    0.451164
+
+Best model: LightGBM (based on validation RMSE)
+
+================================================================================
+OBSERVATIONS
+================================================================================
+
+✓ Best model on validation: LightGBM
+
+✓ Overfitting analysis:
+  GARCH: Val/Train RMSE ratio = 0.70x (Good)
+  HAR-V: Val/Train RMSE ratio = 0.62x (Good)
+  LightGBM: Val/Train RMSE ratio = 0.79x (Good)
+
+✓ Regime consistency (Val vs Test):
+  GARCH: 20.7% difference (⚠ Different regime)
+  HAR-V: 37.7% difference (⚠ Different regime)
+  LightGBM: 38.8% difference (⚠ Different regime)
+
+================================================================================
+
+✓ Results saved to: /home/rushi/Documents/ML/street/phase1_outputs/models/model_comparison.csv
+(myenv311) rushi@kali-machine:~/Documents/ML/street/src$ python backtesting.py
+
+================================================================================
+BACKTESTING RESULTS - VOLATILITY STRATEGIES COMPARISON
+================================================================================
+
+Strategy Descriptions:
+  1. INVERSE-VOL:  Low-vol → High weight (risk parity)
+  2. MOMENTUM:     High-vol → High weight (risk-seeking)
+  3. EQUAL-WEIGHT: Benchmark (6.67% per stock, buy & hold)
+  4. NIFTY 50:     Market benchmark (buy & hold)
+
+Universe: 15 Large-cap Nifty 50 Stocks (NSEI excluded from portfolio)
+Test Period: 2024-01-01 to 2024-12-31
+Capital: ₹1,00,000
+Transaction Costs: 0.1% per trade
+
+================================================================================
+LOADING DATA
+================================================================================
+
+Loaded data:
+  Training:   2015-2022 (28,352 rows)
+  Validation: 2023 (3,920 rows)
+  Test:       2024 (3,936 rows)
+  Holdout:    2025 (NOT LOADED - remains blind)
+
+================================================================================
+TRAINING LIGHTGBM MODEL
+================================================================================
+
+Training on 28,352 samples with 28 features...
+✓ Model trained successfully
+  Validation RMSE: 0.007647
+
+================================================================================
+GENERATING VOLATILITY PREDICTIONS
+================================================================================
+✓ Predictions added to 3,936 rows
+
+================================================================================
+PHASE 1: WEEKLY REBALANCING TEST
+================================================================================
+
+[1/4] Running Inverse-Vol (Weekly)...
+[2/4] Running Momentum (Weekly)...
+
+STRATEGY: INVERSE-VOL (Weekly)
+--------------------------------------------------------------------------------
+
+Performance Metrics:
+  Starting Capital:        ₹100,000
+  Ending Capital:          ₹96,843
+  Total Return:            -3.16%
+  Annualized Return:       -3.23%
+  Volatility (annual):     8.29%
+  Sharpe Ratio:            -0.39
+  Max Drawdown:            -9.29%
+  Calmar Ratio:            -0.35
+
+  Winning Days:            125/245 (51.0%)
+  Average Win:             +0.36%
+  Average Loss:            -0.40%
+
+  Total Trades:            1455
+  Transaction Costs Paid:  ₹6,288 (6.49% of final capital)
+  GROSS Return (before costs): +3.13%
+
+STRATEGY: MOMENTUM (Weekly)
+--------------------------------------------------------------------------------
+
+Performance Metrics:
+  Starting Capital:        ₹100,000
+  Ending Capital:          ₹98,174
+  Total Return:            -1.83%
+  Annualized Return:       -1.87%
+  Volatility (annual):     8.61%
+  Sharpe Ratio:            -0.22
+  Max Drawdown:            -8.37%
+  Calmar Ratio:            -0.22
+
+  Winning Days:            126/245 (51.4%)
+  Average Win:             +0.37%
+  Average Loss:            -0.40%
+
+  Total Trades:            1455
+  Transaction Costs Paid:  ₹6,349 (6.47% of final capital)
+  GROSS Return (before costs): +4.52%
+
+--------------------------------------------------------------------------------
+KEY FINDING - PHASE 1:
+  Both strategies generated POSITIVE gross alpha:
+    Inverse-Vol: +3.13% gross → -3.16% net
+    Momentum: +4.52% gross → -1.83% net
+
+  Problem identified: Transaction costs (6.5%) exceeded alpha.
+  Diagnosis: Weekly rebalancing too frequent for signal strength.
+
+================================================================================
+PHASE 2: COST SENSITIVITY ANALYSIS (Monthly Rebalancing)
+================================================================================
+
+Hypothesis: Reducing rebalancing frequency will cut costs and improve net returns.
+Test: Re-run same strategies with monthly rebalancing (12x/year vs 52x/year)
+
+[3/6] Running Inverse-Vol (Monthly)...
+[4/6] Running Momentum (Monthly)...
+
+STRATEGY: INVERSE-VOL (Monthly)
+--------------------------------------------------------------------------------
+
+Performance Metrics:
+  Starting Capital:        ₹100,000
+  Ending Capital:          ₹101,880
+  Total Return:            +1.88%
+  Annualized Return:       +1.93%
+  Volatility (annual):     8.35%
+  Sharpe Ratio:            0.23
+  Max Drawdown:            -7.61%
+  Calmar Ratio:            0.25
+
+  Winning Days:            129/245 (52.7%)
+  Average Win:             +0.36%
+  Average Loss:            -0.39%
+
+  Total Trades:            225
+  Transaction Costs Paid:  ₹994 (0.98% of final capital)
+  GROSS Return (before costs): +2.87%
+
+STRATEGY: MOMENTUM (Monthly)
+--------------------------------------------------------------------------------
+
+Performance Metrics:
+  Starting Capital:        ₹100,000
+  Ending Capital:          ₹103,409
+  Total Return:            +3.41%
+  Annualized Return:       +3.49%
+  Volatility (annual):     8.56%
+  Sharpe Ratio:            0.41
+  Max Drawdown:            -7.79%
+  Calmar Ratio:            0.45
+
+  Winning Days:            127/245 (51.8%)
+  Average Win:             +0.38%
+  Average Loss:            -0.38%
+
+  Total Trades:            225
+  Transaction Costs Paid:  ₹1,013 (0.98% of final capital)
+  GROSS Return (before costs): +4.42%
+
+--------------------------------------------------------------------------------
+IMPROVEMENT vs WEEKLY:
+  Inverse-Vol: +5.04 percentage points
+  Momentum: +5.24 percentage points
+
+[5/6] Running Equal-Weight benchmark...
+[6/6] Calculating Nifty 50 benchmark...
+
+STRATEGY: EQUAL-WEIGHT (Buy & Hold)
+--------------------------------------------------------------------------------
+
+Performance Metrics:
+  Starting Capital:        ₹100,000
+  Ending Capital:          ₹106,832
+  Total Return:            +6.83%
+  Annualized Return:       +7.00%
+  Volatility (annual):     13.67%
+  Sharpe Ratio:            0.51
+  Max Drawdown:            -10.37%
+  Calmar Ratio:            0.68
+
+  Winning Days:            126/245 (51.4%)
+  Average Win:             +0.62%
+  Average Loss:            -0.59%
+
+  Total Trades:            15
+  Transaction Costs Paid:  ₹100 (0.09% of final capital)
+  GROSS Return (before costs): +6.93%
+
+STRATEGY: NIFTY 50 (Buy & Hold)
+--------------------------------------------------------------------------------
+
+Performance Metrics:
+  Starting Capital:        ₹100,000
+  Ending Capital:          ₹108,752
+  Total Return:            +8.75%
+  Annualized Return:       +8.98%
+  Volatility (annual):     14.09%
+  Sharpe Ratio:            0.64
+  Max Drawdown:            -10.93%
+  Calmar Ratio:            0.82
+
+  Winning Days:            134/245 (54.7%)
+  Average Win:             +0.59%
+  Average Loss:            -0.63%
+
+  Total Trades:            1
+  Transaction Costs Paid:  ₹0 (0.00% of final capital)
+  GROSS Return (before costs): +8.75%
+
+================================================================================
+COMPARISON TABLE - WEEKLY vs MONTHLY (2024)
+================================================================================
+
+Strategy             Frequency      Net Return   Trades      Costs Gross Return
+------------------------------------------------------------------------------------------
+Inverse-Vol          Weekly             -3.16%     1455 ₹   6,288        3.13%
+Inverse-Vol          Monthly             1.88%      225 ₹     994        2.87%
+Momentum             Weekly             -1.83%     1455 ₹   6,349        4.52%
+Momentum             Monthly             3.41%      225 ₹   1,013        4.42%
+Equal-Weight         Buy & Hold          6.83%       15 ₹     100        6.93%
+Nifty 50             Buy & Hold          8.75%        1 ₹       0        8.75%
+
+------------------------------------------------------------------------------------------
+
+Best Net Return (2024):  Nifty 50             (+8.75%)
+Best Sharpe Ratio:       Nifty 50             (0.64)
+Most Cost-Efficient:     Nifty 50             (0.00% cost ratio)
+
+================================================================================
+POST-MORTEM: ROOT CAUSE ANALYSIS
+================================================================================
+
+Initial Hypothesis:
+  'Volatility forecasting can generate alpha through dynamic position sizing'
+
+What Happened (Weekly Rebalancing):
+  ✗ Inverse-Vol lost -3.16%
+  ✗ Momentum lost -1.83%
+  ✗ Transaction costs (~6.5%) killed gross alpha (~3.1%)
+  ✗ Both underperformed benchmarks significantly
+
+Root Cause Diagnosis:
+  1. Signal Strength: Weak (gross alpha +3-4%)
+  2. Execution Frequency: Too high (52 rebalances/year)
+  3. Cost/Alpha Ratio: ~2:1 (unsustainable)
+  4. Regime Mismatch: 2024 = momentum regime, not pure vol regime
+
+Iteration (Monthly Rebalancing):
+  → Reduced rebalancing frequency by 75%
+  → Inverse-Vol: +1.88% (vs -3.16% weekly)
+  → Momentum: +3.41% (vs -1.83% weekly)
+  → Cost reduction: ~₹5,294 saved
+
+Conclusion:
+  ✓ Cost management IS critical - reducing frequency improved results
+  ✓ Signal exists but requires careful execution
+  → Monthly rebalancing makes strategies viable (positive returns)
+
+================================================================================
+KEY OBSERVATIONS & INSIGHTS (2024)
+================================================================================
+
+1. Did cost reduction fix the strategies?
+   → Inverse-Vol: +5.04 percentage points improvement
+      (Turned positive - +1.88% vs -3.16%)
+   → Momentum: +5.24 percentage points improvement
+      (Turned positive - +3.41% vs -1.83%)
+
+2. What does 2024 performance tell us about regime?
+   → Momentum outperformed Inverse-Vol by 1.53% (monthly comparison)
+   → This suggests 2024 was RISK-ON (high-vol/cyclical stocks rallied)
+   → High-vol stocks led the market
+
+3. Did either strategy beat benchmarks?
+   → vs Equal-Weight (+6.83%):
+      Inverse-Vol: -4.95% ✗ UNDERPERFORMED
+      Momentum: -3.42% ✗ UNDERPERFORMED
+
+4. Lessons learned:
+   → Prediction accuracy (RMSE 0.0076) ≠ profitability
+   → Gross alpha must exceed 2x transaction costs to be viable
+   → Regime matters: Vol-timing strategies are regime-dependent
+   → Simpler strategies (equal-weight) often win due to cost advantage
+
+================================================================================
+SAVING RESULTS
+================================================================================
+✓ Metrics saved to: /home/rushi/Documents/ML/street/phase1_outputs/backtest_results/backtest_comparison_2024_weekly_vs_monthly.csv
+✓ Portfolio values saved to: /home/rushi/Documents/ML/street/phase1_outputs/backtest_results/portfolio_values_2024.csv
+
+================================================================================
+NEXT STEP: 2025 HOLDOUT EVALUATION
+================================================================================
+
+2024 tested ONE year (in-sample period used for strategy iteration).
+2025 will test GENERALIZATION (true out-of-sample, no looking back).
+
+Critical Questions for 2025:
+  1. Does monthly rebalancing work in a DIFFERENT year?
+  2. Is performance regime-dependent (2024 risk-on vs 2025 risk-off)?
+  3. Can either strategy beat benchmarks consistently?
+
+Action: Run `holdout_evaluation.py` ONCE to test on 2025.
+Warning: Do NOT iterate on strategy after seeing 2025 results!
+================================================================================
+
+(myenv311) rushi@kali-machine:~/Documents/ML/street/src$ 

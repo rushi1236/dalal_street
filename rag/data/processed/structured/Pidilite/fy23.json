@@ -1,0 +1,1034 @@
+{
+  "company_name": "Pidilite",
+  "fiscal_year_end": "2023-03-31",
+  "processed_date": "2026-03-07T12:33:39.048047",
+  "source_workbook": "Pidilite_FY23.xlsx",
+  "source_workbook_fy": 23,
+  "BALANCE_SHEET": [
+    {
+      "label": "Pidilite Industries Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "ASSETS",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "1. Non-Current Assets",
+      "value": null,
+      "is_section": true,
+      "row": 7
+    },
+    {
+      "label": "(a) Property, Plant and Equipment",
+      "value": 1690.88,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "(b) Right of Use Assets",
+      "value": 309.9,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "(c) Capital Work-In-Progress",
+      "value": 405.94,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "(d) Goodwill",
+      "value": 1289.76,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "(e) Other Intangible Assets",
+      "value": 1623.54,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "(f) Investments accounted for using equity method",
+      "value": 95.02,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "(g) Financial Assets",
+      "value": null,
+      "is_section": true,
+      "row": 14
+    },
+    {
+      "label": "(i) Investments",
+      "value": 254.63,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "(ii) Loans",
+      "value": 6.2,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "(iii) Other Financial Assets",
+      "value": 68.08,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "(h) Income Tax Assets (net)",
+      "value": 148.44,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "(i) Deferred Tax Assets (net)",
+      "value": 20.15,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "(j) Other Non-Current Assets",
+      "value": 50.96,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Total Non-Current Assets",
+      "value": 5963.5,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "2. Current Assets",
+      "value": null,
+      "is_section": true,
+      "row": 23
+    },
+    {
+      "label": "(a) Inventories",
+      "value": 1817.08,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "(b) Financial Assets",
+      "value": null,
+      "is_section": true,
+      "row": 25
+    },
+    {
+      "label": "(i) Investments",
+      "value": 531.2,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "(ii) Trade Receivables",
+      "value": 1535.27,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "(iii) Cash and Cash Equivalents",
+      "value": 310.16,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "(iv) Bank balances other than (iii) above",
+      "value": 16.49,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "(v) Loans",
+      "value": 27.32,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "(vi) Other Financial Assets",
+      "value": 86.08,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "(c) Current Tax Assets (net)",
+      "value": 0.76,
+      "is_section": false,
+      "row": 32
+    },
+    {
+      "label": "(d) Other Current Assets",
+      "value": 237.16,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "Total Current Assets",
+      "value": 4561.52,
+      "is_section": false,
+      "row": 34
+    },
+    {
+      "label": "TOTAL ASSETS",
+      "value": 10525.02,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "EQUITY AND LIABILITIES",
+      "value": null,
+      "is_section": true,
+      "row": 37
+    },
+    {
+      "label": "EQUITY",
+      "value": null,
+      "is_section": true,
+      "row": 38
+    },
+    {
+      "label": "(a) Equity Share Capital",
+      "value": 50.83,
+      "is_section": false,
+      "row": 39
+    },
+    {
+      "label": "(b) Other Equity",
+      "value": 7161.45,
+      "is_section": false,
+      "row": 40
+    },
+    {
+      "label": "Equity attributable to owners of the Company",
+      "value": 7212.28,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "Non-Controlling Interests",
+      "value": 233.64,
+      "is_section": false,
+      "row": 42
+    },
+    {
+      "label": "Total Equity",
+      "value": 7445.92,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "LIABILITIES",
+      "value": null,
+      "is_section": true,
+      "row": 45
+    },
+    {
+      "label": "1. Non-Current Liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 46
+    },
+    {
+      "label": "(a) Financial Liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 47
+    },
+    {
+      "label": "(i) Borrowings",
+      "value": 0.0,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "(ii) Lease Liabilities",
+      "value": 175.63,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "(iii) Other Financial Liabilities",
+      "value": 14.45,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "(b) Provisions",
+      "value": 80.25,
+      "is_section": false,
+      "row": 51
+    },
+    {
+      "label": "(c) Deferred Tax Liabilities (net)",
+      "value": 398.15,
+      "is_section": false,
+      "row": 52
+    },
+    {
+      "label": "Total Non-Current Liabilities",
+      "value": 668.48,
+      "is_section": false,
+      "row": 53
+    },
+    {
+      "label": "2. Current Liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 55
+    },
+    {
+      "label": "(a) Financial Liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 56
+    },
+    {
+      "label": "(i) Borrowings",
+      "value": 163.26,
+      "is_section": false,
+      "row": 57
+    },
+    {
+      "label": "(ii) Trade Payables - Micro Enterprises and Small Enterprises",
+      "value": 76.56,
+      "is_section": false,
+      "row": 58
+    },
+    {
+      "label": "(ii) Trade Payables - Other Creditors",
+      "value": 987.03,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "(iii) Lease Liabilities",
+      "value": 51.72,
+      "is_section": false,
+      "row": 60
+    },
+    {
+      "label": "(iv) Other Financial Liabilities",
+      "value": 938.06,
+      "is_section": false,
+      "row": 61
+    },
+    {
+      "label": "(b) Other Current Liabilities",
+      "value": 115.19,
+      "is_section": false,
+      "row": 62
+    },
+    {
+      "label": "(c) Provisions",
+      "value": 34.98,
+      "is_section": false,
+      "row": 63
+    },
+    {
+      "label": "(d) Current Tax Liabilities (net)",
+      "value": 43.82,
+      "is_section": false,
+      "row": 64
+    },
+    {
+      "label": "Total Current Liabilities",
+      "value": 2410.62,
+      "is_section": false,
+      "row": 65
+    },
+    {
+      "label": "TOTAL LIABILITIES",
+      "value": 3079.1,
+      "is_section": false,
+      "row": 66
+    },
+    {
+      "label": "TOTAL EQUITY AND LIABILITIES",
+      "value": 10525.02,
+      "is_section": false,
+      "row": 67
+    }
+  ],
+  "PROFIT_AND_LOSS": [
+    {
+      "label": "Pidilite Industries Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "INCOME",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Revenue from Operations",
+      "value": 11799.1,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Other Income",
+      "value": 49.61,
+      "is_section": false,
+      "row": 8
+    },
+    {
+      "label": "Total Income",
+      "value": 11848.71,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "EXPENSES",
+      "value": null,
+      "is_section": true,
+      "row": 11
+    },
+    {
+      "label": "Cost of Materials Consumed",
+      "value": 5958.67,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Purchases of Stock-in-Trade",
+      "value": 862.45,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "Changes in inventories of Finished Goods, Work-in-Progress and Stock-in-Trade",
+      "value": -61.72,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Employee Benefits Expense",
+      "value": 1245.63,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Finance Costs",
+      "value": 47.64,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Depreciation and Amortisation Expense",
+      "value": 269.74,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Other Expenses",
+      "value": 1809.7,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Total Expenses",
+      "value": 10132.11,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "Profit before Share of profit/(loss) of Associates and Joint Venture, Exceptional Items and Tax",
+      "value": 1716.6,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Share of Profit in Associates (net of tax)",
+      "value": 6.64,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Total Share of profit of Associates and Joint Venture",
+      "value": 6.64,
+      "is_section": false,
+      "row": 23
+    },
+    {
+      "label": "Profit before Exceptional Items and Tax",
+      "value": 1723.24,
+      "is_section": false,
+      "row": 24
+    },
+    {
+      "label": "Exceptional Items",
+      "value": 0.0,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Profit before Tax",
+      "value": 1723.24,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Tax Expense",
+      "value": null,
+      "is_section": true,
+      "row": 28
+    },
+    {
+      "label": "Current Tax",
+      "value": 438.17,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Deferred Tax",
+      "value": -3.8,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Net Tax Expense",
+      "value": 434.37,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "Profit for the year",
+      "value": 1288.87,
+      "is_section": false,
+      "row": 33
+    },
+    {
+      "label": "Attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 35
+    },
+    {
+      "label": "Shareholders of the Company",
+      "value": 1273.25,
+      "is_section": false,
+      "row": 36
+    },
+    {
+      "label": "Non-Controlling Interest",
+      "value": 15.62,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Other Comprehensive Income",
+      "value": null,
+      "is_section": true,
+      "row": 39
+    },
+    {
+      "label": "Items that will not be reclassified to profit or loss",
+      "value": null,
+      "is_section": true,
+      "row": 40
+    },
+    {
+      "label": "Remeasurement of Defined Benefit Plan",
+      "value": 1.93,
+      "is_section": false,
+      "row": 41
+    },
+    {
+      "label": "Income tax on remeasurement of defined benefit plan",
+      "value": -0.5,
+      "is_section": false,
+      "row": 42
+    },
+    {
+      "label": "Fair value gain on investment through OCI",
+      "value": 17.11,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "Income tax on fair value gain on investment through OCI",
+      "value": -4.31,
+      "is_section": false,
+      "row": 44
+    },
+    {
+      "label": "Items that will be reclassified to profit or loss",
+      "value": null,
+      "is_section": true,
+      "row": 45
+    },
+    {
+      "label": "Exchange difference on translation of foreign operations",
+      "value": 18.22,
+      "is_section": false,
+      "row": 46
+    },
+    {
+      "label": "Total Other Comprehensive Income/(Loss)",
+      "value": 32.45,
+      "is_section": false,
+      "row": 47
+    },
+    {
+      "label": "Attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 49
+    },
+    {
+      "label": "Shareholders of the Company",
+      "value": 29.47,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "Non-Controlling Interest",
+      "value": 2.98,
+      "is_section": false,
+      "row": 51
+    },
+    {
+      "label": "Total Comprehensive Income for the year",
+      "value": 1321.32,
+      "is_section": false,
+      "row": 53
+    },
+    {
+      "label": "Attributable to",
+      "value": null,
+      "is_section": true,
+      "row": 55
+    },
+    {
+      "label": "Shareholders of the Company",
+      "value": 1302.72,
+      "is_section": false,
+      "row": 56
+    },
+    {
+      "label": "Non-Controlling Interest",
+      "value": 18.6,
+      "is_section": false,
+      "row": 57
+    },
+    {
+      "label": "Earnings Per Equity Share",
+      "value": null,
+      "is_section": true,
+      "row": 59
+    },
+    {
+      "label": "Basic (₹)",
+      "value": 25.05,
+      "is_section": false,
+      "row": 60
+    },
+    {
+      "label": "Diluted (₹)",
+      "value": 25.03,
+      "is_section": false,
+      "row": 61
+    }
+  ],
+  "CASH_FLOW": [
+    {
+      "label": "Pidilite Industries Limited",
+      "value": null,
+      "is_section": true,
+      "row": 1
+    },
+    {
+      "label": "A. CASH FLOWS FROM OPERATING ACTIVITIES",
+      "value": null,
+      "is_section": true,
+      "row": 6
+    },
+    {
+      "label": "Profit before tax",
+      "value": 1723.24,
+      "is_section": false,
+      "row": 7
+    },
+    {
+      "label": "Adjustments for",
+      "value": null,
+      "is_section": true,
+      "row": 8
+    },
+    {
+      "label": "Share of profit from Associates",
+      "value": -6.64,
+      "is_section": false,
+      "row": 9
+    },
+    {
+      "label": "Finance costs",
+      "value": 47.64,
+      "is_section": false,
+      "row": 10
+    },
+    {
+      "label": "Interest income",
+      "value": -7.63,
+      "is_section": false,
+      "row": 11
+    },
+    {
+      "label": "Dividend income",
+      "value": -1.21,
+      "is_section": false,
+      "row": 12
+    },
+    {
+      "label": "Dividend from Associate",
+      "value": 7.45,
+      "is_section": false,
+      "row": 13
+    },
+    {
+      "label": "(Profit)/Loss on disposal of Property, Plant and Equipment",
+      "value": -0.55,
+      "is_section": false,
+      "row": 14
+    },
+    {
+      "label": "Net gain arising on financial assets designated at FVTPL",
+      "value": -18.89,
+      "is_section": false,
+      "row": 15
+    },
+    {
+      "label": "Allowance for Doubtful Debts and Advances (net)",
+      "value": 6.91,
+      "is_section": false,
+      "row": 16
+    },
+    {
+      "label": "Depreciation and Amortisation Expense",
+      "value": 269.74,
+      "is_section": false,
+      "row": 17
+    },
+    {
+      "label": "Unrealised Foreign Exchange Loss/(Gain) (net)",
+      "value": 10.92,
+      "is_section": false,
+      "row": 18
+    },
+    {
+      "label": "Provision for Employee Benefits",
+      "value": 13.8,
+      "is_section": false,
+      "row": 19
+    },
+    {
+      "label": "(Write back)/Provision of Warranties and Others",
+      "value": -11.16,
+      "is_section": false,
+      "row": 20
+    },
+    {
+      "label": "Expense recognised in respect of Equity-Settled Share-Based Payments",
+      "value": 14.13,
+      "is_section": false,
+      "row": 21
+    },
+    {
+      "label": "Operating Profits before Working Capital changes",
+      "value": 2047.75,
+      "is_section": false,
+      "row": 22
+    },
+    {
+      "label": "Movements in Working Capital",
+      "value": null,
+      "is_section": true,
+      "row": 23
+    },
+    {
+      "label": "(Increase)/Decrease in Operating Assets",
+      "value": null,
+      "is_section": true,
+      "row": 24
+    },
+    {
+      "label": "Trade Receivables",
+      "value": -83.75,
+      "is_section": false,
+      "row": 25
+    },
+    {
+      "label": "Inventories",
+      "value": -143.15,
+      "is_section": false,
+      "row": 26
+    },
+    {
+      "label": "Non-Current Loans",
+      "value": -1.15,
+      "is_section": false,
+      "row": 27
+    },
+    {
+      "label": "Current Loans",
+      "value": -10.1,
+      "is_section": false,
+      "row": 28
+    },
+    {
+      "label": "Other Non-Current Financial Assets",
+      "value": -12.93,
+      "is_section": false,
+      "row": 29
+    },
+    {
+      "label": "Other Current Financial Assets",
+      "value": -0.07,
+      "is_section": false,
+      "row": 30
+    },
+    {
+      "label": "Other Non-Current Non Financial Assets",
+      "value": -21.71,
+      "is_section": false,
+      "row": 31
+    },
+    {
+      "label": "Other Current Non Financial Assets",
+      "value": 17.95,
+      "is_section": false,
+      "row": 32
+    },
+    {
+      "label": "Increase/(Decrease) in Operating Liabilities",
+      "value": null,
+      "is_section": true,
+      "row": 33
+    },
+    {
+      "label": "Trade Payables",
+      "value": 31.57,
+      "is_section": false,
+      "row": 34
+    },
+    {
+      "label": "Other Current Financial Liabilities",
+      "value": 156.01,
+      "is_section": false,
+      "row": 35
+    },
+    {
+      "label": "Other Non-Current Financial Liabilities",
+      "value": -5.49,
+      "is_section": false,
+      "row": 36
+    },
+    {
+      "label": "Other Current Non Financial Liabilities",
+      "value": -5.73,
+      "is_section": false,
+      "row": 37
+    },
+    {
+      "label": "Cash generated from Operations",
+      "value": 1969.2,
+      "is_section": false,
+      "row": 38
+    },
+    {
+      "label": "Taxes paid (net of refunds & interest on refund)",
+      "value": -411.63,
+      "is_section": false,
+      "row": 39
+    },
+    {
+      "label": "Net cash generated from Operating Activities [A]",
+      "value": 1557.57,
+      "is_section": false,
+      "row": 40
+    },
+    {
+      "label": "B. CASH FLOWS FROM INVESTING ACTIVITIES",
+      "value": null,
+      "is_section": true,
+      "row": 42
+    },
+    {
+      "label": "Payments for purchase of Property, Plant and Equipment, Other Intangible Assets & CWIP",
+      "value": -505.35,
+      "is_section": false,
+      "row": 43
+    },
+    {
+      "label": "Proceeds from disposal of Property, Plant and Equipment & Other Intangible Assets",
+      "value": 7.63,
+      "is_section": false,
+      "row": 44
+    },
+    {
+      "label": "Payments on purchase of Investments",
+      "value": -1851.16,
+      "is_section": false,
+      "row": 45
+    },
+    {
+      "label": "Proceeds on sale of Investments",
+      "value": 1447.81,
+      "is_section": false,
+      "row": 46
+    },
+    {
+      "label": "Payments for business acquisitions",
+      "value": 0.0,
+      "is_section": false,
+      "row": 47
+    },
+    {
+      "label": "(Increase)/Decrease in Bank Deposits",
+      "value": -4.14,
+      "is_section": false,
+      "row": 48
+    },
+    {
+      "label": "Decrease/(Increase) in Other Bank Balances",
+      "value": 0.05,
+      "is_section": false,
+      "row": 49
+    },
+    {
+      "label": "Interest received",
+      "value": 5.0,
+      "is_section": false,
+      "row": 50
+    },
+    {
+      "label": "Dividend received",
+      "value": 1.21,
+      "is_section": false,
+      "row": 51
+    },
+    {
+      "label": "Net cash used in Investing Activities [B]",
+      "value": -898.95,
+      "is_section": false,
+      "row": 52
+    },
+    {
+      "label": "C. CASH FLOWS FROM FINANCING ACTIVITIES",
+      "value": null,
+      "is_section": true,
+      "row": 54
+    },
+    {
+      "label": "Proceeds from issue of Equity Instruments of the Company",
+      "value": 0.0,
+      "is_section": false,
+      "row": 55
+    },
+    {
+      "label": "Payment of Lease Liabilities",
+      "value": -49.17,
+      "is_section": false,
+      "row": 56
+    },
+    {
+      "label": "Net (Decrease)/Increase in Current Borrowings",
+      "value": -77.56,
+      "is_section": false,
+      "row": 57
+    },
+    {
+      "label": "Net Decrease in Non-Current Borrowings",
+      "value": -2.97,
+      "is_section": false,
+      "row": 58
+    },
+    {
+      "label": "Payment to/(from) Share Capital issued to Minority (net)",
+      "value": 16.14,
+      "is_section": false,
+      "row": 59
+    },
+    {
+      "label": "Dividend paid on Equity Shares",
+      "value": -508.33,
+      "is_section": false,
+      "row": 60
+    },
+    {
+      "label": "Interest paid",
+      "value": -34.54,
+      "is_section": false,
+      "row": 61
+    },
+    {
+      "label": "Net cash used in Financing Activities [C]",
+      "value": -656.43,
+      "is_section": false,
+      "row": 62
+    },
+    {
+      "label": "Net Increase/(Decrease) in Cash and Cash Equivalents [A+B+C]",
+      "value": 2.19,
+      "is_section": false,
+      "row": 64
+    },
+    {
+      "label": "Cash and Cash Equivalents at the beginning of the year",
+      "value": 256.47,
+      "is_section": false,
+      "row": 65
+    },
+    {
+      "label": "Unrealised gain on foreign currency cash and cash equivalents",
+      "value": -0.05,
+      "is_section": false,
+      "row": 66
+    },
+    {
+      "label": "Cash and Cash Equivalents at the beginning of the year",
+      "value": 256.42,
+      "is_section": false,
+      "row": 67
+    },
+    {
+      "label": "Cash and Cash Equivalents at the end of the year",
+      "value": 258.11,
+      "is_section": false,
+      "row": 68
+    },
+    {
+      "label": "Unrealised loss/(gain) on foreign currency cash and cash equivalents",
+      "value": 0.5,
+      "is_section": false,
+      "row": 69
+    },
+    {
+      "label": "Cash and Cash Equivalents at the end of the year",
+      "value": 258.61,
+      "is_section": false,
+      "row": 70
+    },
+    {
+      "label": "Net Increase/(Decrease) in Cash and Cash Equivalents",
+      "value": 2.19,
+      "is_section": false,
+      "row": 71
+    }
+  ],
+  "CHANGES_IN_EQUITY": []
+}

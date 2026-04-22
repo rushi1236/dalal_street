@@ -1,0 +1,8 @@
+finetune/models/
+data/raw/
+data/outputs/
+data/processed/embeddings/
+data/processed/excel_extractions/
+**/__pycache__/
+**/*.pyc
+.env

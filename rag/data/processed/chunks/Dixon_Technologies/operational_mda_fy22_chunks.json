@@ -1,0 +1,1401 @@
+{
+  "metadata": {
+    "company": "Dixon_Technologies",
+    "year": "FY22",
+    "section": "operational_mda",
+    "total_chunks": 29,
+    "chunk_date": "2026-03-09T18:34:46.962135"
+  },
+  "chunks": [
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_001",
+      "text": "Dixon Technologies - FY22\nManagement Discussion & Analysis\n================================================================================",
+      "pages": [],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_002",
+      "text": "--- PAGE 72 ---\nManagement Discussion and Analysis\nIndian EMS Industry\nThe EMS industry has grown in prominence over the last H 2,654 billion (USD 36 Billion) in FY21, and is expected to grow\ndecade particularly in the last five years. The robust growth of to H 9,963 Billion (USD 135 Billion) in FY26 with a CAGR of 30%.\nIndia's electronics industry is primarily driven by huge domestic However, the contribution of Indian EMS companies is around\ndemand for products that can be attributed to a multitude of 40%, which is valued at H 1,069 Billion (USD 14 Billion) in FY21,\nfactors, including growing rising disposable incomes, favourable which is expected to grow at 41% CAGR to reach H 5,978 Billion\nduty structures and large scale public procurement needs (USD 81 Billion) by FY26.\ndriven by Government projects such as broadband connectivity\nTotal addressable market\nto villages, rural electrification and e-governance programs. A\n(USD 36 bn in FY 21)",
+      "pages": [
+        72
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_003",
+      "text": "driven by Government projects such as broadband connectivity\nTotal addressable market\nto villages, rural electrification and e-governance programs. A\n(USD 36 bn in FY 21)\nhuge domestic market and increasing export opportunities have\nplaced the Indian electronics industry in an enviable position on\nthe global map. India is now being recognized for its R&D hubs,\ndesign & engineering services and Electronics System Design\nand Manufacturing (ESDM). India is gaining recognition as one\nof the best low cost destinations for manufacturing. In the recent\nyears, with costs rising in other countries, India has been able to\nfurther expand the benefit on the cost front.\nFor the Electronics industry, the government clearly aims to\nposition India as a global hub for ESDM by encouraging & driving\ncapabilities in the country for developing core components, &\ncreating an enabling environment for the industry to compete\nglobally. Towards this, the Govt. has promoted entire ecosystem",
+      "pages": [
+        72
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_004",
+      "text": "capabilities in the country for developing core components, &\ncreating an enabling environment for the industry to compete\nglobally. Towards this, the Govt. has promoted entire ecosystem\nAddressable market includes Mobile phone, television, Telecom\nof the Indian electronics industry through incentive schemes\n& Networking Computer hardware, Mechanics, Electric Vehicle,\nsuch as;\nHearable & Others\n• Incentive support to companies that are engaged in\nSilicon Semiconductor Fabs, Display Fabs and Compound\nSegment Overview\nSemiconductors / Silicon Photonics / Sensors (including\nMEMS) Fabs Semiconductor Packaging (ATMP / OSAT) and\nI. Consumer electronics\nSemiconductor Design (Design Linked Incentive or DLI);\nTelevision is one of India's fastest growing consumer\n• Production Linked Incentive (PLI) for IT hardware, Large\nelectronics products. TV penetration level in India is\nscale electronics manufacturing, White Goods, Telecom &\napproximately 65%, which is the highest among the",
+      "pages": [
+        72
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_005",
+      "text": "electronics products. TV penetration level in India is\nscale electronics manufacturing, White Goods, Telecom &\napproximately 65%, which is the highest among the\nNetworking Products and others.\nconsumer electronics. The market size of television was 16.3\nMillion units in FY21 & is expected to reach 28.2 Million in\n• Phased Manufacturing Program to promote domestic\nFY 26, at 12% CAGR. Smart TV market size grew by 55-65%\nmanufacturing of Mobile Phones and various sub-\nyear-on-year between 2019 and 2021, mainly driven by the\nassemblies involved in manufacturing of Mobile Phones\navailability of HD content, internet connectivity & declining\n• Scheme for Promotion of Manufacturing of Electronics prices. Dixon is the one of the largest LED TV manufacturer\nComponents and Semiconductors (SPECS) in India with annual capacity of 5.5 Million & have further\nexpanded its annual capacity to 6 Million sets including",
+      "pages": [
+        72
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_006",
+      "text": "Components and Semiconductors (SPECS) in India with annual capacity of 5.5 Million & have further\nexpanded its annual capacity to 6 Million sets including\n• Electronic Manufacturing cluster (EMC) 2.0 backward integration in LCM and SMT lines which is the\nlargest capacity in India catering to around 35% of India’s\nThese incentive schemes will boost investment in the entire requirement\nvalue chain of the Indian electronics industry include designing\nand ensure local availability of components (Integrated Circuits We have a total area of more than 450,000 sq feet in our\n(ICs), Chipsets, System of Chips (SoCs), Systems or IP Core etc. integrated campus at Tirupati which is fully backward\nand enable Indian Electronics industry to be more self-reliant integrated. We are further investing in injection moulding\nand export oriented. Development of local manufacturing unit in the campus in line with our backward integration\necosystem will strengthen the local supply chain thereby strategy.",
+      "pages": [
+        72
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_007",
+      "text": "and export oriented. Development of local manufacturing unit in the campus in line with our backward integration\necosystem will strengthen the local supply chain thereby strategy.\nimproving time to market, reducing lead times, saving precious\nforeign exchange, reducing component and logistics costs, and The Consumer electronics segment is largest segment\nmaking electronics products more affordable in the coming of the company, which contributed 48% of total revenue.\nyears. The total addressable EMS market in India was valued at The revenue was H 5,169 Crore in FY 21-22 as against\n1202\nYF\n41\n22\n6202\nYF\n18\n45\nDixon Technologies (India) Limited\n100%\n50%\n0%\n72",
+      "pages": [
+        72
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_008",
+      "text": "--- PAGE 73 ---\nH 3,856 Crore in the same period of last year, a strong growth The major customers in this segment are Signify, Panasonic,\nof 34%. Operating profit witnessed a growth of 20%, from H Wipro, Bajaj, Syska, Orient, Polycab, Luminous, Crompton\n103 Crore in FY 20-21 to H 125 Crore in FY 21-22 etc.\nDixon has marquee customers including both domestic &\nGlobal brands. The major customers in this segment are\nXiaomi, Samsung, Hisense, VU, Nokia, Panasonic, TCL, Lloyd,\nFlipkart, Philips, Toshiba etc\nLED Monitors: In FY 21-22, We have started manufacturing\nof LED monitors for Dell. & the order book is strong for\ncurrent fiscal year & we expect the margins to be in similar\nrange as LED TV.\nRevenue\n(Crore)\nIII. Home Appliances:\nThe Indian Washing Machine Market is valued around\nH 12,000 Crore in FY22 and expected to grow with 7.3% CAGR\nto reach around H 18,000 Crore by FY 28. With technological\nadvancement in the products and rising number of product",
+      "pages": [
+        73
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_009",
+      "text": "H 12,000 Crore in FY22 and expected to grow with 7.3% CAGR\nto reach around H 18,000 Crore by FY 28. With technological\nadvancement in the products and rising number of product\nvariants available from multiple market players in the\ncountry is driving this growth coupled with rising disposable\nincome and growing household expenses. Rapid growth in\nII. Lighting Products the urbanization and evolving lifestyle of the population in\nthe country also play a vital role in the growth of the Indian\nThe Indian LED lighting market reached a value of US$ 2.8 Washing Machine Market. Increasing purchase power\nBillion in 2021 & expected to reach US$ 9.7 Billion by 2027, & product innovation, are expected to boost the Indian\nexhibiting a CAGR of 23% during FY21-FY27. The escalating Washing Machine Market during the forecast period\ndemand for energy-efficient lighting solutions, along\nwith the introduction of cost-effective smart LED lighting In Semi Automatic Category, company has the largest",
+      "pages": [
+        73
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_010",
+      "text": "demand for energy-efficient lighting solutions, along\nwith the introduction of cost-effective smart LED lighting In Semi Automatic Category, company has the largest\nsolutions with improved controls, is primarily driving the portfolio of 160 odd models ranging from 6 kg -14 kg. We\nIndian LED lighting market. are expanding our capacities to 2.4 Million annually in\nthis category as our additional infrastructure footprint in\nDixon is the largest ODM player in lighting & have the largest Dehradun will be ready in FY 22-FY23, to meet the increased\ncapacity in various SKU’s. In LED bulb we have a capacity demand.. The demand scenario and the order book in this\nof 300 Million which is 50% of the Indian requirement. We vertical looks healthy\nhave already expanded the capacity in battens to 60 Million\n& Downlighter to 18 Million, which is around 50% of total In Fully automatic category, we have a capacity of 0.6 Million",
+      "pages": [
+        73
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_011",
+      "text": "have already expanded the capacity in battens to 60 Million\n& Downlighter to 18 Million, which is around 50% of total In Fully automatic category, we have a capacity of 0.6 Million\nIndian market requirement with 96 variants across 6.5-11 kg with Bosch as our Anchor\ncustomer. We have added new customers in this category &\nWe will start investing under the PLI scheme for have entered into agreements with new customers whose\nmanufacturing of LED Lighting components in FY 22-23 production is likely to commence by Q2, FY23\nthrough our wholly owned subsidiary “Dixon Technologies\nSolutions Pvt Ltd” in line with our backward integration We are now increasingly focussing and investing on making\nstrategy which will make us even more competitive and cost our segment more R&D driven to serve the industry with the\neffective. We will make a total investment of H 100 Crore over latest and innovative technologies\na period of 5 years starting next fiscal year.",
+      "pages": [
+        73
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_012",
+      "text": "effective. We will make a total investment of H 100 Crore over latest and innovative technologies\na period of 5 years starting next fiscal year.\nHome Appliance segment contributed 7% to the total\nLighting Segment contributed 12% of total revenue in FY revenue of the company, while the revenues were H 709\n22, revenues was H 1,284 Crore in FY 22 as against H 1,104 Crore in FY 22 as against H 431 Crore in FY 21, a growth of\nCrore in same period last year and operating profit was H 88 64% & operating profit was H 54 Crore in FY 22 as against\nCrore in FY 22 as against H 97 Crore in FY 21. We have taken H 40 Crore in FY 21, a growth of 36% led by passing on the\ndecisive actions on both the cost and pricing side to mitigate impact of commodity costs to customers, improved operating\nthe inflationary pressures and delivered strong results. leverage & cost optimisation measures\n81-7102\nYF\n91-8102\nYF\n02-9102\nYF\n12-0202\nYF\n22-1202\nYF\nRevenue\n(Crore)\n1,073 1,194 2,095 3,856 5,169\nCAGR:\n48%\n81-7102",
+      "pages": [
+        73
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_013",
+      "text": "81-7102\nYF\n91-8102\nYF\n02-9102\nYF\n12-0202\nYF\n22-1202\nYF\nRevenue\n(Crore)\n1,073 1,194 2,095 3,856 5,169\nCAGR:\n48%\n81-7102\nYF\n91-8102\nYF\n02-9102\nYF\n12-0202\nYF\n22-1202\nYF\n774 919 1,140 1,104 1,284\nCAGR:\n13%\nCorporate\nOverview\nStatutory\nReports\nFinancial\nStatements\nAnnual Report 2021-22\n73",
+      "pages": [
+        73
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_014",
+      "text": "--- PAGE 74 ---\nThe major customers in this segment are Samsung, Godrej, Overall Mobile phone & EMS Division segment contributed\nVoltas- Beko, Panasonic, Lloyd, Flipkart, Haier, Reliance etc. 29% to overall company revenue in FY 22, The Revenue for\nFY 22 was H 3,138 Crore as against H 840 Crore in the same\nperiod of last year, a robust growth of 274%. The operating\nprofits of the segment was H 97 Crore against H 40 Crore\nsame period of last year, up 145%.\nRevenue\n(Crore)\nIV. Mobile Phones & EMS Division :\nIn FY21, the size of the Indian mobile phone market was\nestimated to be 263 Million units by sales volume & expected\nto grow at a CAGR of 11.5%, from FY21 to FY26 to reach 454 V. Set Top Box:\nMillion units by sales volume.\nIn this vertical, we have manufactured set top boxes for Jio\nSmartphone market share is expected to increase by 5-7% (Den & Hathway), Dish TV, Siti cable, Sun TV in FY 21-22 &",
+      "pages": [
+        74
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_015",
+      "text": "In this vertical, we have manufactured set top boxes for Jio\nSmartphone market share is expected to increase by 5-7% (Den & Hathway), Dish TV, Siti cable, Sun TV in FY 21-22 &\nyear-on-year & expected to penetrate 76% of the total reported revenues of H 276 Crore & order book in this vertical\nmarket by FY26, up from 58% in FY21 by sales volume. One looks stable\nof the key factors driving the growth of smart phones is the\nVI. Security Surveillance (Camera & DVR) :\nshrinking price difference between feature phones and smart\nphones. Aside from aesthetics, the increasing popularity of\nThe order book in this segment looks very healthy & we\nsmartphones can be attributed to advancements in higher\nare going in for further capacity expansion from 10 Million\nRAM, high-quality cameras, processors for faster mobile\np.a to 14 Million p.a. in FY 22-23. For this, we are relocating\nphone operation, as well as other functions such as longer\nfrom our existing set up in Tirupati to Kopparthy Electronic",
+      "pages": [
+        74
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_016",
+      "text": "p.a to 14 Million p.a. in FY 22-23. For this, we are relocating\nphone operation, as well as other functions such as longer\nfrom our existing set up in Tirupati to Kopparthy Electronic\nbattery life, better applications and larger screens.\nManufacturing Cluster where we have taken 2 Lac sq ft\nconstructed facility.\nOur Motorola mobile business has now ramped up &\nstabilized with monthly volumes touching 400 k & we have a\nThis segment contributed 4% in overall company revenue in\nstrong order book for both domestic & export markets FY 22, the 50% share of Dixon revenues was H 396 Crore in\nFY 22 as against H 218 Crore in the same period of last year.\nWe have also started manufacturing Nokia’s feature phones\nThe operating profits of the segment was H 15 Crore against\nbusiness in addition to smart phones, the expected monthly\nH 6.1 Crore same period of last year, a growth of 147%\nvolumes once stabilised will be 0.5 Million units.\nIn addition, our Samsung order book for 4G & 5G smart",
+      "pages": [
+        74
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_017",
+      "text": "H 6.1 Crore same period of last year, a growth of 147%\nvolumes once stabilised will be 0.5 Million units.\nIn addition, our Samsung order book for 4G & 5G smart\nphones have increased from 1 Million/month to 1.5 Million/\nmonth & likely to grow to 1.7 Million/ month in FY 22-23\nWe are the first domestic company to achieve the ceiling\nrevenues for FY 21-22 & investment thresholds prescribed\nunder the mobile PLI Scheme & the workings of the same\nhave been audited & appraised & the final report has also\nbeen shared by the project management agency with the\nMinistry of Electronics & we expect to realize the incentive\nclaim in the coming months\n81-7102\nYF\n91-8102\nYF\n02-9102\nYF\n12-0202\nYF\n22-1202\nYF\nRevenue\n(Crore)\n670 355 537 840 3,138\nCAGR:\n47% 81-7102\nYF\n91-8102\nYF\n02-9102\nYF\n12-0202\nYF\n22-1202\nYF\n250 374 396 431 709\nCAGR:\n30%\nRevenue\n(Crore)\n81-7102\nYF\n91-8102\nYF\n02-9102\nYF\n12-0202\nYF\n22-1202\nYF\nDixon Technologies (India) Limited\n49 112 216 218 396\nCAGR:\n69%\n74",
+      "pages": [
+        74
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_018",
+      "text": "--- PAGE 75 ---\nNew opportunities which the company is perusing: X. Inverter controller boards for Air conditioners\nVII. Refrigerators A 40:60 JV has been formed with Rexxam to manufacture\nInverter controller boards for Air conditioners. Rexxam is\nDixon has planned to initially create a capacity of 1.2 Million a design & technology partner for Daikin & bring strength\nDirect cool category which will be further expanded to Frost in PCBA designing. Rexxam wants to make India as a\nFree category (Indian Market is 10 Million in Direct cool & 4 manufacturing hub for its customers for both domestic &\nMillion in other segments) under various product categories export markets.\nof 170L- 235L with multiple features & different star rating\nThe JV Company is a beneficiary under the PLI & will make a\nThe product design have been made, technology partner total investment of H 51 Crore over a period of 5 years.\nhave been finalized & construction will commence soon on",
+      "pages": [
+        75
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_019",
+      "text": "The product design have been made, technology partner total investment of H 51 Crore over a period of 5 years.\nhave been finalized & construction will commence soon on\nthe acquired 20 acres of land in Greater Noida & orders for We have finalized the manufacturing location in Noida and\nthe machinery will be placed in FY 22-23. We have started production to commence under the JV in FY 22-23. Revenue\nengaging with various potential customers & the mass potential is quite immense with a healthy EBITDA margin &\nproduction is most likely to commence in FY 23-24 strong return ratios\nVIII. Laptops & Tablets/ IT Hardware Products XI. Wearables & Hearables :\nWe started manufacturing laptops for “Acer” in Dec 21 with a Indian market is the 3rd largest market globally & one of the\nhealthy order book & we are also in advance stages to close an fastest growing markets in Wearables\nagreement for manufacturing of Tablets with one of the largest\nWe have entered into a 50:50 JV with Imagine Marketing",
+      "pages": [
+        75
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_020",
+      "text": "agreement for manufacturing of Tablets with one of the largest\nWe have entered into a 50:50 JV with Imagine Marketing\nbrands & the production is likely to commence in FY 22-23\nLimited for its flagship brand “boAt” for manufacturing\nDixon is one of the beneficiaries under the PLI for “IT “Wearables & Hearables”.\nHardware products” & have achieved the thresholds for\nCurrently, we are manufacturing True Wireless Stereo (TWS)\ninvestment and revenue for FY 21-22. We are keenly waiting\nof boAt and will be shifting the manufacturing to a new plant\nfor the revised PLI to be announced with a bigger basket of\nin Noida & would also start production of “Neckbands” . As\nincentives.\nthe partnership strengthens more product categories like “\nIX. Telecom & Networking Products Bluetooth speakers” & “ Smart watches” which has a high\ngrowth market will also get manufactured.\nWe have a 51:49 JV with Beetel for manufacturing of\nTelecom & Networking products under the PLI scheme of",
+      "pages": [
+        75
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_021",
+      "text": "growth market will also get manufactured.\nWe have a 51:49 JV with Beetel for manufacturing of\nTelecom & Networking products under the PLI scheme of\nthe government. Currently, Our operations has started for\nmanufacturing the ONT’s, Modem, routers for Airtel & have\na very strong order book in this vertical.\nSegment Overview & Financial Overview\nVerticals Product/Services Revenue\nConsumer Electronics LED TVs, AC PCB 34% YoY growth from H 3,856crores in FY 20-21 to H 5,169 Crore in FY 21-22\nHome Appliance Washing Machines 64% YoY growth from H 431 Crore in FY 20-21 to H 709 Crore in FY 21-22\nLighting Products LED Bulbs, Battens, 16% YoY degrowth from H 1,104 Crore in FY 20-21 to H 1,284 Crore in FY 21-22\nDownlighters etc\nMobile Phones & EMS Feature & Smart Phones, 274% YoY growth from H 840 Crore in FY 20-21 to H 3,138 Crore in FY 21-22\nMedical Electronics, Set top\nboxes, IT products, Telecom",
+      "pages": [
+        75
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_022",
+      "text": "Downlighters etc\nMobile Phones & EMS Feature & Smart Phones, 274% YoY growth from H 840 Crore in FY 20-21 to H 3,138 Crore in FY 21-22\nMedical Electronics, Set top\nboxes, IT products, Telecom\nSecurity Systems CCTV camera and Digital 82% YoY growth from H 218 Crore in FY 20-21 to H 396 Crore in FY 21-22\nVideo Recorders (DVRs)\nCorporate\nOverview\nStatutory\nReports\nFinancial\nStatements\nAnnual Report 2021-22\n75",
+      "pages": [
+        75
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_023",
+      "text": "--- PAGE 76 ---\nDixon Technologies (India) Limited\nFinancial Overview\n(H in Lakhs)\n31-Mar-22 31-Mar-21\nTotal Income (H Crore)* 10,701 6,450\nEBITDA (H Crore)* 383 288\nPAT (H Crore)* 190 160\nNet Debt equity ratio** 0.1 (0.01)\nInterest Coverage Ratio# 6.8 8.9\nCurrent Ratio## 1.2 1.1\nDebtor turnover days! 41 46\nInventory turnover days!! 31 26\nOperating Profit Margin^ 3.5% 4.4%\nNet Profit Margin^^ 1.8% 2.5%\nReturn on Net worth^! 21.9% 25.0%\n**(Long term borrowing + short term borrowing + current maturities less current investment, cash and bank balance)/ Total Equity\n#Finance cost/ EBIT\n##Current assets/ current liabilities\n!Average receivables/ income from operations x 365 days\n!!Average receivable / income from operations x 365 days\n^Operating profit/Income from operation\n^^PAT/Income from operation\n^!Net Profit / Average Shareholder fund\nODM % share in Revenue\nConsumer Lighting Home\nYears\nelectronics Products Appliances\nFY 2022 4% 91% 100%\nFY 2021 5% 90% 100%\nFY 2020 6% 87% 100%",
+      "pages": [
+        76
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_024",
+      "text": "^!Net Profit / Average Shareholder fund\nODM % share in Revenue\nConsumer Lighting Home\nYears\nelectronics Products Appliances\nFY 2022 4% 91% 100%\nFY 2021 5% 90% 100%\nFY 2020 6% 87% 100%\nFY 2019 9% 71% 100%\nFY 2018 6% 40% 100%\nFY 2017 12% 45% 100%\nRisk Mitigation Client Concentration Risk\nGlobalization Risk Depending on limited number of clients for a majority share of\nthe revenue poses a risk to the company. This risk is in terms\nThe electronics industry of India faces tough competition by the of the fact that company may lose any of its key customers or\nelectronic goods imported from China. Cheap imports from China a problem in the customer’s business may affect the company\nwill further pose a challenge in front of the electronics industry. as well.\nExperience Regulatory Risk\nExperience matters the most when it comes to identifying The business in which Dixon deals in, requires the company to",
+      "pages": [
+        76
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_025",
+      "text": "Experience Regulatory Risk\nExperience matters the most when it comes to identifying The business in which Dixon deals in, requires the company to\nthe right opportunities for business of the company. It is also obtain or renew permits and licenses in a timely manner. The\nimportant to work in a direction that will help to capture the failure to do so may poses a risk to the company’s revenue.\nopportunity available.\nTechnology Risk\nIndustry Risk\nThe business in which Dixon deals in is affected with rapid change\nIndustry risk is when the industry has a whole may reach at a in technology. The company has to adopt dynamic changes in\nstagnant or declining position. This risk will not only affect a technology under electronics industry. The company has to be\nparticular company but it will also affect the industry in which up to date with the rapidly changing technologies.\ncompany deals in.\n76",
+      "pages": [
+        76
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_026",
+      "text": "--- PAGE 77 ---\nDixon has installed measures which lead to a cost-effective way is planning to launch fully automatic washing machines to be in\nof production. Moreover, the company’s aim to emerge as a cost- line with the change in technology.\nefficient player and attain cost leadership will help it mitigate any\nglobal economic risks.\nInternal Control System\nThe company is in the electronics business since 1993, thus\nThe Company has an effective and reliable internal control having an experience of nearly 30 years. Company’s senior\nsystem commensurate with the size of its operations. At the\nmanagement has an average experience of about 30 years\nsame time, it adheres to local statutory requirements for orderly\nin the industry. This allows the company to capture the right\nand efficient conduct of business, safeguarding of assets, the\nopportunities at right time.\ndetection and prevention of frauds and errors, adequacy and",
+      "pages": [
+        77
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_027",
+      "text": "and efficient conduct of business, safeguarding of assets, the\nopportunities at right time.\ndetection and prevention of frauds and errors, adequacy and\nDixon is in the industry of electronics. With rise in standard of completeness of accounting records and timely preparation of\nliving of people, and a change in lifestyle electronics industry is reliable financial information. The efficacy of the internal checks\nexpected to grow in the years to come. The industry may face a and control systems is validated by self-audits and internal as\nchange in preference but it will never cease to exist. well as statutory auditors.\nDixon has successfully maintained a strong relationship with\nHuman Resource\nits key customers. Some of its customers are connected with\nthe company since last 10-12 years. Also, Dixon is constantly\nPeople remain the most valuable asset of your Company. Your\nexpanding its customer base which will help it to deal with this",
+      "pages": [
+        77
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_028",
+      "text": "the company since last 10-12 years. Also, Dixon is constantly\nPeople remain the most valuable asset of your Company. Your\nexpanding its customer base which will help it to deal with this\nCompany follows a policy of building strong teams of talented\nrisk.\nprofessionals. Your Company continues to build on its capabilities\nThe company has made it sure to obtain or renew its licenses, in getting the right talent to support different products and\npermits, consents, and approvals from the government. This is geographies and is taking effective steps to retain the talent. It\nbeing done in a manner so that Dixon’s approvals are not delayed has built an open, transparent and meritocratic culture to nurture\nand thus there is no effect on the operations of company. this asset. For more details refer initial section of the Annual\nReport.\nThe company has always moved ahead with changing technology.\nIts R&D centers is equipped with the latest technology. Moreover,\nOutlook",
+      "pages": [
+        77
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    },
+    {
+      "chunk_id": "dixon_technologies_fy22_operational_mda_029",
+      "text": "Report.\nThe company has always moved ahead with changing technology.\nIts R&D centers is equipped with the latest technology. Moreover,\nOutlook\nthe company has expanded its product portfolio along with a\nchange in technology in the market. For example, the company\nFor outlook kindly refer the Director’s Report.\nCorporate\nOverview\nStatutory\nReports\nFinancial\nStatements\nAnnual Report 2021-22\n77",
+      "pages": [
+        77
+      ],
+      "metadata": {
+        "company": "Dixon_Technologies",
+        "year": "FY22",
+        "suggested_tier": 1,
+        "expected_tier": 2,
+        "confidence": "MEDIUM",
+        "revenue": 10697.08,
+        "pat": 190.17,
+        "operating_profit": 298.91,
+        "total_assets": 4277.17,
+        "total_equity": 997.33,
+        "total_debt": 297.32,
+        "cfo": 272.74,
+        "capex": 420.64,
+        "fcf": -147.9,
+        "roce": 23.09,
+        "roe": 19.07,
+        "operating_margin": 2.79,
+        "pat_margin": 1.78,
+        "ebitda_margin": 3.58,
+        "debt_to_equity": 0.3,
+        "revenue_cagr": 53.73,
+        "pat_cagr": 79.26,
+        "trends": {
+          "roce": "→",
+          "roe": "→",
+          "cfo": "→",
+          "pat_margin": "→"
+        },
+        "context_flags": [
+          "Capex >241.7% of revenue in FY25 (Rs.93935 Cr)",
+          "PAT declined 97.0% in FY25",
+          "ROCE declined 22.6pp from FY22→FY25 (23.1%→0.5%)",
+          "Revenue changed 11297.5% between FY22→FY23 (possible M&A/demerger)"
+        ],
+        "market_cap": 73261.65,
+        "current_price": 12072.3,
+        "face_value": 2.0,
+        "section": "operational_mda",
+        "priority": "medium"
+      }
+    }
+  ]
+}

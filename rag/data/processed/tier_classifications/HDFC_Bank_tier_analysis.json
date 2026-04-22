@@ -1,0 +1,503 @@
+{
+  "company": "HDFC_Bank",
+  "canonical_name": "HDFC Bank Limited",
+  "sector": "Commercial Banking",
+  "suggested_tier": 1,
+  "expected_tier": 1,
+  "confidence": "MEDIUM",
+  "is_nbfc": false,
+  "is_banking": true,
+  "analysis_date": "2026-03-09T22:36:57",
+  "fy22": {
+    "revenue": 135936.41,
+    "pat": 38052.75,
+    "pbt": 50873.38,
+    "finance_costs": 58584.33,
+    "depreciation": 1680.73,
+    "operating_profit": 109457.70999999999,
+    "total_assets": 2122934.3,
+    "total_equity": 247326.16999999998,
+    "total_debt": 1784969.53,
+    "inventories": null,
+    "receivables": null,
+    "payables": null,
+    "cfo": -11959.57,
+    "capex": null,
+    "_revenue_source": "screener",
+    "_pat_source": "screener",
+    "_pbt_source": "screener",
+    "_depreciation_source": "screener",
+    "_finance_costs_source": "screener",
+    "_operating_profit_source": "screener",
+    "_total_equity_source": "screener",
+    "_cfo_source": "screener",
+    "capital_employed": 2032295.7,
+    "ebitda": 111138.43999999999,
+    "fcf": null,
+    "roce": null,
+    "roe": 15.385654498268423,
+    "roa": 1.7924600869654799,
+    "pat_margin": 27.99305204543801,
+    "operating_margin": 80.52125990380354,
+    "ebitda_margin": 81.75766889827382,
+    "debt_to_equity": 7.2170669606050994,
+    "_total_assets_source": "screener",
+    "_total_debt_source": "screener"
+  },
+  "fy23": {
+    "revenue": 170754.05,
+    "pat": 45997.11,
+    "pbt": 61498.39,
+    "finance_costs": 77779.94,
+    "depreciation": 2345.47,
+    "operating_profit": 139278.33000000002,
+    "total_assets": 2530432.44,
+    "total_equity": 289437.5,
+    "total_debt": 2139211.91,
+    "inventories": null,
+    "receivables": null,
+    "payables": null,
+    "cfo": 20813.7,
+    "capex": null,
+    "_revenue_source": "screener",
+    "_pat_source": "screener",
+    "_pbt_source": "screener",
+    "_depreciation_source": "screener",
+    "_finance_costs_source": "screener",
+    "_operating_profit_source": "screener",
+    "_total_equity_source": "screener",
+    "_cfo_source": "screener",
+    "capital_employed": 2428649.41,
+    "ebitda": 141623.80000000002,
+    "fcf": null,
+    "roce": null,
+    "roe": 15.89189721442453,
+    "roa": 1.8177568890161717,
+    "pat_margin": 26.937639253651675,
+    "operating_margin": 81.56663341220897,
+    "ebitda_margin": 82.94022894332522,
+    "debt_to_equity": 7.39092864608076,
+    "_total_assets_source": "screener",
+    "_total_debt_source": "screener"
+  },
+  "fy24": {
+    "revenue": 283649.02,
+    "pat": 64062.04,
+    "pbt": 76568.6,
+    "finance_costs": 154138.55,
+    "depreciation": 3092.08,
+    "operating_profit": 230707.15,
+    "total_assets": 4030194.26,
+    "total_equity": 456395.25,
+    "total_debt": 3107502.74,
+    "inventories": null,
+    "receivables": null,
+    "payables": null,
+    "cfo": 19069.34,
+    "capex": null,
+    "_revenue_source": "screener",
+    "_pat_source": "screener",
+    "_pbt_source": "screener",
+    "_depreciation_source": "screener",
+    "_finance_costs_source": "screener",
+    "_operating_profit_source": "screener",
+    "_total_equity_source": "screener",
+    "_cfo_source": "screener",
+    "capital_employed": 3563897.99,
+    "ebitda": 233799.22999999998,
+    "fcf": null,
+    "roce": null,
+    "roe": 14.03652645377006,
+    "roa": 1.5895521621828723,
+    "pat_margin": 22.58496785922264,
+    "operating_margin": 81.33542996200022,
+    "ebitda_margin": 82.42553772969143,
+    "debt_to_equity": 6.8087972870006865,
+    "_total_assets_source": "screener",
+    "_total_debt_source": "screener"
+  },
+  "fy25": {
+    "revenue": 336367.43,
+    "pat": 70792.25,
+    "pbt": 96242.05,
+    "finance_costs": 183894.2,
+    "depreciation": 3805.23,
+    "operating_profit": 280136.25,
+    "total_assets": 4392109.83,
+    "total_equity": 521789.38999999996,
+    "total_debt": 3345503.8,
+    "inventories": null,
+    "receivables": null,
+    "payables": null,
+    "cfo": 127241.84,
+    "capex": null,
+    "_revenue_source": "screener",
+    "_pat_source": "screener",
+    "_pbt_source": "screener",
+    "_depreciation_source": "screener",
+    "_finance_costs_source": "screener",
+    "_operating_profit_source": "screener",
+    "_total_equity_source": "screener",
+    "_cfo_source": "screener",
+    "capital_employed": 3867293.19,
+    "ebitda": 283941.48,
+    "fcf": null,
+    "roce": null,
+    "roe": 13.567207642915086,
+    "roa": 1.6118050945916351,
+    "pat_margin": 21.04610722863388,
+    "operating_margin": 83.28281070494845,
+    "ebitda_margin": 84.41408254063123,
+    "debt_to_equity": 6.411597982090054,
+    "_total_assets_source": "screener",
+    "_total_debt_source": "screener"
+  },
+  "multi_year": {
+    "roce_by_year": {
+      "FY22": null,
+      "FY23": null,
+      "FY24": null,
+      "FY25": null
+    },
+    "roe_by_year": {
+      "FY22": 15.385654498268423,
+      "FY23": 15.89189721442453,
+      "FY24": 14.03652645377006,
+      "FY25": 13.567207642915086
+    },
+    "pat_by_year": {
+      "FY22": 38052.75,
+      "FY23": 45997.11,
+      "FY24": 64062.04,
+      "FY25": 70792.25
+    },
+    "cfo_by_year": {
+      "FY22": -11959.57,
+      "FY23": 20813.7,
+      "FY24": 19069.34,
+      "FY25": 127241.84
+    },
+    "fcf_by_year": {
+      "FY22": null,
+      "FY23": null,
+      "FY24": null,
+      "FY25": null
+    },
+    "revenue_by_year": {
+      "FY22": 135936.41,
+      "FY23": 170754.05,
+      "FY24": 283649.02,
+      "FY25": 336367.43
+    },
+    "roce_years_above_18": 0,
+    "roce_years_above_15": 0,
+    "roe_years_above_15": 2,
+    "fcf_positive_years": 0,
+    "fcf_data_years": 0,
+    "cfo_positive_years": 3,
+    "op_profit_positive_years": 3,
+    "pat_positive_years": 3,
+    "revenue_cagr_3y": 35.25688467401933,
+    "pat_cagr_3y": 22.98908088325502,
+    "pat_cagr_note": null,
+    "revenue_yoy_fy25": 18.585789578966278,
+    "pat_yoy_fy25": 10.505769095083451,
+    "pat_margin_compression_pp": -1.5388606305887613,
+    "roce_trend": "unknown",
+    "roe_trend": "down",
+    "cfo_trend": "up",
+    "pat_margin_trend": "down",
+    "discontinuity": {
+      "discontinuous": true,
+      "reason": "Revenue changed 66.1% between FY23->FY24 (possible M&A/demerger)"
+    },
+    "context_flags": [
+      "CFO/FCF demotion logic suppressed: loan disbursements flow through operating cash for lenders",
+      "Revenue changed 66.1% between FY23->FY24 (possible M&A/demerger)"
+    ]
+  },
+  "tier1_checklist": {
+    "roce_or_roe_check": {
+      "label": "ROE >=15% for 2+ years (NBFC/Bank: ROE replaces ROCE)",
+      "value": 2,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 15.385654498268423,
+        "FY23": 15.89189721442453,
+        "FY24": 14.03652645377006,
+        "FY25": 13.567207642915086
+      },
+      "note": "ROE used as capital efficiency proxy"
+    },
+    "nim_check": {
+      "label": "NIM >=3.5% (Bank threshold)",
+      "value": null,
+      "threshold": 3.5,
+      "unit": "%",
+      "result": "SKIP",
+      "note": "banking_metrics.nim unavailable in structured FY files"
+    },
+    "roe_check": {
+      "label": "ROE >=15% for 2+ years",
+      "value": 2,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 15.385654498268423,
+        "FY23": 15.89189721442453,
+        "FY24": 14.03652645377006,
+        "FY25": 13.567207642915086
+      }
+    },
+    "pat_cagr_check": {
+      "label": "PAT CAGR 3Y >=12%",
+      "value": 22.98908088325502,
+      "threshold": 12.0,
+      "unit": "%",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 38052.75,
+        "FY23": 45997.11,
+        "FY24": 64062.04,
+        "FY25": 70792.25
+      }
+    },
+    "fcf_check": {
+      "label": "FCF positive in 2 of 3 years",
+      "value": null,
+      "threshold": 2,
+      "unit": "years",
+      "result": "SKIP",
+      "note": "Suppressed for lenders: loan-book growth distorts CFO/FCF and does not indicate cash burn"
+    },
+    "revenue_check": {
+      "label": "Revenue stable or growing (CAGR >= -5%)",
+      "value": 35.25688467401933,
+      "threshold": -5.0,
+      "unit": "% CAGR",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 135936.41,
+        "FY23": 170754.05,
+        "FY24": 283649.02,
+        "FY25": 336367.43
+      }
+    },
+    "overall": {
+      "pass": true,
+      "passes": [
+        "roce_or_roe_check",
+        "roe_check",
+        "pat_cagr_check",
+        "revenue_check"
+      ],
+      "fails": [],
+      "skips": [
+        "nim_check",
+        "fcf_check"
+      ],
+      "summary": "4 pass, 0 fail, 2 skip -> PASS"
+    }
+  },
+  "tier2_checklist": {
+    "revenue_cagr_check": {
+      "label": "Revenue CAGR 3Y >=25%",
+      "value": 35.25688467401933,
+      "threshold": 25.0,
+      "unit": "%",
+      "result": "PASS"
+    },
+    "op_profit_check": {
+      "label": "Operating profit positive in 2+ of 3 years",
+      "value": 3,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS"
+    },
+    "pat_positive_check": {
+      "label": "PAT positive in 2 of 3 years",
+      "value": 3,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 38052.75,
+        "FY23": 45997.11,
+        "FY24": 64062.04,
+        "FY25": 70792.25
+      }
+    },
+    "cfo_check": {
+      "label": "CFO positive or improving trend",
+      "positive_years": 3,
+      "trend": "up",
+      "result": "SKIP",
+      "by_year": {
+        "FY22": -11959.57,
+        "FY23": 20813.7,
+        "FY24": 19069.34,
+        "FY25": 127241.84
+      },
+      "note": "Suppressed for lenders: operating cash is balance-sheet driven"
+    },
+    "roce_check": {
+      "label": "ROCE >=12% OR improving trend",
+      "value": null,
+      "threshold": 12.0,
+      "trend": "unknown",
+      "result": "SKIP",
+      "by_year": {
+        "FY22": null,
+        "FY23": null,
+        "FY24": null,
+        "FY25": null
+      },
+      "note": "ROCE is not meaningful for banks/NBFCs"
+    },
+    "overall": {
+      "pass": true,
+      "passes": [
+        "revenue_cagr_check",
+        "op_profit_check",
+        "pat_positive_check"
+      ],
+      "fails": [],
+      "skips": [
+        "cfo_check",
+        "roce_check"
+      ],
+      "summary": "3 pass, 0 fail, 2 skip -> PASS"
+    }
+  },
+  "tier3_checklist": {
+    "revenue_cagr_check": {
+      "label": "Revenue CAGR 3Y >=40% (hyper-growth)",
+      "value": 35.25688467401933,
+      "threshold": 40.0,
+      "unit": "%",
+      "result": "FAIL"
+    },
+    "gross_margin_check": {
+      "label": "Operating margin stable or improving (<=2pp compression)",
+      "fy22": 80.52125990380354,
+      "fy25": 83.28281070494845,
+      "delta_pp": 2.76,
+      "result": "PASS"
+    },
+    "cash_burn_check": {
+      "label": "Cash burn slowing (CFO/FCF improving)",
+      "cfo_trend": "up",
+      "fcf_fy22": null,
+      "fcf_fy25": null,
+      "result": "SKIP",
+      "note": "Suppressed for lenders: operating cash reflects credit growth rather than burn"
+    },
+    "overall": {
+      "pass": false,
+      "passes": [
+        "gross_margin_check"
+      ],
+      "fails": [
+        "revenue_cagr_check"
+      ],
+      "skips": [
+        "cash_burn_check"
+      ],
+      "summary": "1 pass, 1 fail, 1 skip -> FAIL"
+    }
+  },
+  "active_checklist": {
+    "roce_or_roe_check": {
+      "label": "ROE >=15% for 2+ years (NBFC/Bank: ROE replaces ROCE)",
+      "value": 2,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 15.385654498268423,
+        "FY23": 15.89189721442453,
+        "FY24": 14.03652645377006,
+        "FY25": 13.567207642915086
+      },
+      "note": "ROE used as capital efficiency proxy"
+    },
+    "nim_check": {
+      "label": "NIM >=3.5% (Bank threshold)",
+      "value": null,
+      "threshold": 3.5,
+      "unit": "%",
+      "result": "SKIP",
+      "note": "banking_metrics.nim unavailable in structured FY files"
+    },
+    "roe_check": {
+      "label": "ROE >=15% for 2+ years",
+      "value": 2,
+      "threshold": 2,
+      "unit": "years",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 15.385654498268423,
+        "FY23": 15.89189721442453,
+        "FY24": 14.03652645377006,
+        "FY25": 13.567207642915086
+      }
+    },
+    "pat_cagr_check": {
+      "label": "PAT CAGR 3Y >=12%",
+      "value": 22.98908088325502,
+      "threshold": 12.0,
+      "unit": "%",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 38052.75,
+        "FY23": 45997.11,
+        "FY24": 64062.04,
+        "FY25": 70792.25
+      }
+    },
+    "fcf_check": {
+      "label": "FCF positive in 2 of 3 years",
+      "value": null,
+      "threshold": 2,
+      "unit": "years",
+      "result": "SKIP",
+      "note": "Suppressed for lenders: loan-book growth distorts CFO/FCF and does not indicate cash burn"
+    },
+    "revenue_check": {
+      "label": "Revenue stable or growing (CAGR >= -5%)",
+      "value": 35.25688467401933,
+      "threshold": -5.0,
+      "unit": "% CAGR",
+      "result": "PASS",
+      "by_year": {
+        "FY22": 135936.41,
+        "FY23": 170754.05,
+        "FY24": 283649.02,
+        "FY25": 336367.43
+      }
+    },
+    "overall": {
+      "pass": true,
+      "passes": [
+        "roce_or_roe_check",
+        "roe_check",
+        "pat_cagr_check",
+        "revenue_check"
+      ],
+      "fails": [],
+      "skips": [
+        "nim_check",
+        "fcf_check"
+      ],
+      "summary": "4 pass, 0 fail, 2 skip -> PASS"
+    }
+  },
+  "demotion_triggers": [],
+  "recommendation": {
+    "action": "HOLD",
+    "reasoning": "Tier 1 bank after using total income from screener, counting ROE over FY22-FY25, and suppressing lender cash-flow demotion logic"
+  }
+}

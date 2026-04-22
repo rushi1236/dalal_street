@@ -1,0 +1,314 @@
+================================================================================
+HOLDOUT EVALUATION - 2025 (TRUE OUT-OF-SAMPLE TEST)
+================================================================================
+
+⚠  CRITICAL WARNING ⚠
+This is a ONE-TIME evaluation. Results represent how strategies would have
+performed in LIVE TRADING during 2025.
+
+DO NOT iterate on strategy parameters after seeing these results.
+DO NOT re-test with different settings.
+Treat 2025 as if it were real money.
+
+================================================================================
+RECAP: 2024 TEST RESULTS (For Reference Only)
+================================================================================
+
+Strategy             Frequency     2024 Return   Sharpe   Max DD   Trades
+--------------------------------------------------------------------------------
+Inverse-Vol          Monthly             1.88%     0.23   -7.61%      225
+Momentum             Monthly             3.41%     0.41   -7.79%      225
+Equal-Weight         Buy & Hold          6.83%     0.51  -10.37%       15
+Nifty 50             Buy & Hold          8.75%     0.64  -10.93%        1
+
+Key Takeaway from 2024:
+  Both strategies underperformed simple benchmarks significantly.
+
+================================================================================
+LOADING 2025 HOLDOUT DATA
+================================================================================
+
+Loaded holdout data:
+  Holdout Period: 2025-01-01 to 2025-10-17
+  Trading Days: 198 days
+  Total Rows: 3,168
+
+================================================================================
+TRAINING MODEL (2015-2022)
+================================================================================
+
+Generating predictions for 2025...
+✓ Predictions added
+
+================================================================================
+RUNNING 2025 HOLDOUT BACKTESTS
+================================================================================
+
+[1/4] Inverse-Vol (2025)...
+[2/4] Momentum (2025)...
+[3/4] Equal-Weight (2025)...
+[4/4] Nifty 50 (2025)...
+✓ All backtests complete
+
+================================================================================
+STRATEGY: INVERSE-VOL (Monthly Rebalancing)
+================================================================================
+
+Performance Metrics:
+  Starting Capital:        ₹100,000
+  Ending Capital:          ₹105,950
+  ----------------------------------------
+  Total Return:            +5.95%
+  Annualized Return:       +7.63%
+  Volatility (annual):     7.79%
+  Sharpe Ratio:            0.98
+  Max Drawdown:            -4.91%
+  Max Drawdown Duration:   75 days
+  Calmar Ratio:            1.55
+
+  Winning Days:            99/197 (50.3%)
+  Average Win:             +0.39%
+  Average Loss:            -0.34%
+  Win/Loss Ratio:          1.16
+
+  Total Trades:            165
+  Transaction Costs Paid:  ₹727 (0.69% of capital)
+  GROSS Return (before costs): +6.68%
+
+Weight Distribution (2025 Average):
+  Highest weight stocks:   SBIN.NS (7.4%), HDFCBANK.NS (7.3%), ICICIBANK.NS (7.3%)
+  Lowest weight stocks:    WIPRO.NS (6.1%), MARUTI.NS (6.1%), INFY.NS (6.2%)
+
+================================================================================
+STRATEGY: MOMENTUM (Monthly Rebalancing)
+================================================================================
+
+Performance Metrics:
+  Starting Capital:        ₹100,000
+  Ending Capital:          ₹105,125
+  ----------------------------------------
+  Total Return:            +5.12%
+  Annualized Return:       +6.57%
+  Volatility (annual):     8.03%
+  Sharpe Ratio:            0.82
+  Max Drawdown:            -4.81%
+  Max Drawdown Duration:   76 days
+  Calmar Ratio:            1.37
+
+  Winning Days:            98/197 (49.7%)
+  Average Win:             +0.40%
+  Average Loss:            -0.35%
+  Win/Loss Ratio:          1.16
+
+  Total Trades:            165
+  Transaction Costs Paid:  ₹725 (0.69% of capital)
+  GROSS Return (before costs): +5.85%
+
+Weight Distribution (2025 Average):
+  Highest weight stocks:   ASIANPAINT.NS (7.3%), MARUTI.NS (7.2%), INFY.NS (7.1%)
+  Lowest weight stocks:    SBIN.NS (6.0%), ICICIBANK.NS (6.1%), HDFCBANK.NS (6.2%)
+
+================================================================================
+BENCHMARK: EQUAL-WEIGHT (2025)
+================================================================================
+
+Starting Capital:        ₹100,000
+Ending Capital:          ₹108,398
+Total Return:            +8.40%
+Sharpe Ratio:            0.88
+Max Drawdown:            -8.20%
+
+================================================================================
+BENCHMARK: NIFTY 50 (2025)
+================================================================================
+
+Starting Capital:        ₹100,000
+Ending Capital:          ₹108,284
+Total Return:            +8.28%
+Sharpe Ratio:            0.84
+Max Drawdown:            -8.71%
+
+================================================================================
+YEAR-OVER-YEAR COMPARISON (2024 vs 2025)
+================================================================================
+
+Strategy                 2024       2025   2-Year Avg  Consistency
+----------------------------------------------------------------------
+Inverse-Vol (M)         1.88%      5.95%        3.91%         Good
+Momentum (M)            3.41%      5.12%        4.27%         Good
+Equal-Weight            6.83%      8.40%        7.62%         Good
+Nifty 50                8.75%      8.28%        8.52%         Good
+
+Consistency Metric: Standard deviation of annual returns
+Lower = more consistent | Higher = more regime-dependent
+
+Performance Rank (2024):
+  1. Nifty 50
+  2. Equal-Weight
+  3. Momentum (M)
+  4. Inverse-Vol (M)
+
+Performance Rank (2025):
+  1. Equal-Weight
+  2. Nifty 50
+  3. Inverse-Vol (M)
+  4. Momentum (M)
+
+Key Finding: Did rankings flip between years? YES
+  → Strategies are regime-dependent
+
+================================================================================
+REGIME ANALYSIS: 2024 vs 2025
+================================================================================
+
+Market Conditions:
+
+2024:
+  - Nifty 50 Return:         +8.75% (Bull market)
+  - Avg Daily Vol:           14.15%
+  - Regime Classification:   RISK-ON (momentum dominated)
+
+2025:
+  - Nifty 50 Return:         +8.28% (Bull market)
+  - Avg Daily Vol:           12.73%
+  - Regime Classification:   RISK-ON
+
+Volatility Environment Shift:
+  2024 avg realized vol:     14.15%
+  2025 avg realized vol:     12.73%
+  Change:                    -1.43% (Lower vol in 2025)
+
+================================================================================
+HYPOTHESIS VALIDATION
+================================================================================
+
+Hypothesis 1: "Inverse-Vol works in risk-off environments"
+  2024 (Risk-On):   Inverse-Vol returned +1.88%
+  2025:             Inverse-Vol returned +5.95%
+  → PARTIALLY CONFIRMED: Inverse-Vol improved in 2025
+
+Hypothesis 2: "Momentum works in risk-on environments"
+  2024 (Risk-On):   Momentum returned +3.41%
+  2025:             Momentum returned +5.12%
+  → REJECTED: Momentum did not decline in different regime
+
+Hypothesis 3: "Vol-timing strategies can beat passive benchmarks"
+  2-Year Average:
+    Inverse-Vol vs Equal-Weight:  -3.70% (Lost)
+    Momentum vs Equal-Weight:     -3.35% (Lost)
+  → REJECTED: Neither strategy beat equal-weight consistently
+
+================================================================================
+FINAL VERDICT
+================================================================================
+
+Can volatility-based position sizing generate alpha after costs?
+
+Based on 2-year evidence (2024 + 2025):
+  → CONDITIONAL
+
+Detailed Assessment:
+
+1. Signal Existence:
+   Gross alpha (before costs): +5.0% average
+   → Weak but consistent evidence of predictive signal
+
+2. Post-Cost Viability:
+   Net alpha (after costs): +4.1% average
+   → Marginally viable for live trading
+
+3. Consistency:
+   Both years positive?: YES (at least one strategy)
+   → Relatively reliable across regimes
+
+4. Benchmark Comparison:
+   Beat equal-weight?: NO
+   → Not worth deploying
+
+Final Recommendation:
+  NEEDS MORE WORK
+
+  Reasoning:
+  - Strategies turned positive but underperformed simple benchmarks
+  - Signal exists but too weak for consistent outperformance
+  - Consider: Phase 2 improvements or pivot to different approach
+
+================================================================================
+IF I HAD MORE TIME: PHASE 2 IDEAS
+================================================================================
+
+Based on 2-year learnings, here's what I'd test next:
+
+1. Regime Detection:
+   → Build classifier to detect risk-on vs risk-off regimes
+   → Switch between Momentum (risk-on) and Inverse-Vol (risk-off)
+   → Hypothesis: Adaptive strategy beats static approach
+
+2. Combined Signal:
+   → Blend vol predictions + price momentum
+   → Weight stocks by: (1/vol) × (12-month return)
+   → Hypothesis: Combining signals stronger than either alone
+
+3. Adaptive Rebalancing:
+   → Only rebalance when prediction changes by >X%
+   → Reduce unnecessary trades during stable periods
+   → Hypothesis: Further cost reduction without signal loss
+
+4. Sector Constraints:
+   → Limit max exposure per sector (e.g., 30% in Banking)
+   → Prevent over-concentration in single sector
+   → Hypothesis: Better diversification, lower drawdowns
+
+5. Risk Budgeting:
+   → Target constant portfolio vol (e.g., 10% annual)
+   → Scale positions up/down based on predicted portfolio vol
+   → Hypothesis: More stable returns across regimes
+
+But first: Accept current results and document honestly.
+Perfect is the enemy of done.
+
+================================================================================
+CONCLUSION: WHAT I LEARNED
+================================================================================
+
+Technical Lessons:
+  1. Prediction accuracy doesn't equal profitability
+  2. Transaction costs can kill positive gross alpha
+  3. Regime-dependence makes strategies unreliable
+  4. Simpler strategies often win due to cost advantage
+
+Practical Lessons:
+  1. Always test on multiple time periods (avoid overfitting)
+  2. Calculate gross AND net returns (costs matter)
+  3. Use holdout sets properly (no peeking/iterating)
+  4. Accept negative results (failure teaches more than success)
+
+Meta Lesson:
+  Academic papers optimize for prediction metrics (RMSE, R²).
+  Real trading optimizes for net P&L after costs.
+  The gap between these is where most strategies fail.
+
+  This project taught me that gap exists—and how to measure it.
+
+================================================================================
+FILES SAVED
+================================================================================
+✓ Holdout metrics: /home/rushi/Documents/ML/street/phase1_outputs/backtest_results/holdout_results_2025.csv
+✓ Portfolio values: /home/rushi/Documents/ML/street/phase1_outputs/backtest_results/portfolio_values_2025.csv
+✓ Combined 2-year analysis: /home/rushi/Documents/ML/street/phase1_outputs/backtest_results/combined_2024_2025_analysis.csv
+
+================================================================================
+PROJECT COMPLETE - READY FOR PORTFOLIO
+================================================================================
+
+You now have:
+  ✓ 2-year backtest (2024 test + 2025 holdout)
+  ✓ Cost sensitivity analysis (weekly vs monthly)
+  ✓ Regime analysis (risk-on vs risk-off)
+  ✓ Honest documentation (including failures)
+  ✓ Phase 2 roadmap (what to improve)
+
+This is portfolio-ready. Ship it.
+================================================================================
+
+(myenv311) rushi@kali-machine:~/Documents/ML/street/src$ 
